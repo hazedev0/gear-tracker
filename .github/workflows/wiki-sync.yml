@@ -1,0 +1,101 @@
+# Daily: downloads the wiki's data (equipment, world, statistics), checks that the app can still
+# read it, and commits it to data/wiki/ when it changed. The app ships with that copy.
+#
+# If the wiki changes its layout (or serves something broken), the checks fail and nothing is
+# committed: the last good copy stays. A failed run emails whoever last edited the schedule below
+# (see "Getting the failure email" in README.md) and opens an issue in this repo.
+
+name: Wiki data sync
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # every day, 06:17 UTC
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+
+concurrency:
+  group: wiki-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write # commit the new data
+  issues: write # open an issue when the sync breaks
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # the date of the last commit decides the keep-alive below
+
+      - name: Keep the old copy to compare against
+        run: cp -r data/wiki "$RUNNER_TEMP/wiki-old"
+
+      - name: Download the wiki data
+        run: python3 tools/build_data.py --wiki-only
+
+      - name: Check the new data is not much smaller than the old
+        # A wiki page that half-failed can still be valid JSON. Losing more than a fifth of the
+        # gear, dungeons or monsters at once is far more likely a broken export than a game update.
+        shell: python3 {0}
+        env:
+          OLD: ${{ runner.temp }}/wiki-old
+        run: |
+          import json, os, sys
+          def counts(folder):
+              eq = json.load(open(f"{folder}/equipment.json", encoding="utf-8"))
+              world = json.load(open(f"{folder}/world.json", encoding="utf-8"))
+              return {"gear": len(eq["gear"]), "drops": len(eq["drops"]),
+                      "dungeons": len(world["dungeons"]), "monsters": len(world["monsters"])}
+          old, new = counts(os.environ["OLD"]), counts("data/wiki")
+          bad = False
+          for k in old:
+              print(f"{k}: {old[k]} -> {new[k]}")
+              if new[k] < old[k] * 0.8:
+                  print(f"::error::{k} dropped from {old[k]} to {new[k]}: not committing this data")
+                  bad = True
+          sys.exit(1 if bad else 0)
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: core-tests
+
+      - name: Check the app still reads it (cargo test on the data)
+        # GameData::load is what the app runs at startup: if the wiki renamed or moved a field,
+        # this fails. The other data tests check the odds, drops and dungeon views still work.
+        run: cargo test -p dbt-core --test data
+
+      - name: Commit the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- data/wiki; then
+            git add data/wiki
+            git commit -m "Update wiki data ($(date -u +%Y-%m-%d))"
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt $(( 50 * 86400 )) ]; then
+            # GitHub turns scheduled workflows off after 60 days without a commit to the repo.
+            # When the wiki hasn't changed in 50 days, a one-line commit keeps this one running.
+            date -u +%Y-%m-%d > .github/wiki-sync-keepalive
+            git add .github/wiki-sync-keepalive
+            git commit -m "Wiki data unchanged; keep the daily sync enabled"
+          else
+            echo "Wiki data unchanged."
+            exit 0
+          fi
+          git push
+
+      - name: Open an issue when the sync fails
+        if: failure() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Daily wiki data sync is failing"
+          body="The run at $RUN_URL failed. The app keeps the last good copy of the wiki data until this is fixed. The log says which step failed: a download error (the wiki is down or blocks GitHub), a size check (the wiki served partial data) or cargo test (the wiki changed its layout, so core/src/data.rs needs updating)."
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body "Failed again: $RUN_URL"
+          else
+            gh issue create --title "$title" --body "$body"
+          fi

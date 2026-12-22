@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" class="overlay-root" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DB Gear Tracker overlay</title>
+<link rel="stylesheet" href="style.css" />
+<script src="common.js" defer></script>
+<script src="overlay.js" defer></script>
+</head>
+<body class="overlay">
+<div class="ov" id="ov">
+  <div class="ov-head" data-tauri-drag-region>
+    <span class="title" id="title" data-tauri-drag-region>DB Gear Tracker</span>
+    <button id="gear" title="Show the list switches">⚙</button>
+    <button id="lock" title="Let clicks pass through to the game (Ctrl+Shift+L)">Lock</button>
+    <button id="openMain" title="Open the main window">☰</button>
+    <button id="hide" title="Hide (Ctrl+Shift+G)">✕</button>
+  </div>
+  <div class="ov-top" id="top"></div>
+  <div class="ov-body" id="body"></div>
+</div>
+<div class="toasts" id="toasts"></div>
+</body>
+</html>

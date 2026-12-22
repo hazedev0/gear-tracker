@@ -1,0 +1,674 @@
+{
+"1": {
+"gf": 0.01,
+"gold": 0.0,
+"n": "Chipped Diamond",
+"size": 1,
+"t": "Trog"
+},
+"10": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Zircon",
+"size": 2,
+"t": "Mythic"
+},
+"11": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Ruby",
+"size": 2,
+"t": "Draconic"
+},
+"12": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Emerald",
+"size": 2,
+"t": "Sylvan"
+},
+"13": {
+"gf": 0.03,
+"gold": 0.0,
+"n": "Streaked Diamond",
+"size": 3,
+"t": "Trog"
+},
+"14": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Amethyst",
+"size": 3,
+"t": "Infernal"
+},
+"15": {
+"gf": 0.0,
+"gold": 0.03,
+"n": "Streaked Topaz",
+"size": 3,
+"t": "Undead"
+},
+"16": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Zircon",
+"size": 3,
+"t": "Mythic"
+},
+"17": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Ruby",
+"size": 3,
+"t": "Draconic"
+},
+"18": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Emerald",
+"size": 3,
+"t": "Sylvan"
+},
+"19": {
+"gf": 0.04,
+"gold": 0.0,
+"n": "Unflawed Diamond",
+"size": 4,
+"t": "Trog"
+},
+"2": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Amethyst",
+"size": 1,
+"t": "Infernal"
+},
+"20": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Amethyst",
+"size": 4,
+"t": "Infernal"
+},
+"21": {
+"gf": 0.0,
+"gold": 0.04,
+"n": "Unflawed Topaz",
+"size": 4,
+"t": "Undead"
+},
+"22": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Zircon",
+"size": 4,
+"t": "Mythic"
+},
+"23": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Ruby",
+"size": 4,
+"t": "Draconic"
+},
+"24": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Emerald",
+"size": 4,
+"t": "Sylvan"
+},
+"25": {
+"gf": 0.05,
+"gold": 0.0,
+"n": "Superb Diamond",
+"size": 5,
+"t": "Trog"
+},
+"26": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Amethyst",
+"size": 5,
+"t": "Infernal"
+},
+"27": {
+"gf": 0.0,
+"gold": 0.05,
+"n": "Superb Topaz",
+"size": 5,
+"t": "Undead"
+},
+"28": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Zircon",
+"size": 5,
+"t": "Mythic"
+},
+"29": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Ruby",
+"size": 5,
+"t": "Draconic"
+},
+"3": {
+"gf": 0.0,
+"gold": 0.01,
+"n": "Chipped Topaz",
+"size": 1,
+"t": "Undead"
+},
+"30": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Emerald",
+"size": 5,
+"t": "Sylvan"
+},
+"31": {
+"gf": 0.06,
+"gold": 0.0,
+"n": "Stunning Diamond",
+"size": 6,
+"t": "Trog"
+},
+"32": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Amethyst",
+"size": 6,
+"t": "Infernal"
+},
+"33": {
+"gf": 0.0,
+"gold": 0.06,
+"n": "Stunning Topaz",
+"size": 6,
+"t": "Undead"
+},
+"34": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Zircon",
+"size": 6,
+"t": "Mythic"
+},
+"35": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Ruby",
+"size": 6,
+"t": "Draconic"
+},
+"36": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Emerald",
+"size": 6,
+"t": "Sylvan"
+},
+"37": {
+"gf": 0.07,
+"gold": 0.0,
+"n": "Radiant Diamond",
+"size": 7,
+"t": "Trog"
+},
+"38": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Amethyst",
+"size": 7,
+"t": "Infernal"
+},
+"39": {
+"gf": 0.0,
+"gold": 0.07,
+"n": "Radiant Topaz",
+"size": 7,
+"t": "Undead"
+},
+"4": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Zircon",
+"size": 1,
+"t": "Mythic"
+},
+"40": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Zircon",
+"size": 7,
+"t": "Mythic"
+},
+"41": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Ruby",
+"size": 7,
+"t": "Draconic"
+},
+"42": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Emerald",
+"size": 7,
+"t": "Sylvan"
+},
+"43": {
+"gf": 0.08,
+"gold": 0.0,
+"n": "Celestial Diamond",
+"size": 8,
+"t": "Trog"
+},
+"44": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Amethyst",
+"size": 8,
+"t": "Infernal"
+},
+"45": {
+"gf": 0.0,
+"gold": 0.08,
+"n": "Celestial Topaz",
+"size": 8,
+"t": "Undead"
+},
+"46": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Zircon",
+"size": 8,
+"t": "Mythic"
+},
+"47": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Ruby",
+"size": 8,
+"t": "Draconic"
+},
+"48": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Emerald",
+"size": 8,
+"t": "Sylvan"
+},
+"49": {
+"gf": 0.09,
+"gold": 0.0,
+"n": "Goddess Diamond",
+"size": 9,
+"t": "Trog"
+},
+"5": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Ruby",
+"size": 1,
+"t": "Draconic"
+},
+"50": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Amethyst",
+"size": 9,
+"t": "Infernal"
+},
+"51": {
+"gf": 0.0,
+"gold": 0.09,
+"n": "Goddess Topaz",
+"size": 9,
+"t": "Undead"
+},
+"52": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Zircon",
+"size": 9,
+"t": "Mythic"
+},
+"53": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Ruby",
+"size": 9,
+"t": "Draconic"
+},
+"54": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Emerald",
+"size": 9,
+"t": "Sylvan"
+},
+"55": {
+"gf": 0.1,
+"gold": 0.0,
+"n": "Infinite Diamond",
+"size": 10,
+"t": "Trog"
+},
+"56": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Amethyst",
+"size": 10,
+"t": "Infernal"
+},
+"57": {
+"gf": 0.0,
+"gold": 0.1,
+"n": "Infinite Topaz",
+"size": 10,
+"t": "Undead"
+},
+"58": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Zircon",
+"size": 10,
+"t": "Mythic"
+},
+"59": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Ruby",
+"size": 10,
+"t": "Draconic"
+},
+"6": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Emerald",
+"size": 1,
+"t": "Sylvan"
+},
+"60": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Emerald",
+"size": 10,
+"t": "Sylvan"
+},
+"61": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Citrine",
+"size": 1,
+"t": "Melee"
+},
+"62": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Citrine",
+"size": 2,
+"t": "Melee"
+},
+"63": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Citrine",
+"size": 3,
+"t": "Melee"
+},
+"64": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Citrine",
+"size": 4,
+"t": "Melee"
+},
+"65": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Citrine",
+"size": 5,
+"t": "Melee"
+},
+"66": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Citrine",
+"size": 6,
+"t": "Melee"
+},
+"67": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Citrine",
+"size": 7,
+"t": "Melee"
+},
+"68": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Citrine",
+"size": 8,
+"t": "Melee"
+},
+"69": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Citrine",
+"size": 9,
+"t": "Melee"
+},
+"7": {
+"gf": 0.02,
+"gold": 0.0,
+"n": "Dim Diamond",
+"size": 2,
+"t": "Trog"
+},
+"70": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Citrine",
+"size": 10,
+"t": "Melee"
+},
+"71": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Sapphire",
+"size": 1,
+"t": "Magic"
+},
+"72": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Sapphire",
+"size": 2,
+"t": "Magic"
+},
+"73": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Sapphire",
+"size": 3,
+"t": "Magic"
+},
+"74": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Sapphire",
+"size": 4,
+"t": "Magic"
+},
+"75": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Sapphire",
+"size": 5,
+"t": "Magic"
+},
+"76": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Sapphire",
+"size": 6,
+"t": "Magic"
+},
+"77": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Sapphire",
+"size": 7,
+"t": "Magic"
+},
+"78": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Sapphire",
+"size": 8,
+"t": "Magic"
+},
+"79": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Sapphire",
+"size": 9,
+"t": "Magic"
+},
+"8": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Amethyst",
+"size": 2,
+"t": "Infernal"
+},
+"80": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Sapphire",
+"size": 10,
+"t": "Magic"
+},
+"81": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Chipped Onyx",
+"size": 1,
+"t": "Armor"
+},
+"82": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Dim Onyx",
+"size": 2,
+"t": "Armor"
+},
+"83": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Streaked Onyx",
+"size": 3,
+"t": "Armor"
+},
+"84": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Unflawed Onyx",
+"size": 4,
+"t": "Armor"
+},
+"85": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Superb Onyx",
+"size": 5,
+"t": "Armor"
+},
+"86": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Stunning Onyx",
+"size": 6,
+"t": "Armor"
+},
+"87": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Radiant Onyx",
+"size": 7,
+"t": "Armor"
+},
+"88": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Celestial Onyx",
+"size": 8,
+"t": "Armor"
+},
+"89": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Goddess Onyx",
+"size": 9,
+"t": "Armor"
+},
+"9": {
+"gf": 0.0,
+"gold": 0.02,
+"n": "Dim Topaz",
+"size": 2,
+"t": "Undead"
+},
+"90": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Infinite Onyx",
+"size": 10,
+"t": "Armor"
+},
+"91": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Respec Stone",
+"size": 10,
+"t": "RespecStone"
+},
+"92": {
+"gf": 0.08,
+"gold": 0.08,
+"n": "Eye of Discovery",
+"size": 8,
+"t": "Undead;Trog;Infernal"
+},
+"93": {
+"gf": 0.08,
+"gold": 0.08,
+"n": "Gleaming Shard",
+"size": 8,
+"t": "Undead;Trog"
+},
+"94": {
+"gf": 0.0,
+"gold": 0.08,
+"n": "Shimmering Fragment",
+"size": 8,
+"t": "Undead;Infernal"
+},
+"95": {
+"gf": 0.08,
+"gold": 0.0,
+"n": "Twilight Sliver",
+"size": 8,
+"t": "Trog;Infernal"
+},
+"96": {
+"gf": 0.0,
+"gold": 0.0,
+"n": "Charm Remover",
+"size": 9,
+"t": "CharmRemover"
+}
+}

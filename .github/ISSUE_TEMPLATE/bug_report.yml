@@ -1,0 +1,37 @@
+name: Report a problem
+description: A run, kill or drop that wasn't counted, a wrong number, or something that doesn't work.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Never attach a `.pcapng` capture**: it holds your login (account email and token).
+        The daily logs are safe to share: in the app, *Settings* > *Open logs folder*.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what the tracker did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where and when
+      description: Dungeon and difficulty, solo or in a party, and roughly when it happened (with your time zone).
+      placeholder: "Svar's Spite (Dread), solo, about 21:30 UTC+3 on 2026-12-21"
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: The version you installed (from the download's name, such as v0.1.0).
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log file
+      description: Drag in the `events-YYYY-MM-DD` file for that day (the dates are UTC; past days end in `.jsonl.gz`). Zip it first if GitHub refuses the file type.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots of the app or the overlay help too.

@@ -1,0 +1,10 @@
+# Build output
+/target/
+
+# Captures hold your login packet (account email + token): never commit them.
+*.pcapng
+*.pcap
+
+# Python caches from tools/
+__pycache__/
+*.pyc

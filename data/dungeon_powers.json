@@ -1,0 +1,3831 @@
+{
+ "CraftTownTutorial": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinHeal",
+    "GoblinMeleeM"
+   ]
+  }
+ },
+ "TutorialBoat": {
+  "normal": {
+   "boss": [
+    "KrakenSmaken",
+    "KrakenSmaken2"
+   ],
+   "ranked": [
+    "KrakenSmaken",
+    "KrakenSmaken2"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "KrakenSmaken",
+    "KrakenSmaken2"
+   ],
+   "ranked": [
+    "KrakenSmaken",
+    "KrakenSmaken2"
+   ]
+  }
+ },
+ "TutorialDungeon": {
+  "normal": {
+   "boss": [
+    "GoblinMeleeL"
+   ],
+   "ranked": [
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "MimicFlame",
+    "MimicMelee"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GoblinMeleeL"
+   ],
+   "ranked": [
+    "GoblinBuff",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinHeal",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "MimicFlame",
+    "MimicMelee"
+   ]
+  }
+ },
+ "GoblinRiverDungeon": {
+  "normal": {
+   "boss": [
+    "GoblinMeleeL"
+   ],
+   "ranked": [
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GoblinMeleeL"
+   ],
+   "ranked": [
+    "GoblinBuff",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinHeal",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush"
+   ]
+  }
+ },
+ "GhostBossDungeon": {
+  "normal": {
+   "boss": [
+    "GhostBlastGray",
+    "GhostMeleeL"
+   ],
+   "ranked": [
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSmash"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GhostQuickCharge"
+   ],
+   "ranked": [
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GhostQuickCharge",
+    "GoblinBuff",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinHeal",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSmash",
+    "SkeletonToughShout",
+    "SummonMinorSpirit"
+   ]
+  }
+ },
+ "DreamDragonDungeon": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonPounce",
+    "DragonSwipe"
+   ],
+   "ranked": [
+    "DragonBreath",
+    "DragonPounce",
+    "DragonSwipe",
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSmash"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonBreath",
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreath",
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSmash",
+    "SkeletonToughShout",
+    "SummonMinorSpirit"
+   ]
+  }
+ },
+ "SRN_Mission1": {
+  "normal": {
+   "boss": [
+    "LizardMaceSlam",
+    "LizardMeleeL"
+   ],
+   "ranked": [
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "LizardCleave",
+    "LizardMeleeL",
+    "LizardSelfHeal"
+   ],
+   "ranked": [
+    "LizardCleave",
+    "LizardMaceSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSelfHeal",
+    "LizardStaggerStrike",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot"
+   ]
+  }
+ },
+ "SRN_Mission2": {
+  "normal": {
+   "boss": [
+    "TreantMeleeL",
+    "TreantSmashWave"
+   ],
+   "ranked": [
+    "DevourerPoisonCloud",
+    "DevourerSnare",
+    "LizardJumpSlam",
+    "LizardMeleeM",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot",
+    "TreantMeleeL",
+    "TreantSmashWave"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "TreantMeleeL",
+    "TreantSmashWave"
+   ],
+   "ranked": [
+    "DevourerPoisonCloudHard",
+    "DevourerSnareHard",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardStaggerStrike",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot",
+    "TreantMeleeL",
+    "TreantSmashWave"
+   ]
+  }
+ },
+ "SRN_Mission3": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonSwipe",
+    "DragonTripleShot"
+   ],
+   "ranked": [
+    "DevourerPoisonCloud",
+    "DevourerSnare",
+    "DragonBreath",
+    "DragonSwipe",
+    "DragonTripleShot",
+    "LizardCleave",
+    "LizardJumpSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonPoisonCloud",
+    "DragonPounce",
+    "DragonSwipe"
+   ],
+   "ranked": [
+    "DevourerPoisonCloudHard",
+    "DevourerSnareHard",
+    "DragonPoisonCloud",
+    "DragonPounce",
+    "DragonSwipe",
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "LizardStaggerStrike",
+    "LizardToughShout",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot"
+   ]
+  }
+ },
+ "SRN_Mission4": {
+  "normal": {
+   "boss": [
+    "WyrmPounceL",
+    "WyrmSwipeL"
+   ],
+   "ranked": [
+    "LizardCleave",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "WyrmPounce",
+    "WyrmPounceL",
+    "WyrmScreech",
+    "WyrmSwipe",
+    "WyrmSwipeL"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "WyrmPounceL",
+    "WyrmSwipeL"
+   ],
+   "ranked": [
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSelfHeal",
+    "LizardSkewer",
+    "LizardToughShout",
+    "WyrmPounce",
+    "WyrmPounceL",
+    "WyrmScreech",
+    "WyrmSwipe",
+    "WyrmSwipeL"
+   ]
+  }
+ },
+ "SRN_Mission5": {
+  "normal": {
+   "boss": [
+    "LizardJumpSlam",
+    "LizardMeleeL"
+   ],
+   "ranked": [
+    "LizardCleave",
+    "LizardJumpSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "LizardMeleeL",
+    "LizardStaggerStrike"
+   ],
+   "ranked": [
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "LizardStaggerStrike",
+    "LizardToughShout",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  }
+ },
+ "SRN_Mission6": {
+  "normal": {
+   "boss": [
+    "DevourerSummon",
+    "DevourerSuperSpit"
+   ],
+   "ranked": [
+    "DevourerPoisonCloud",
+    "DevourerSnare",
+    "DevourerSummon",
+    "DevourerSuperSpit",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot",
+    "TreantMelee",
+    "TreantSmash"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DevourerMelee",
+    "DevourerSummon",
+    "DevourerSuperSpit"
+   ],
+   "ranked": [
+    "DevourerMelee",
+    "DevourerPoisonCloudHard",
+    "DevourerSnareHard",
+    "DevourerSummon",
+    "DevourerSuperSpit",
+    "SpiderMelee",
+    "SpiderPoison",
+    "SpiderWebShot",
+    "TreantMelee",
+    "TreantSmash"
+   ]
+  }
+ },
+ "SRN_Mission7": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonSwipe",
+    "DragonTripleShot"
+   ],
+   "ranked": [
+    "DevourerPoisonCloud",
+    "DevourerSnare",
+    "DragonBreath",
+    "DragonSwipe",
+    "DragonTripleShot",
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonCleave",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonPoisonball"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonPounceH"
+   ],
+   "ranked": [
+    "DevourerPoisonCloudHard",
+    "DevourerSnareHard",
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonPounceH",
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonCleave",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonPoisonball",
+    "SkeletonSelfHeal",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "SwampRoadConnectionMission": {
+  "normal": {
+   "boss": [
+    "SpiderMeleeL",
+    "SpiderPoisonL"
+   ],
+   "ranked": [
+    "DevourerPoisonCloud",
+    "DevourerSnare",
+    "SpiderMelee",
+    "SpiderMeleeL",
+    "SpiderPoison",
+    "SpiderPoisonL",
+    "SpiderWebShot",
+    "TreantMelee",
+    "TreantSmash"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "SpiderMeleeL",
+    "SpiderPoisonL"
+   ],
+   "ranked": [
+    "DevourerPoisonCloudHard",
+    "DevourerSnareHard",
+    "SpiderMelee",
+    "SpiderMeleeL",
+    "SpiderPoison",
+    "SpiderPoisonL",
+    "SpiderWebShot",
+    "TreantMelee",
+    "TreantSmash"
+   ]
+  }
+ },
+ "BT_Mission1": {
+  "normal": {
+   "boss": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMeleeLR",
+    "PhantomRoot",
+    "PhantomShot"
+   ],
+   "ranked": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMaceStrike",
+    "HumanMeleeLR",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanPoisonball",
+    "HumanSkewer",
+    "HumanSpinStrike",
+    "HumanVineNova",
+    "PhantomRoot",
+    "PhantomShot"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMeleeLR",
+    "PhantomRoot",
+    "PhantomShot"
+   ],
+   "ranked": [
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanHawkStrike",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMaceStrike",
+    "HumanMeleeLR",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanPoisonCloud",
+    "HumanPoisonStrike",
+    "HumanPoisonball",
+    "HumanQuickStrike",
+    "HumanStaggerStrike",
+    "HumanStealth",
+    "HumanVineNova",
+    "PhantomRoot",
+    "PhantomShot"
+   ]
+  }
+ },
+ "BT_Mission2": {
+  "normal": {
+   "boss": [
+    "GriffonPounce",
+    "GriffonScreech",
+    "GriffonSwipe",
+    "HumanCyclone"
+   ],
+   "ranked": [
+    "GriffonPounce",
+    "GriffonScreech",
+    "GriffonSwipe",
+    "HumanCyclone",
+    "HumanMaceStrike",
+    "HumanMeleeLR",
+    "HumanMeleeMR",
+    "HumanQuickStrike",
+    "HumanSpinStrike",
+    "SpiderMelee"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GriffonLightning",
+    "GriffonPounce",
+    "GriffonScreechHard",
+    "GriffonSwipe",
+    "HumanCyclone"
+   ],
+   "ranked": [
+    "GriffonLightning",
+    "GriffonPounce",
+    "GriffonScreechHard",
+    "GriffonSwipe",
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanHawkStrike",
+    "HumanMaceStrike",
+    "HumanMeleeLR",
+    "HumanMeleeMR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanStealth",
+    "SpiderVampMeleeL"
+   ]
+  }
+ },
+ "BT_Mission3": {
+  "normal": {
+   "boss": [
+    "HumanFireNova"
+   ],
+   "ranked": [
+    "AbomMelee",
+    "AbomSmash",
+    "AbomSpiderFireball",
+    "AbomSpiderMelee",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanIceball",
+    "HumanJumpSlam",
+    "HumanMaceStrike",
+    "HumanMeleeL",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "HumanSpinStrike"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanFireNova"
+   ],
+   "ranked": [
+    "AbomMelee",
+    "AbomSmash",
+    "AbomSpiderFireball",
+    "HumanEnfeebleStrike",
+    "HumanFireBlast",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanIceball",
+    "HumanJumpSlam",
+    "HumanMaceStrike",
+    "HumanMeleeL",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonStrike",
+    "HumanPoisonball",
+    "HumanQuickStrike",
+    "HumanStaggerStrike",
+    "HumanStealth",
+    "HumanVineNova",
+    "SpiderVampMeleeL",
+    "SummonAbom"
+   ]
+  }
+ },
+ "BT_Mission4": {
+  "normal": {
+   "boss": [
+    "AbomMeleeL",
+    "AbomSmashWave"
+   ],
+   "ranked": [
+    "AbomMelee",
+    "AbomMeleeL",
+    "AbomSmash",
+    "AbomSmashWave",
+    "AbomSpiderFireball",
+    "AbomSpiderMelee",
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanIceball",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanSpinStrike",
+    "PortalBlackGhost",
+    "PortalBlackGhost2"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "AbomMeleeL",
+    "AbomSmashWave"
+   ],
+   "ranked": [
+    "AbomMelee",
+    "AbomMeleeL",
+    "AbomSmash",
+    "AbomSmashWave",
+    "AbomSpiderFireball",
+    "HumanEnfeebleStrike",
+    "HumanFireBlast",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanIceball",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonStrike",
+    "HumanSelfHeal",
+    "HumanSnare",
+    "HumanToughShout",
+    "PortalBlackGhost",
+    "PortalBlackGhost2",
+    "SpiderVampMeleeL",
+    "SummonAbom"
+   ]
+  }
+ },
+ "LDArena1": {
+  "normal": {
+   "boss": [
+    "KnightFlames",
+    "KnightMelee"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "HumanIceball",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "KnightFlames",
+    "KnightMelee",
+    "ShadeSummonBomb1",
+    "SkeletonCyclone",
+    "SkeletonLungeStrike",
+    "SkeletonMeleeMR",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonPoisonball"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "KnightFlames",
+    "KnightMelee"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteNova",
+    "BruteShot2",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSlam",
+    "HumanIceball",
+    "HumanMeleeMage",
+    "KnightFlames",
+    "KnightMelee",
+    "ShadeSummonBomb1",
+    "ShadeSummonBomb2",
+    "SkeletonCyclone",
+    "SkeletonEnfeebleStrike",
+    "SkeletonLungeStrike",
+    "SkeletonMeleeMR",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonPoisonStrike",
+    "SkeletonPoisonball",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission1": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonSwipe",
+    "DragonTripleShot"
+   ],
+   "ranked": [
+    "DogHawkStrike",
+    "DogMaceSlam",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DragonBreath",
+    "DragonSwipe",
+    "DragonTripleShot"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipe"
+   ],
+   "ranked": [
+    "DogCleave",
+    "DogCyclone",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSnare",
+    "DogSpinStrike",
+    "DogStaggerStrike",
+    "DogStealth",
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipe"
+   ]
+  }
+ },
+ "CH_Mission2": {
+  "normal": {
+   "boss": [
+    "DogJumpSlam",
+    "DogMeleeL"
+   ],
+   "ranked": [
+    "DogHawkStrike",
+    "DogJumpSlam",
+    "DogMaceSlam",
+    "DogMeleeL",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonSkewer"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DogJumpSlam",
+    "DogMaceSlam",
+    "DogMeleeL"
+   ],
+   "ranked": [
+    "DogCleave",
+    "DogCyclone",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogJumpSlam",
+    "DogMaceSlam",
+    "DogMeleeL",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSnare",
+    "DogSpinStrike",
+    "DogStaggerStrike",
+    "DogStealth",
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonPoisonCloud",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonStaggerStrike",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission3": {
+  "normal": {
+   "boss": [
+    "GhostBlastRed",
+    "GhostMeleeL"
+   ],
+   "ranked": [
+    "DogHawkStrike",
+    "DogMaceSlam",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "GhostBlastRed",
+    "GhostGrab",
+    "GhostMeleeL",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GhostBlastRed",
+    "GhostMeleeL"
+   ],
+   "ranked": [
+    "DogCleave",
+    "DogCyclone",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSpinStrike",
+    "DogStaggerStrike",
+    "DogStealth",
+    "GhostBlastRed",
+    "GhostGrab",
+    "GhostMeleeL",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonPoisonCloud",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission4": {
+  "normal": {
+   "boss": [
+    "SkeletonCleave",
+    "SkeletonMeleeL"
+   ],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonCleave",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeL",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "SkeletonCleave",
+    "SkeletonMeleeL",
+    "SkeletonSelfHeal",
+    "SkeletonSmash"
+   ],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonCleave",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeL",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonSelfHeal",
+    "SkeletonSmash",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission5": {
+  "normal": {
+   "boss": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee"
+   ],
+   "ranked": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DogHawkStrike",
+    "DogMaceSlam",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DemonStrike"
+   ],
+   "ranked": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DemonStrike",
+    "DogCleave",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSnare",
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission6": {
+  "normal": {
+   "boss": [
+    "MummyMeleeL",
+    "MummySmashWave"
+   ],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummyMeleeL",
+    "MummySmash",
+    "MummySmashWave",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonMaceStrike",
+    "SkeletonMeleeLR",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMR",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonQuickStrike",
+    "SkeletonRapierStrike",
+    "SkeletonSkewer"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "MummyMeleeL",
+    "MummySmashWave"
+   ],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummyMeleeL",
+    "MummySmash",
+    "MummySmashWave",
+    "SkeletonCyclone",
+    "SkeletonEnfeebleStrike",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonMaceStrike",
+    "SkeletonMeleeLR",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMR",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonPoisonCloud",
+    "SkeletonPoisonStrike",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonSnare",
+    "SkeletonStaggerStrike",
+    "SkeletonStealth",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission7": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DogHawkStrike",
+    "DogMaceSlam",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonSkewer"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonIceNova",
+    "DragonIceSalvo",
+    "DragonPounce",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DogCleave",
+    "DogCyclone",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSnare",
+    "DogSpinStrike",
+    "DogStaggerStrike",
+    "DogStealth",
+    "DragonIceNova",
+    "DragonIceSalvo",
+    "DragonPounce",
+    "DragonSwipeL",
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonPoisonCloud",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonStaggerStrike",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_Mission8": {
+  "normal": {
+   "boss": [
+    "DogCyclone",
+    "DogMaceStrike",
+    "DogPoisonStrike"
+   ],
+   "ranked": [
+    "DogCyclone",
+    "DogHawkStrike",
+    "DogMaceSlam",
+    "DogMaceStrike",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogPoisonStrike",
+    "DogQuickStrike",
+    "DogSkewer",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSkewer"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DogPoisonStrike"
+   ],
+   "ranked": [
+    "DogCleave",
+    "DogCyclone",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogMeleeLR",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogPoisonStrike",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSnare",
+    "DogSpinStrike",
+    "DogStaggerStrike",
+    "DogStealth",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonStaggerStrike",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission1": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission2": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission3": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission4": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission5": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonPoisonCloud",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission6": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonToughShout",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission7": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonIceball",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SkeletonPoisonCloud",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission8": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonMeleeMage",
+    "SkeletonNova"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonIceball",
+    "SkeletonMeleeMage",
+    "SkeletonNova",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "CH_MiniMission9": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "MummyMelee",
+    "MummySmash",
+    "SkeletonJumpSlam",
+    "SkeletonMeleeM",
+    "SkeletonToughShout"
+   ]
+  }
+ },
+ "OMM_Mission1": {
+  "normal": {
+   "boss": [
+    "GoblinMeleeL"
+   ],
+   "ranked": [
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "RockRoll"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GoblinMeleeL"
+   ],
+   "ranked": [
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "RockRoll"
+   ]
+  }
+ },
+ "OMM_Mission2": {
+  "normal": {
+   "boss": [
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanMeleeMage"
+   ],
+   "ranked": [
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanMeleeMage",
+    "RockRoll"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanMeleeMage",
+    "HumanNova"
+   ],
+   "ranked": [
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanMeleeMage",
+    "HumanNova",
+    "RockRoll"
+   ]
+  }
+ },
+ "OMM_Mission3": {
+  "normal": {
+   "boss": [
+    "CyclopsMeleeL",
+    "CyclopsShockWave"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsMeleeL",
+    "CyclopsShockWave",
+    "CyclopsUber",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "CyclopsMeleeL",
+    "CyclopsShockWave"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsMeleeL",
+    "CyclopsShockWave",
+    "CyclopsUber",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush"
+   ]
+  }
+ },
+ "OMM_Mission4": {
+  "normal": {
+   "boss": [
+    "GhostBlastBlack"
+   ],
+   "ranked": [
+    "GhostBlastBlack",
+    "GhostBlastGreen",
+    "GhostGrab",
+    "GhostMeleeL",
+    "GhostMeleeM",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSkewer"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GhostBlastBlack"
+   ],
+   "ranked": [
+    "GhostBlastBlack",
+    "GhostBlastGreen",
+    "GhostGrab",
+    "GhostMeleeL",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "LionSelfHeal",
+    "LionStaggerStrike",
+    "LionToughShout",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonStaggerStrike",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "OMM_Mission5": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonSwipeL",
+    "DragonTripleShot"
+   ],
+   "ranked": [
+    "DragonBreath",
+    "DragonSwipeL",
+    "DragonTripleShot",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeL",
+    "LionMeleeM",
+    "LionSkewer",
+    "RockRoll"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "LionCleave"
+   ],
+   "ranked": [
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeL",
+    "LionMeleeM",
+    "LionSelfHeal",
+    "LionSkewer",
+    "LionStaggerStrike",
+    "LionToughShout",
+    "RockRoll"
+   ]
+  }
+ },
+ "OMM_Mission6": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "GhostGrab",
+    "GhostMeleeM",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "MummyMelee",
+    "MummySmashWave",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSkewer"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "GhostGrab",
+    "GhostMeleeM",
+    "GhostQuickCharge",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "LionSelfHeal",
+    "LionStaggerStrike",
+    "LionToughShout",
+    "MummyMelee",
+    "MummySmashWave",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonStaggerStrike",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "OMM_Mission7": {
+  "normal": {
+   "boss": [
+    "GriffonPounce",
+    "GriffonScreech",
+    "GriffonSwipe"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "GriffonPounce",
+    "GriffonScreech",
+    "GriffonSwipe",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "RockRoll"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GriffonLightning",
+    "GriffonPounce",
+    "GriffonScreechHard",
+    "GriffonSwipe"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "GriffonLightning",
+    "GriffonPounce",
+    "GriffonScreechHard",
+    "GriffonSwipe",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "LionSelfHeal",
+    "LionStaggerStrike",
+    "LionToughShout",
+    "RockRoll"
+   ]
+  }
+ },
+ "OMM_Mission8": {
+  "normal": {
+   "boss": [
+    "CyclopsMeleeL",
+    "CyclopsShockWave"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsMeleeL",
+    "CyclopsShockWave",
+    "CyclopsUber",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "MineBlackGoblinSpawner"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "CyclopsMeleeL",
+    "CyclopsShockWave"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsMeleeL",
+    "CyclopsShockWave",
+    "CyclopsUber",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "LionSelfHeal",
+    "LionStaggerStrike",
+    "LionToughShout",
+    "MineBlackGoblinSpawner"
+   ]
+  }
+ },
+ "OMM_Mission9": {
+  "normal": {
+   "boss": [
+    "GoblinMeleeL",
+    "GriffonPounce",
+    "GriffonScreech",
+    "GriffonSwipe"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "GriffonPounce",
+    "GriffonScreech",
+    "GriffonSwipe"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GoblinMeleeL",
+    "GriffonLightning",
+    "GriffonPounce",
+    "GriffonScreechHard",
+    "GriffonSwipe"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeL",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "GriffonLightning",
+    "GriffonPounce",
+    "GriffonScreechHard",
+    "GriffonSwipe"
+   ]
+  }
+ },
+ "OMM_Mission10": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonSwipeL",
+    "DragonTripleShot"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "DragonBreath",
+    "DragonSwipeL",
+    "DragonTripleShot",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "RockRoll"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonPoisonCloud",
+    "DragonPounceH"
+   ],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "DragonPoisonCloud",
+    "DragonPounceH",
+    "GoblinCleave",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "RockRoll"
+   ]
+  }
+ },
+ "OMM_Mission11": {
+  "normal": {
+   "boss": [
+    "RockSpit"
+   ],
+   "ranked": [
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadMeleeMage",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "RockRoll",
+    "RockSpit"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "RockSpit"
+   ],
+   "ranked": [
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadGroupHoT",
+    "DryadMeleeMage",
+    "DryadPoisonCloud",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSelfHeal",
+    "LizardSkewer",
+    "LizardStaggerStrike",
+    "LizardToughShout",
+    "RockRoll",
+    "RockSpit"
+   ]
+  }
+ },
+ "OMM_Mission12": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsMeleeL",
+    "CyclopsShockWave",
+    "CyclopsUber",
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanSkewer",
+    "RockRoll"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsMeleeL",
+    "CyclopsShockWave",
+    "CyclopsUber",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout",
+    "RockRoll"
+   ]
+  }
+ },
+ "EG_Mission1": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadMeleeMage",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "RaptorFlameBlast",
+    "RaptorMeleeL",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "WispDamage"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DryadFireNova",
+    "DryadFlames",
+    "HumanMeteorball"
+   ],
+   "ranked": [
+    "DryadFireBlast",
+    "DryadFireNova",
+    "DryadFireball",
+    "DryadFlames",
+    "DryadGroupHoT",
+    "DryadMeleeMage",
+    "DryadPoisonCloud",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "HumanMeteorball",
+    "RaptorFlameBlast",
+    "RaptorMeleeL",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "WispDamage"
+   ]
+  }
+ },
+ "EG_Mission2": {
+  "normal": {
+   "boss": [
+    "DryadCleave",
+    "DryadMeleeHero",
+    "DryadRush"
+   ],
+   "ranked": [
+    "DryadCleave",
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadMeleeHero",
+    "DryadMeleeMage",
+    "DryadPoisonball",
+    "DryadRush",
+    "DryadVineNova"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DryadCleave",
+    "DryadMeleeHero",
+    "DryadRush"
+   ],
+   "ranked": [
+    "DryadCleave",
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadGroupHoT",
+    "DryadMeleeHero",
+    "DryadMeleeMage",
+    "DryadPoisonCloud",
+    "DryadPoisonball",
+    "DryadRush",
+    "DryadVineNova"
+   ]
+  }
+ },
+ "EG_Mission3": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonPounce",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreath",
+    "DragonPounce",
+    "DragonSwipeL",
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanSkewer",
+    "MinoMelee",
+    "MinoWave"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonIceBlast",
+    "DragonIceNova",
+    "DragonIceSalvo",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonIceBlast",
+    "DragonIceNova",
+    "DragonIceSalvo",
+    "DragonSwipeL",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout",
+    "MinoMelee",
+    "MinoWave"
+   ]
+  }
+ },
+ "EG_Mission4": {
+  "normal": {
+   "boss": [
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanSkewer"
+   ],
+   "ranked": [
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanSkewer",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout"
+   ],
+   "ranked": [
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  }
+ },
+ "EG_Mission5": {
+  "normal": {
+   "boss": [
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanSkewer"
+   ],
+   "ranked": [
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanSkewer",
+    "MinoMelee",
+    "MinoWave",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout"
+   ],
+   "ranked": [
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout",
+    "MinoMelee",
+    "MinoWave",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  }
+ },
+ "AC_Mission1": {
+  "normal": {
+   "boss": [
+    "DragonBreathL",
+    "DragonMeteorShot",
+    "DragonPounce",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreathL",
+    "DragonMeteorShot",
+    "DragonPounce",
+    "DragonSwipeL",
+    "DreadFireWave",
+    "DreadMelee",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSmash",
+    "LizardCleave",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonPounce",
+    "DragonQuickMeteor",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonPounce",
+    "DragonQuickMeteor",
+    "DragonSwipeL",
+    "DreadFireWave",
+    "DreadMelee",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSmash",
+    "LizardCleave",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  }
+ },
+ "AC_Mission2": {
+  "normal": {
+   "boss": [
+    "DreadSlam"
+   ],
+   "ranked": [
+    "DreadFireWave",
+    "DreadMelee",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSlam",
+    "DreadSmash",
+    "LizardCleave",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DreadSlam"
+   ],
+   "ranked": [
+    "DreadFireWave",
+    "DreadMelee",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSlam",
+    "DreadSmash",
+    "LizardCleave",
+    "LizardMaceSlam",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  }
+ },
+ "AC_Mission3": {
+  "normal": {
+   "boss": [
+    "DragonBreathL",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreathL",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "GoblinCleave",
+    "GoblinMeleeL",
+    "GoblinRush",
+    "HumanJumpSlam",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonBreathL",
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DragonBreathL",
+    "DragonFirePillar",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "GoblinCleave",
+    "GoblinMeleeL",
+    "GoblinRush",
+    "HumanJumpSlam",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  }
+ },
+ "AC_Mission4": {
+  "normal": {
+   "boss": [
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "NephitArmor",
+    "NephitDamage",
+    "NephitStorm"
+   ],
+   "ranked": [
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GoblinCleave",
+    "GoblinRush",
+    "HumanJumpSlam",
+    "NephitArmor",
+    "NephitDamage",
+    "NephitStorm",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GhostCharge",
+    "GhostMeleeL",
+    "GhostVampMelee",
+    "NephitArmor",
+    "NephitDamage",
+    "NephitStorm"
+   ],
+   "ranked": [
+    "GhostCharge",
+    "GhostMeleeL",
+    "GhostVampMelee",
+    "GoblinCleave",
+    "GoblinRush",
+    "HumanJumpSlam",
+    "NephitArmor",
+    "NephitDamage",
+    "NephitStorm",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  }
+ },
+ "AC_Mission5": {
+  "normal": {
+   "boss": [
+    "DragonBreathL",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "DragonTripleShot",
+    "GhostBlastGray",
+    "GhostMeleeL"
+   ],
+   "ranked": [
+    "DogHawkStrike",
+    "DogMeleeM",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DragonBreathL",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "DragonTripleShot",
+    "DreadFireWave",
+    "DreadMelee",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSmash",
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadMeleeMage",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GoblinCleave",
+    "GoblinMeleeL",
+    "HumanJumpSlam",
+    "LizardCleave",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonFirePillar",
+    "DragonIceBlast",
+    "DragonIceNova",
+    "DragonIceSalvo",
+    "DragonMeteorShot",
+    "DragonPoisonCloud",
+    "DragonPounceH",
+    "DragonSwipeL",
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GhostQuickCharge"
+   ],
+   "ranked": [
+    "DogCleave",
+    "DogEnfeebleStrike",
+    "DogHawkStrike",
+    "DogMeleeM",
+    "DogMeleeMR",
+    "DogQuickStrike",
+    "DogSkewer",
+    "DogSnare",
+    "DogStaggerStrike",
+    "DragonFirePillar",
+    "DragonIceBlast",
+    "DragonIceNova",
+    "DragonIceSalvo",
+    "DragonMeteorShot",
+    "DragonPoisonCloud",
+    "DragonPounceH",
+    "DragonSwipeL",
+    "DreadFireWave",
+    "DreadMelee",
+    "DreadMeleeL",
+    "DreadShockWave",
+    "DreadSmash",
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadGroupHoT",
+    "DryadMeleeMage",
+    "DryadPoisonCloud",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "GhostBlastGray",
+    "GhostMeleeL",
+    "GhostQuickCharge",
+    "GoblinCleave",
+    "GoblinMeleeL",
+    "HumanJumpSlam",
+    "LizardCleave",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WyrmPounce",
+    "WyrmScreech",
+    "WyrmSwipe"
+   ]
+  }
+ },
+ "AC_Mission6": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadMeleeMage",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "EmberFireWave",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "LionCleave",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "RaptorFlameBlast",
+    "RaptorMeleeL",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "WispDamage"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "CyclopsMelee",
+    "CyclopsUber",
+    "DryadFireBlast",
+    "DryadFireball",
+    "DryadGroupHoT",
+    "DryadMeleeMage",
+    "DryadPoisonCloud",
+    "DryadPoisonball",
+    "DryadVineNova",
+    "EmberFireWave",
+    "GoblinCleave",
+    "GoblinMeleeM",
+    "GoblinRush",
+    "LionJumpSlam",
+    "LionMaceSlam",
+    "LionMeleeM",
+    "LionSelfHeal",
+    "LionStaggerStrike",
+    "LionToughShout",
+    "RaptorFlameBlast",
+    "RaptorMeleeL",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "WispDamage"
+   ]
+  }
+ },
+ "SD_Mission1": {
+  "normal": {
+   "boss": [
+    "BruteMelee2",
+    "BruteNova",
+    "BruteShot"
+   ],
+   "ranked": [
+    "BruteMelee2",
+    "BruteNova",
+    "BruteShot",
+    "HumanFireball",
+    "HumanIceball",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "MimicFlame",
+    "MimicMelee",
+    "MummyMelee",
+    "MummySmashWave",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "SkeletonMeleeS",
+    "WispSpeed"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "BruteMelee2",
+    "BruteNova",
+    "BruteShot2"
+   ],
+   "ranked": [
+    "BruteMelee2",
+    "BruteNova",
+    "BruteShot2",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanIceball",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "HumanVineNova",
+    "MimicFlame",
+    "MimicMelee",
+    "MummyMelee",
+    "MummySmashWave",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "SkeletonMeleeS",
+    "WispSpeed"
+   ]
+  }
+ },
+ "SD_Mission2": {
+  "normal": {
+   "boss": [
+    "ScorpionHeavyL",
+    "ScorpionHeavyLEnrage",
+    "ScorpionMeleeL",
+    "ScorpionTripleStinger"
+   ],
+   "ranked": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMeleeLR",
+    "ImpMeleeS",
+    "ScarabSoldierMelee",
+    "ScarabSoldierWave",
+    "ScorpionHeavy",
+    "ScorpionHeavyL",
+    "ScorpionHeavyLEnrage",
+    "ScorpionMelee",
+    "ScorpionMeleeL",
+    "ScorpionStinger",
+    "ScorpionTripleStinger",
+    "WaspFrenzy"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "ScorpionHeavyL",
+    "ScorpionHeavyLEnrage",
+    "ScorpionMeleeL"
+   ],
+   "ranked": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanSnare",
+    "ImpMeleeS",
+    "ScarabSoldierMelee",
+    "ScarabSoldierWave",
+    "ScorpionHeavy",
+    "ScorpionHeavyL",
+    "ScorpionHeavyLEnrage",
+    "ScorpionMelee",
+    "ScorpionMeleeL",
+    "ScorpionStinger",
+    "ScorpionTripleStinger",
+    "WaspFrenzy"
+   ]
+  }
+ },
+ "SD_Mission3": {
+  "normal": {
+   "boss": [
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanSkewer",
+    "PitLordSmash"
+   ],
+   "ranked": [
+    "DragonTripleShot",
+    "HumanCleave",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanSkewer",
+    "HumanSpinStrike",
+    "MinoMelee",
+    "MinoWave",
+    "PitLordSmash",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "WaspFrenzy",
+    "WyrmScreech",
+    "WyrmSwipeL"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanMeleeL",
+    "HumanSkewer",
+    "PitLordSmash"
+   ],
+   "ranked": [
+    "DragonIceSalvo",
+    "DragonPoisonCloud",
+    "HumanEnfeebleStrike",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanQuickStrike",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanStealth",
+    "MinoMelee",
+    "MinoWave",
+    "PitLordSmash",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "ScorpionTripleStinger",
+    "WaspFrenzy",
+    "WyrmSwipeL"
+   ]
+  }
+ },
+ "SD_Mission4": {
+  "normal": {
+   "boss": [
+    "OasisSummonPuck",
+    "WarlockBlast",
+    "WarlockStorm"
+   ],
+   "ranked": [
+    "OasisSummonPuck",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockShot",
+    "WarlockStorm"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "OasisSummonPuck",
+    "WarlockStorm"
+   ],
+   "ranked": [
+    "OasisSummonPuck",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "ScorpionTripleStinger",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockShot",
+    "WarlockStorm"
+   ]
+  }
+ },
+ "SD_Mission5": {
+  "normal": {
+   "boss": [
+    "SandWormMeleeL"
+   ],
+   "ranked": [
+    "HumanFireball",
+    "HumanIceball",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "SandWormMelee",
+    "SandWormMeleeL",
+    "SandWormShot",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "SkeletonMeleeS",
+    "SpawnWasp1",
+    "SpawnWasp2",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockShot",
+    "WaspFrenzy"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "SandWormMeleeL"
+   ],
+   "ranked": [
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanIceball",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "HumanVineNova",
+    "SandWormMelee",
+    "SandWormMeleeL",
+    "SandWormShot",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "ScorpionTripleStinger",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "SkeletonMeleeS",
+    "SpawnWasp1",
+    "SpawnWasp2",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockShot",
+    "WaspFrenzy"
+   ]
+  }
+ },
+ "SD_Mission6": {
+  "normal": {
+   "boss": [
+    "GhostCharge",
+    "GhostMeleeM",
+    "GhostShotBoss",
+    "GhostVampMelee"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "GhostCharge",
+    "GhostMeleeM",
+    "GhostShotBoss",
+    "GhostVampMelee",
+    "MimicFlame",
+    "MimicMelee",
+    "PlatformFireBlast",
+    "PlatformFireShot",
+    "PlatformIceBlast",
+    "PlatformIceShot",
+    "PlatformMeleeL",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "GhostCharge",
+    "GhostMeleeM",
+    "GhostShotBoss",
+    "GhostVampMelee"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "GhostCharge",
+    "GhostMeleeM",
+    "GhostShotBoss",
+    "GhostVampMelee",
+    "MimicFlame",
+    "MimicMelee",
+    "PlatformFireBlast",
+    "PlatformFireShot",
+    "PlatformIceBlast",
+    "PlatformIceShot",
+    "PlatformMeleeL",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  }
+ },
+ "JC_Mission1": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "HumanFireNova",
+    "HumanFlames",
+    "MageSummonBomb",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "HumanFireBlast",
+    "HumanFireNova",
+    "MageSummonBomb",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1"
+   ]
+  }
+ },
+ "JC_Mission2": {
+  "normal": {
+   "boss": [
+    "BoneGolemShot",
+    "BoneGolemShotFast",
+    "DreadMelee",
+    "DreadSlam",
+    "MummyMeleeL",
+    "MummySmashWave"
+   ],
+   "ranked": [
+    "BoneGolemShot",
+    "BoneGolemShotFast",
+    "DreadMelee",
+    "DreadSlam",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "HumanCleave",
+    "HumanIceball",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanSpinStrike",
+    "MummyMeleeL",
+    "MummySmashWave"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "BoneGolemShot",
+    "BoneGolemShotFast",
+    "DreadMelee",
+    "DreadSlam",
+    "MummyMeleeL",
+    "MummySmashWave"
+   ],
+   "ranked": [
+    "BoneGolemShot",
+    "BoneGolemShotFast",
+    "DreadMelee",
+    "DreadSlam",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "HumanCleave",
+    "HumanEnfeebleStrike",
+    "HumanIceball",
+    "HumanMaceSlam",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSnare",
+    "HumanStaggerStrike",
+    "HumanStealth",
+    "MummyMeleeL",
+    "MummySmashWave"
+   ]
+  }
+ },
+ "JC_Mission3": {
+  "normal": {
+   "boss": [],
+   "ranked": [
+    "DreadMelee",
+    "MinoWave"
+   ]
+  },
+  "dread": {
+   "boss": [],
+   "ranked": [
+    "DreadMelee",
+    "MinoWave"
+   ]
+  }
+ },
+ "JC_Mission4": {
+  "normal": {
+   "boss": [
+    "BruteMelee2",
+    "BruteShot2"
+   ],
+   "ranked": [
+    "BruteMelee2",
+    "BruteShot2",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "BruteMelee2",
+    "BruteShot2"
+   ],
+   "ranked": [
+    "BruteMelee2",
+    "BruteShot2",
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  }
+ },
+ "JC_Mission5": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DogCyclone",
+    "DogMaceStrike",
+    "DogMeleeLR",
+    "DogPoisonStrike",
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "DreadMelee",
+    "HumanFireBlast",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanSkewer",
+    "LizardJumpSlam",
+    "LizardMeleeL",
+    "MinoWave",
+    "PhantomAxeMelee",
+    "PhantomCleave",
+    "PhantomFireBomb",
+    "PhantomHeal",
+    "PhantomMaceMelee",
+    "PhantomRoot",
+    "PhantomShot",
+    "PhantomSkewer",
+    "PhantomSmash",
+    "PhantomSwordMelee",
+    "PhantomToughShout",
+    "PhantomWarcry"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DogCyclone",
+    "DogMeleeLR",
+    "DogPoisonStrike",
+    "DogQuickStrike",
+    "DogStealth",
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "DreadMelee",
+    "HumanFireNova",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeteorball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout",
+    "LizardJumpSlam",
+    "LizardMeleeL",
+    "LizardStaggerStrike",
+    "MinoWave",
+    "PhantomAxeMelee",
+    "PhantomCleave",
+    "PhantomFireBomb",
+    "PhantomHeal",
+    "PhantomMaceMelee",
+    "PhantomRoot",
+    "PhantomShot",
+    "PhantomSkewer",
+    "PhantomSmash",
+    "PhantomSwordMelee",
+    "PhantomToughShout",
+    "PhantomWarcry"
+   ]
+  }
+ },
+ "JC_Mission6": {
+  "normal": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "ImpMeleeS",
+    "ImpShot"
+   ],
+   "ranked": [
+    "AbomMelee",
+    "AbomMeleeL",
+    "AbomSmash",
+    "AbomSmashWave",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DogCyclone",
+    "DogMaceStrike",
+    "DogMeleeLR",
+    "DogPoisonStrike",
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "DreadMelee",
+    "HumanFireBlast",
+    "HumanFireball",
+    "HumanIceball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "HumanSkewer",
+    "ImpMeleeS",
+    "ImpShot",
+    "LizardCleave",
+    "LizardJumpSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "MinoWave",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonSkewer",
+    "SummonDreamCreatures"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "ImpMeleeS",
+    "ImpShot"
+   ],
+   "ranked": [
+    "AbomMelee",
+    "AbomMeleeL",
+    "AbomSmash",
+    "AbomSmashWave",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DogCyclone",
+    "DogMeleeLR",
+    "DogPoisonStrike",
+    "DogQuickStrike",
+    "DogStealth",
+    "DragonBreath",
+    "DragonMeteorShot",
+    "DragonSwipeL",
+    "DreadMelee",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanIceball",
+    "HumanJumpSlam",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMage",
+    "HumanMeteorball",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonball",
+    "HumanSelfHeal",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "HumanToughShout",
+    "HumanVineNova",
+    "ImpMeleeS",
+    "ImpShot",
+    "LizardCleave",
+    "LizardJumpSlam",
+    "LizardMaceSlam",
+    "LizardMeleeL",
+    "LizardMeleeM",
+    "LizardSkewer",
+    "LizardStaggerStrike",
+    "LizardToughShout",
+    "MinoWave",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "SkeletonFireNova",
+    "SkeletonFireball",
+    "SkeletonMeleeM",
+    "SkeletonMeleeMage",
+    "SkeletonPoisonCloud",
+    "SkeletonSkewer",
+    "SkeletonSmash",
+    "SkeletonStaggerStrike",
+    "SummonDreamCreatures",
+    "SummonSpirit"
+   ]
+  }
+ },
+ "JC_Mission7": {
+  "normal": {
+   "boss": [
+    "AuraMelee",
+    "StatueShot"
+   ],
+   "ranked": [
+    "AuraMelee",
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "HumanFireNova",
+    "HumanFlames",
+    "MageSummonBomb",
+    "ScorpionHeavy",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "StatueShot",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "AuraMelee",
+    "StatueShot"
+   ],
+   "ranked": [
+    "AuraMelee",
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "HumanFireBlast",
+    "HumanFireNova",
+    "MageSummonBomb",
+    "ScorpionHeavy",
+    "ScorpionStinger",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "StatueShot",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  }
+ },
+ "JC_Mission8": {
+  "normal": {
+   "boss": [
+    "FirePitMelee",
+    "HumanMeleeL",
+    "ImperialBombDrop"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DreadMelee",
+    "FirePitMelee",
+    "HumanFireNova",
+    "HumanFlames",
+    "HumanMeleeL",
+    "ImperialBombDrop",
+    "MageSummonBomb",
+    "MinoWave",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "FirePitMelee",
+    "HumanMeleeL",
+    "ImperialBombDrop"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DreadMelee",
+    "FirePitMelee",
+    "HumanFireBlast",
+    "HumanFireNova",
+    "HumanMeleeL",
+    "ImperialBombDrop",
+    "MageSummonBomb",
+    "MinoWave",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  }
+ },
+ "JC_Mission9": {
+  "normal": {
+   "boss": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMeleeLR",
+    "PhantomRoot",
+    "PhantomShot"
+   ],
+   "ranked": [
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "HumanCleave",
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanIceball",
+    "HumanMeleeLR",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanSpinStrike",
+    "PhantomRoot",
+    "PhantomShot",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanCyclone",
+    "HumanHawkStrike",
+    "HumanMeleeLR",
+    "PhantomRoot",
+    "PhantomShot"
+   ],
+   "ranked": [
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "HumanCleave",
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanHawkStrike",
+    "HumanIceball",
+    "HumanMaceSlam",
+    "HumanMeleeLR",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSnare",
+    "HumanStaggerStrike",
+    "HumanStealth",
+    "PhantomRoot",
+    "PhantomShot",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  }
+ },
+ "JC_Mission10": {
+  "normal": {
+   "boss": [
+    "BoneGolemStorm",
+    "BoneGolemStormOffset",
+    "DragonFloatingFlare",
+    "DragonIceBlast",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "BoneGolemStorm",
+    "BoneGolemStormOffset",
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DragonFloatingFlare",
+    "DragonIceBlast",
+    "DragonSwipeL",
+    "DreadMelee",
+    "MinoWave",
+    "ScorpionHeavy"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "BoneGolemStorm",
+    "BoneGolemStormOffset",
+    "DragonFloatingFlare",
+    "DragonIceBlast",
+    "DragonIceNova",
+    "DragonSwipeL"
+   ],
+   "ranked": [
+    "BoneGolemStorm",
+    "BoneGolemStormOffset",
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DragonFloatingFlare",
+    "DragonIceBlast",
+    "DragonIceNova",
+    "DragonSwipeL",
+    "DreadMelee",
+    "MinoWave",
+    "ScorpionHeavy",
+    "ScorpionStinger"
+   ]
+  }
+ },
+ "JC_Mission11": {
+  "normal": {
+   "boss": [
+    "HumanMeleeL",
+    "HumanSkewer",
+    "HumanStaggerStrike",
+    "PhantomShot"
+   ],
+   "ranked": [
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "HumanCleave",
+    "HumanIceball",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanSkewer",
+    "HumanSpinStrike",
+    "HumanStaggerStrike",
+    "PhantomShot",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanMeleeL",
+    "HumanSkewer",
+    "PhantomShot"
+   ],
+   "ranked": [
+    "GoblinFlames",
+    "GoblinMeleeM",
+    "HumanCleave",
+    "HumanEnfeebleStrike",
+    "HumanIceball",
+    "HumanMaceSlam",
+    "HumanMeleeL",
+    "HumanMeleeM",
+    "HumanMeleeMR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "HumanSnare",
+    "HumanStaggerStrike",
+    "HumanStealth",
+    "PhantomShot",
+    "RaptorFlameBlast",
+    "RaptorMeleeM",
+    "RaptorPounce"
+   ]
+  }
+ },
+ "JC_Mini1": {
+  "normal": {
+   "boss": [
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "PhantomShot",
+    "PhantomToughShout"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DreadMelee",
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanFireNova",
+    "HumanFlames",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "MageSummonBomb",
+    "MinoWave",
+    "PhantomShot",
+    "PhantomToughShout",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "PhantomShot",
+    "PhantomToughShout"
+   ],
+   "ranked": [
+    "BruteHeavy",
+    "BruteMelee1",
+    "BruteShot",
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "DreadMelee",
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanFireBlast",
+    "HumanFireNova",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "MageSummonBomb",
+    "MinoWave",
+    "PhantomShot",
+    "PhantomToughShout",
+    "ScorpionHeavy",
+    "ScorpionMelee",
+    "ScorpionStinger",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  }
+ },
+ "JC_Mini2": {
+  "normal": {
+   "boss": [
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "PhantomShot",
+    "PhantomToughShout"
+   ],
+   "ranked": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanIceball",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonStrike",
+    "HumanPoisonball",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "MageSummonBomb",
+    "PhantomShot",
+    "PhantomToughShout",
+    "ScorpionHeavy",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  },
+  "dread": {
+   "boss": [
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanPoisonStrike",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "PhantomShot",
+    "PhantomToughShout"
+   ],
+   "ranked": [
+    "DemonCyclone",
+    "DemonHawkStrike",
+    "DemonMelee",
+    "HumanCyclone",
+    "HumanEnfeebleStrike",
+    "HumanFireBlast",
+    "HumanFireNova",
+    "HumanFireball",
+    "HumanFlames",
+    "HumanGroupHoT",
+    "HumanIceball",
+    "HumanMeleeL",
+    "HumanMeleeLR",
+    "HumanMeleeMage",
+    "HumanNova",
+    "HumanPoisonCloud",
+    "HumanPoisonStrike",
+    "HumanPoisonball",
+    "HumanQuickStrike",
+    "HumanSkewer",
+    "HumanVineNova",
+    "MageSummonBomb",
+    "PhantomShot",
+    "PhantomToughShout",
+    "ScorpionHeavy",
+    "ScorpionStinger",
+    "ShadeHarrierSpawn",
+    "ShadePuckSpawn",
+    "ShieldArmor",
+    "ShieldBash",
+    "ShieldMelee1",
+    "WarlockBlast",
+    "WarlockHeal",
+    "WarlockMelee1",
+    "WarlockSummonBomb"
+   ]
+  }
+ }
+}

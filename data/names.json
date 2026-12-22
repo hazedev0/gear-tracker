@@ -1,0 +1,197 @@
+{
+ "AC_Mission1": {
+  "Ancient Gold Dragon (Boss)": "Grand Marshal Sythokahn"
+ },
+ "AC_Mission2": {
+  "Dread Lord Verus": "Dread Paladin Lothyr"
+ },
+ "AC_Mission3": {
+  "Ancient Gray Dragon": "General Sythoryll"
+ },
+ "AC_Mission5": {
+  "Ancient Black Dragon": "Legion Commander Sythrog",
+  "Ancient Silver Dragon": "Air Commander Sykloth"
+ },
+ "BT_Mission1": {
+  "Bandit Twin": "Delexa & Pelanda"
+ },
+ "BT_Mission2": {
+  "Svagg": "Sergeant Svagg"
+ },
+ "BT_Mission3": {
+  "Meylour Summoner": "Tessa, The High Witch"
+ },
+ "BT_Mission4": {
+  "Steward Horst (Boss)": "Steward of Felbridge"
+ },
+ "CH_Mission1": {
+  "Young Gray Dragon": "Ravenous Drake"
+ },
+ "CH_Mission2": {
+  "Dog Chieftain": "Kamak the Packlord"
+ },
+ "CH_Mission3": {
+  "Red Ghost Lord": "Cornelius Hocke"
+ },
+ "CH_Mission4": {
+  "Greater Skeleton Boss": "Lord Tilly"
+ },
+ "CH_Mission5": {
+  "Demon Maligner": "Nephit the Great and Wise"
+ },
+ "CH_Mission6": {
+  "Mummy Boss": "Dottore Aeschius"
+ },
+ "CH_Mission7": {
+  "Bone Dragon": "Nephit the Terrible"
+ },
+ "CH_Mission8": {
+  "Jackal Chieftain (Boss)": "Rafhiu the Liberator"
+ },
+ "CraftTownTutorial": {
+  "Goblin Shaman Hood": "Ranik, The Geomancer"
+ },
+ "DreamDragonDungeon": {
+  "Young Dream Dragon": "Sythokhan’s Dream"
+ },
+ "EG_Mission1": {
+  "Ashen Dryad Wizard": "Ashen Mother"
+ },
+ "EG_Mission3": {
+  "Sea Dragon": "Meylour's Sacrifice"
+ },
+ "EG_Mission4": {
+  "Priest of Krassnil (Boss)": "Gohzani Priest of Meylour"
+ },
+ "EG_Mission5": {
+  "Priest of Krassnil (Boss)": "Ahjani, Priest of Meylour"
+ },
+ "GhostBossDungeon": {
+  "Gray Ghost Lord": "Nephit"
+ },
+ "GoblinRiverDungeon": {
+  "Tak-Ogg": "Chief Tourzahl"
+ },
+ "JC_Mini1": {
+  "Tower Guard Captain": "Lotte, The 1st Daughter"
+ },
+ "JC_Mini2": {
+  "Tower Guard Captain": "Tanja, The 2nd Daughter"
+ },
+ "JC_Mission1": {
+  "Imperial Champion": "Imperial Commander Grahl"
+ },
+ "JC_Mission10": {
+  "Temple Dragon": "General Sytherix, Retired"
+ },
+ "JC_Mission11": {
+  "Brigand Champ": "Davan Longcut"
+ },
+ "JC_Mission2": {
+  "Greater Bone Golem": "Seelie Ravager & Mortis Golem"
+ },
+ "JC_Mission3": {
+  "Defector Mage": "Prince Friedrich Hocke"
+ },
+ "JC_Mission4": {
+  "Sewer King": "The Gutter Lord"
+ },
+ "JC_Mission5": {
+  "Portal Master": "An'Irus, Seelie Lord"
+ },
+ "JC_Mission6": {
+  "Nightmare Dragon": "The Last Bad Dream"
+ },
+ "JC_Mission7": {
+  "Emperor": "Emperor Sigismund Hocke"
+ },
+ "JC_Mission8": {
+  "Barracks Captain": "Commander Hagen"
+ },
+ "JC_Mission9": {
+  "Bandit Twin": "Shadow of Authority & Shadow of Discipline"
+ },
+ "OMM_Mission1": {
+  "Hobgoblin Chief": "Red Fang"
+ },
+ "OMM_Mission10": {
+  "Gray Dragon": "Sveyl, Meylour's Chosen"
+ },
+ "OMM_Mission11": {
+  "Rock Hulk King": "Avatar of Meylour"
+ },
+ "OMM_Mission12": {
+  "Rock Cyclops Chieftain": "Meylour"
+ },
+ "OMM_Mission2": {
+  "Insane Villager": "Sindra"
+ },
+ "OMM_Mission3": {
+  "Cyclops Chieftain": "Gaze of Meylour"
+ },
+ "OMM_Mission4": {
+  "Black Ghost Lord": "Watchman Siggard"
+ },
+ "OMM_Mission5": {
+  "White Dragon": "General Svahl"
+ },
+ "OMM_Mission6": {
+  "Red Dragon": "Svael the Glorious"
+ },
+ "OMM_Mission7": {
+  "Sun Griffon": "Transcendent Gnole"
+ },
+ "OMM_Mission8": {
+  "Rock Cyclops Chieftain": "Overseer"
+ },
+ "OMM_Mission9": {
+  "Hobgoblin MiniBoss": "Goblin Taskmaster",
+  "Moon Griffon": "Scion of Meylour"
+ },
+ "SD_Mission1": {
+  "Amenrahtep": "Pharoh Amenrahtep"
+ },
+ "SD_Mission2": {
+  "Scarab Scorpion": "Enormous Sandspawn"
+ },
+ "SD_Mission3": {
+  "Dune Wyrm": "The Pit Lord",
+  "Pitlord": "AlVaeraz & Champion of the Sun"
+ },
+ "SD_Mission4": {
+  "Shazarai Visier": "Dejih the Ogre-Magus"
+ },
+ "SD_Mission5": {
+  "Greater Sand Worm": "Sand Leviathan"
+ },
+ "SD_Mission6": {
+  "Keeper": "The Prime Builder"
+ },
+ "SRN_Mission1": {
+  "Lizard Lord": "Tuatara Commander"
+ },
+ "SRN_Mission2": {
+  "Swamp King": "Lord Yornak"
+ },
+ "SRN_Mission3": {
+  "Young Green Dragon": "General Svar"
+ },
+ "SRN_Mission4": {
+  "Ooyak": "Brood Mother"
+ },
+ "SRN_Mission5": {
+  "Great Lizard Lord": "Grand Vizier Hslat"
+ },
+ "SRN_Mission6": {
+  "Devourer Great": "Devourer Queen"
+ },
+ "SRN_Mission7": {
+  "Green Dragon": "General Svath"
+ },
+ "SwampRoadConnectionMission": {
+  "Arachnae": "Hsalt's Pride"
+ },
+ "TutorialDungeon": {
+  "Tak-Ugo": "Tag Ugo"
+ }
+}

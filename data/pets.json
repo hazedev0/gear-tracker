@@ -1,0 +1,434 @@
+{
+"1": {
+"cls": "Bird",
+"gf": true,
+"gold": false,
+"n": "Great Horned Owl"
+},
+"10": {
+"cls": "Ghost",
+"gf": true,
+"gold": false,
+"n": "Rapacious Specter"
+},
+"11": {
+"cls": "Ghost",
+"gf": true,
+"gold": false,
+"n": "Wailing Phantom"
+},
+"12": {
+"cls": "Ghost",
+"gf": true,
+"gold": false,
+"n": "Soaring Howler"
+},
+"13": {
+"cls": "Bird",
+"gf": true,
+"gold": false,
+"n": "Serendipitous Garuda"
+},
+"14": {
+"cls": "Ancient",
+"gf": true,
+"gold": false,
+"n": "Firebrand Elemental"
+},
+"15": {
+"cls": "Bird",
+"gf": false,
+"gold": true,
+"n": "Burrowing Owl"
+},
+"16": {
+"cls": "Ancient",
+"gf": false,
+"gold": true,
+"n": "Midas Angel"
+},
+"17": {
+"cls": "Bird",
+"gf": false,
+"gold": true,
+"n": "Golden Kestrel"
+},
+"18": {
+"cls": "Bird",
+"gf": false,
+"gold": true,
+"n": "Piping Corvus"
+},
+"19": {
+"cls": "Ancient",
+"gf": false,
+"gold": true,
+"n": "Extravagant Efrit"
+},
+"2": {
+"cls": "Ancient",
+"gf": true,
+"gold": false,
+"n": "Questing Cherub"
+},
+"20": {
+"cls": "Dragon",
+"gf": false,
+"gold": true,
+"n": "Ivory Draconic Remnant"
+},
+"21": {
+"cls": "Dragon",
+"gf": false,
+"gold": true,
+"n": "Fucanglong"
+},
+"22": {
+"cls": "Dragon",
+"gf": false,
+"gold": true,
+"n": "Divulgent  Dragonnette"
+},
+"23": {
+"cls": "Ancient",
+"gf": false,
+"gold": true,
+"n": "Diamond-dust Pixie"
+},
+"24": {
+"cls": "Ghost",
+"gf": false,
+"gold": true,
+"n": "Avaricious Phantom"
+},
+"25": {
+"cls": "Ghost",
+"gf": false,
+"gold": true,
+"n": "Sinful Specter"
+},
+"26": {
+"cls": "Ghost",
+"gf": false,
+"gold": true,
+"n": "Golden Macaque"
+},
+"27": {
+"cls": "Bird",
+"gf": false,
+"gold": true,
+"n": "Fortune-favored Firebird"
+},
+"28": {
+"cls": "Ancient",
+"gf": false,
+"gold": true,
+"n": "Incandescent Spirit"
+},
+"29": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Saw-Whet Owl"
+},
+"3": {
+"cls": "Bird",
+"gf": true,
+"gold": false,
+"n": "Hunting Falcon"
+},
+"30": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Ingenious  Seraph"
+},
+"31": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Mountain Caracara"
+},
+"32": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Nightfall Crow"
+},
+"33": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Brilliant Genie"
+},
+"34": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Ingenious Skeletal Construct"
+},
+"35": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Shenlong"
+},
+"36": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Savvy Wyrmspawn"
+},
+"37": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Seafoam Nymph"
+},
+"38": {
+"cls": "Ghost",
+"gf": false,
+"gold": false,
+"n": "Patchwork Apparition"
+},
+"39": {
+"cls": "Ghost",
+"gf": false,
+"gold": false,
+"n": "Fearsome Banshee"
+},
+"4": {
+"cls": "Bird",
+"gf": true,
+"gold": false,
+"n": "Acquisitive Rook"
+},
+"40": {
+"cls": "Ghost",
+"gf": false,
+"gold": false,
+"n": "Flying Mangabey"
+},
+"41": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Masterful Benu"
+},
+"42": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Coalseared Spirit"
+},
+"43": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Spectacled Owl"
+},
+"44": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Battle Cherub"
+},
+"45": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Cryptic Forest-falcon"
+},
+"46": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Sylvan Raven"
+},
+"47": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Virtuoso Marid"
+},
+"48": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Exemplary Draconic Skeleton"
+},
+"49": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Tianlong"
+},
+"5": {
+"cls": "Ancient",
+"gf": true,
+"gold": false,
+"n": "Ravening Djinn"
+},
+"50": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Sophic Whelp"
+},
+"51": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Sagacious  Sprite"
+},
+"52": {
+"cls": "Ghost",
+"gf": false,
+"gold": false,
+"n": "Avid Eidolon"
+},
+"53": {
+"cls": "Ghost",
+"gf": false,
+"gold": false,
+"n": "Scholarly Shade"
+},
+"54": {
+"cls": "Ghost",
+"gf": false,
+"gold": false,
+"n": "Winged Capuchin"
+},
+"55": {
+"cls": "Bird",
+"gf": false,
+"gold": false,
+"n": "Sacred Phoenix"
+},
+"56": {
+"cls": "Ancient",
+"gf": false,
+"gold": false,
+"n": "Scintilating Spirit"
+},
+"57": {
+"cls": "HalloweenNormal",
+"gf": true,
+"gold": false,
+"n": "Bewildered Jack-O"
+},
+"58": {
+"cls": "HalloweenNormal",
+"gf": false,
+"gold": true,
+"n": "Menacing Jack-O"
+},
+"59": {
+"cls": "HalloweenNormal",
+"gf": false,
+"gold": false,
+"n": "Cyclops Jack-O"
+},
+"6": {
+"cls": "Dragon",
+"gf": true,
+"gold": false,
+"n": "Omnivorous Bone Dragon"
+},
+"60": {
+"cls": "HalloweenNormal",
+"gf": false,
+"gold": false,
+"n": "Jubilant Jack-O"
+},
+"61": {
+"cls": "HalloweenHard",
+"gf": true,
+"gold": false,
+"n": "Red-Eyed Gargoyle"
+},
+"62": {
+"cls": "HalloweenHard",
+"gf": false,
+"gold": true,
+"n": "Yellow-Eyed Gargoyle"
+},
+"63": {
+"cls": "HalloweenHard",
+"gf": false,
+"gold": false,
+"n": "Blue-Eyed Gargoyle"
+},
+"64": {
+"cls": "HalloweenHard",
+"gf": false,
+"gold": false,
+"n": "Green-Eyed Gargoyle"
+},
+"65": {
+"cls": "SigilLegendary01",
+"gf": false,
+"gold": true,
+"n": "Darkheart Apparition"
+},
+"66": {
+"cls": "Lockbox01",
+"gf": true,
+"gold": false,
+"n": "Dreamscale Dragonette"
+},
+"67": {
+"cls": "SigilRare01",
+"gf": true,
+"gold": false,
+"n": "Accursed Counselor"
+},
+"68": {
+"cls": "SigilRare01",
+"gf": false,
+"gold": true,
+"n": "Ruined Counselor"
+},
+"69": {
+"cls": "SigilRare01",
+"gf": false,
+"gold": false,
+"n": "Hexed Counselor"
+},
+"7": {
+"cls": "Dragon",
+"gf": true,
+"gold": false,
+"n": "Zhulong"
+},
+"70": {
+"cls": "SigilRare01",
+"gf": false,
+"gold": false,
+"n": "Doomed Counselor"
+},
+"71": {
+"cls": "Dragon",
+"gf": false,
+"gold": false,
+"n": "Codex Dragon"
+},
+"72": {
+"cls": "Lockbox01",
+"gf": true,
+"gold": true,
+"n": "Neo's Minnos"
+},
+"8": {
+"cls": "Dragon",
+"gf": true,
+"gold": false,
+"n": "Vigilent Whelpling"
+},
+"9": {
+"cls": "Ancient",
+"gf": true,
+"gold": false,
+"n": "Flame Fey"
+}
+}

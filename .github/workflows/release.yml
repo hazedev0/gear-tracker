@@ -1,0 +1,87 @@
+# Builds the Windows app on GitHub's own machines when a version tag (v0.1.0, v0.2.0...) is
+# pushed, and publishes it as a GitHub Release with:
+#   - the installer and a portable zip,
+#   - SHA256SUMS.txt (checksums of both),
+#   - a signed build attestation tying each file to this repo, the tagged commit and this
+#     workflow, which anyone can check with `gh attestation verify`.
+#
+# To release: set the same version in Cargo.toml ([workspace.package]) and app/tauri.conf.json,
+# commit, then: git tag v0.2.0 && git push origin v0.2.0
+
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write # create the Release
+  id-token: write # sign the attestation
+  attestations: write # store the attestation
+  artifact-metadata: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check the tag matches the app's version
+        run: |
+          $tag = "${{ github.ref_name }}".TrimStart("v")
+          $tauri = (Get-Content app/tauri.conf.json -Raw | ConvertFrom-Json).version
+          $cargo = (Select-String -Path Cargo.toml -Pattern '^version\s*=\s*"([^"]+)"').Matches[0].Groups[1].Value
+          if ($tag -ne $tauri -or $tag -ne $cargo) {
+            Write-Output "::error::Tag $tag, app/tauri.conf.json $tauri, Cargo.toml $cargo: set all three to the same version"
+            exit 1
+          }
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Run the tests
+        run: cargo test -p dbt-core
+
+      - name: Build the app and installer
+        working-directory: app
+        run: npx --yes @tauri-apps/cli@2 build --bundles nsis
+
+      - name: Package
+        run: |
+          $v = "${{ github.ref_name }}"
+          New-Item -ItemType Directory dist | Out-Null
+          $setup = Get-ChildItem target/release/bundle/nsis/*-setup.exe | Select-Object -First 1
+          Copy-Item $setup.FullName "dist/DB-Gear-Tracker-$v-setup.exe"
+          # Portable: the exe finds data/ next to itself.
+          New-Item -ItemType Directory portable | Out-Null
+          Copy-Item target/release/dbt-gear-tracker.exe portable/
+          Copy-Item -Recurse data portable/data
+          Compress-Archive -Path portable/* -DestinationPath "dist/DB-Gear-Tracker-$v-portable.zip"
+          Get-ChildItem dist -File | ForEach-Object {
+            "$((Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower())  $($_.Name)"
+          } | Set-Content -Encoding ascii dist/SHA256SUMS.txt
+          Get-Content dist/SHA256SUMS.txt
+
+      - name: Attest where the files were built
+        uses: actions/attest@v4
+        with:
+          subject-path: |
+            dist/*.exe
+            dist/*.zip
+
+      - name: Publish the Release
+        uses: softprops/action-gh-release@v3
+        with:
+          files: dist/*
+          generate_release_notes: true
+          body: |
+            Built by [this workflow run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}) from commit ${{ github.sha }}, on GitHub's own Windows machine.
+
+            **Check a download:**
+            - Checksum: in PowerShell, `Get-FileHash <file>` must match the line in `SHA256SUMS.txt`.
+            - Origin: with the [GitHub CLI](https://cli.github.com), `gh attestation verify <file> --repo ${{ github.repository }}` confirms the file was built here from this repo's code.
+
+            The app isn't code-signed, so Windows SmartScreen may say "unknown publisher": choose *More info* > *Run anyway*. It needs [Npcap](https://npcap.com) installed.

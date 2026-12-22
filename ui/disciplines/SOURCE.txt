@@ -1,0 +1,6 @@
+Discipline icons: the Portrait-<key> art from the Dungeon Blitz R wiki, rendered to 128 px PNG by a browser (headless Edge, transparent background) so the gradients
+and colours match the wiki.
+Source: https://wiki.dungeonblitzr.theminesa.studio/disciplines/ (data/character.json lists the
+disciplines; the art is at /assets/c0dd9d7b45612a0b02171614cceded80dc9f6adc/wiki-assets/icons/portraits/Portrait-<key>.svg).
+Keys are the game's discipline names (16_NodeTypes.xml); the names shown are in core/src/store.rs DISCIPLINES.
+

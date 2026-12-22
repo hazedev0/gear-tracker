@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DB Gear Tracker</title>
+<link rel="stylesheet" href="style.css" />
+<script src="common.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<div class="app">
+  <nav class="side">
+    <div class="brand"><img src="icon.png" alt="" />DB Gear Tracker</div>
+    <button class="tab active" data-tab="now">Now</button>
+    <button class="tab" data-tab="builds">Builds</button>
+    <button class="tab" data-tab="planner">Farm planner</button>
+    <button class="tab" data-tab="stats">Luck &amp; stats</button>
+    <button class="tab" data-tab="settings">Settings</button>
+    <div class="grow"></div>
+    <div class="status" id="status">Starting…</div>
+  </nav>
+  <main class="main">
+    <div class="toolbar">
+      <label class="muted small">Character
+        <select id="charPick"></select>
+      </label>
+      <span id="gfNow" class="badge"></span>
+      <span id="collectNow"></span>
+      <span class="grow"></span>
+      <button id="ovToggle" title="Ctrl+Shift+G">Show overlay</button>
+    </div>
+    <div id="updateBar" class="updatebar hidden"></div>
+    <section id="tab-now"></section>
+    <section id="tab-builds" class="hidden"></section>
+    <section id="tab-planner" class="hidden"></section>
+    <section id="tab-stats" class="hidden"></section>
+    <section id="tab-settings" class="hidden"></section>
+  </main>
+</div>
+</body>
+</html>

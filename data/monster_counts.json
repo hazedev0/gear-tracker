@@ -1,0 +1,703 @@
+{
+ "AC_Mission1": {
+  "Ancient Gold Dragon (Boss)": 1,
+  "Ancient Gold Dragon (Mini Boss)": 1,
+  "Castle Carnisaur": 6,
+  "Castle Lizard Heavy": 13,
+  "Castle Lizard Master": 3,
+  "Dread Champion": 1,
+  "Dread Paladin": 9
+ },
+ "AC_Mission2": {
+  "Castle Carnisaur": 10,
+  "Castle Lizard Heavy": 14,
+  "Castle Lizard Master": 2,
+  "Dread Champion": 1,
+  "Dread Lord Verus": 1,
+  "Dread Paladin": 9
+ },
+ "AC_Mission3": {
+  "Ancient Gray Dragon": 1,
+  "Spirit Goblin Axe": 4,
+  "Spirit Goblin Brute": 2,
+  "Spirit Goblin Chief": 1,
+  "Spirit Goblin Lord": 2,
+  "Spirit Goblin Shaman": 3,
+  "Spirit Sergeant": 7,
+  "SpiritCenturion": 5
+ },
+ "AC_Mission4": {
+  "Nephit (Boss)": 1,
+  "Spirit Goblin Axe": 7,
+  "Spirit Goblin Brute": 1,
+  "Spirit Goblin Shaman": 3,
+  "Spirit Sergeant": 10,
+  "SpiritCenturion": 6
+ },
+ "AC_Mission5": {
+  "Ancient Black Dragon": 1,
+  "Ancient Silver Dragon": 1,
+  "Ashen Dryad": 1,
+  "Castle Carnisaur": 2,
+  "Castle Lizard Heavy": 7,
+  "Dog Rogue": 1,
+  "Dread Champion": 1,
+  "Dread Paladin": 15,
+  "Gray Ghost Lord": 1,
+  "Jackal Alpha": 1,
+  "Spirit Goblin Axe": 2,
+  "Spirit Goblin Chief": 1,
+  "Spirit Goblin Shaman": 2,
+  "Spirit Sergeant": 4,
+  "SpiritCenturion": 1,
+  "Young Wyrm": 1
+ },
+ "AC_Mission6": {
+  "Ashen Dryad": 4,
+  "Astral Rift": 2,
+  "Great PyrFiend": 1,
+  "Hobgoblin Brute": 5,
+  "Lion Alpha": 3,
+  "Nephit (Boss)": 2,
+  "Nephit (Lieutenant)": 2,
+  "PyrFiend": 2,
+  "Storm Cyclops": 1
+ },
+ "BT_Mission1": {
+  "Bandit": 19,
+  "Bandit Twin": 2,
+  "Bandit Warrior": 1,
+  "Bandit Wizard": 1
+ },
+ "BT_Mission2": {
+  "Bandit": 26,
+  "Bandit Rogue": 1,
+  "Great Spider": 1,
+  "Star Griffon": 1,
+  "Svagg": 1
+ },
+ "BT_Mission3": {
+  "Abomination": 2,
+  "Abomination Spider": 3,
+  "Bandit": 12,
+  "Meylour Mage": 6,
+  "Meylour Summoner": 1,
+  "Meylour Warrior": 1,
+  "Meylour Wizard": 1
+ },
+ "BT_Mission4": {
+  "Abomination": 6,
+  "Abomination Spider": 5,
+  "Connor": 1,
+  "Elsyn": 1,
+  "Isabelle": 1,
+  "Meylour Mage": 15,
+  "Portal Black Ghost": 10,
+  "Steward Horst (Boss)": 1
+ },
+ "BridgeTown": {
+  "Bandit": 5,
+  "Devourer Shooting": 1,
+  "Dog Alpha": 1,
+  "Greater Skeleton Elite": 1
+ },
+ "CH_MiniMission1": {
+  "Greater Skeleton Elite": 5,
+  "Greater Skeleton Sorcerer": 2,
+  "Mummy": 2,
+  "Yellow Ghost Knight": 2
+ },
+ "CH_MiniMission2": {
+  "Greater Skeleton Elite": 1,
+  "Greater Skeleton Sorcerer": 4,
+  "Red Ghost Knight": 1,
+  "Yellow Ghost Knight": 1
+ },
+ "CH_MiniMission3": {
+  "Greater Skeleton Elite": 2,
+  "Greater Skeleton Sorcerer": 1,
+  "Mummy": 3,
+  "Red Ghost Knight": 1,
+  "Yellow Ghost Knight": 1
+ },
+ "CH_MiniMission4": {
+  "Greater Skeleton Elite": 1,
+  "Greater Skeleton Sorcerer": 2,
+  "Mummy": 1,
+  "Yellow Ghost Knight": 4
+ },
+ "CH_MiniMission5": {
+  "Greater Skeleton Elite": 3,
+  "Greater Skeleton Sorcerer": 2,
+  "Infused Skeleton Sorcerer": 1,
+  "Mummy": 2,
+  "Yellow Ghost Knight": 2
+ },
+ "CH_MiniMission6": {
+  "Greater Skeleton Elite": 2,
+  "Greater Skeleton Sorcerer": 2,
+  "Mummy": 2
+ },
+ "CH_MiniMission7": {
+  "Greater Skeleton Sorcerer": 2,
+  "Infused Skeleton Sorcerer": 2
+ },
+ "CH_MiniMission8": {
+  "Greater Skeleton Sorcerer": 1,
+  "Mummy": 2,
+  "Red Ghost Knight": 3,
+  "Yellow Ghost Knight": 1
+ },
+ "CH_MiniMission9": {
+  "Greater Skeleton Elite": 2,
+  "Mummy": 2,
+  "Red Ghost Knight": 2
+ },
+ "CH_Mission1": {
+  "Dog Alpha": 8,
+  "Dog Rogue": 8,
+  "Jackal Alpha": 2,
+  "Jackal Rogue": 1,
+  "Young Gray Dragon": 1
+ },
+ "CH_Mission2": {
+  "Dog Alpha": 12,
+  "Dog Chieftain": 1,
+  "Dog Rogue": 7,
+  "Greater Skeleton Elite": 2,
+  "Greater Skeleton Sorcerer": 4,
+  "Yellow Ghost Knight": 3
+ },
+ "CH_Mission3": {
+  "Dog Alpha": 2,
+  "Greater Skeleton Elite": 3,
+  "Greater Skeleton Sorcerer": 4,
+  "Infused Skeleton Sorcerer": 3,
+  "Jackal Alpha": 2,
+  "Jackal Rogue": 2,
+  "Mummy": 1,
+  "Red Ghost Knight": 6,
+  "Red Ghost Lord": 1,
+  "Yellow Ghost Knight": 2
+ },
+ "CH_Mission4": {
+  "Greater Skeleton Boss": 1,
+  "Greater Skeleton Elite": 8,
+  "Greater Skeleton Sorcerer": 10,
+  "Yellow Ghost Knight": 7
+ },
+ "CH_Mission5": {
+  "Demon Maligner": 1,
+  "Dog Alpha": 6,
+  "Dog Rogue": 7,
+  "Greater Skeleton Elite": 2,
+  "Greater Skeleton Sorcerer": 3,
+  "Red Ghost Knight": 3
+ },
+ "CH_Mission6": {
+  "Greater Skeleton Rogue": 1,
+  "Greater Skeleton Sorcerer": 3,
+  "Infused Skeleton Elite": 4,
+  "Infused Skeleton Rogue": 2,
+  "Infused Skeleton Sorcerer": 5,
+  "Mummy": 9,
+  "Mummy Boss": 1,
+  "Red Ghost Knight": 4
+ },
+ "CH_Mission7": {
+  "Bone Dragon": 1,
+  "Dog Alpha": 3,
+  "Dog Rogue": 2,
+  "Greater Skeleton Elite": 1,
+  "Greater Skeleton Sorcerer": 1,
+  "Infused Skeleton Elite": 4,
+  "Infused Skeleton Sorcerer": 7,
+  "Jackal Alpha": 2,
+  "Jackal Rogue": 2,
+  "Red Ghost Knight": 4,
+  "Yellow Ghost Knight": 2
+ },
+ "CH_Mission8": {
+  "Dog Alpha": 1,
+  "Dog Rogue": 2,
+  "Infused Skeleton Elite": 1,
+  "Infused Skeleton Sorcerer": 5,
+  "Jackal Alpha": 4,
+  "Jackal Chieftain (Boss)": 1,
+  "Jackal Rogue": 6,
+  "Mummy": 4
+ },
+ "Castle": {
+  "Castle Carnisaur": 3,
+  "Castle Lizard Heavy": 4,
+  "Spirit Goblin Shaman": 1,
+  "Spirit Sergeant": 4
+ },
+ "CemeteryHill": {
+  "Dog Alpha": 5,
+  "Dog Rogue": 4,
+  "Greater Skeleton Elite": 2,
+  "Greater Skeleton Sorcerer": 4,
+  "Infused Skeleton Elite": 2,
+  "Infused Skeleton Sorcerer": 4,
+  "Jackal Alpha": 3,
+  "Jackal Rogue": 2,
+  "Red Ghost Knight": 2,
+  "Yellow Ghost Knight": 2
+ },
+ "CraftTownTutorial": {
+  "Goblin Hatchet": 2,
+  "Goblin Shaman Hood": 1
+ },
+ "DreamDragonDungeon": {
+  "Gray Ghost Knight": 7,
+  "Skeleton Elite": 14,
+  "Skeleton Sorcerer": 15,
+  "Young Dream Dragon": 1
+ },
+ "EG_Mission1": {
+  "Ashen Dryad": 19,
+  "Ashen Dryad Wizard": 1,
+  "Great PyrFiend": 1,
+  "PyrFiend": 8
+ },
+ "EG_Mission2": {
+  "Ashen Dryad": 14,
+  "Coalglow": 1,
+  "DesolateDevourer": 14
+ },
+ "EG_Mission3": {
+  "DesolateDevourer": 16,
+  "Fire Minotaur (Mini Boss)": 1,
+  "Priest of Krassnil (Lieutenant)": 13,
+  "Sea Dragon": 1
+ },
+ "EG_Mission4": {
+  "Priest of Krassnil (Boss)": 1,
+  "Priest of Krassnil (Lieutenant)": 16,
+  "PyrFiend": 10
+ },
+ "EG_Mission5": {
+  "DesolateDevourer": 14,
+  "Fire Minotaur (Mini Boss)": 1,
+  "Priest of Krassnil (Boss)": 1,
+  "Priest of Krassnil (Lieutenant)": 14,
+  "PyrFiend": 12
+ },
+ "EmeraldGlades": {
+  "Ashen Dryad": 1,
+  "DesolateDevourer": 4,
+  "Priest of Krassnil (Lieutenant)": 4,
+  "PyrFiend": 5
+ },
+ "GhostBossDungeon": {
+  "Goblin Brute": 2,
+  "Goblin Hatchet": 2,
+  "Goblin Shaman Hood": 5,
+  "Gray Ghost Lord": 1,
+  "Skeleton Elite": 2,
+  "Skeleton Sorcerer": 3
+ },
+ "GoblinRiverDungeon": {
+  "Goblin Brute": 7,
+  "Goblin Hatchet": 8,
+  "Goblin Shaman Hood": 5,
+  "Tak-Ogg": 1
+ },
+ "JC_Mini1": {
+  "Bone Golem": 1,
+  "Demon Reaper": 2,
+  "Greater Abyssal Stinger": 1,
+  "Greater Demon Maligner": 1,
+  "Imperial Mage": 4,
+  "Imperial Magus": 1,
+  "Shade": 3,
+  "Tower Guard Captain": 1
+ },
+ "JC_Mini2": {
+  "Greater Abyssal Stinger": 1,
+  "Greater Demon Maligner": 1,
+  "Imperial Guard": 2,
+  "Imperial Mage": 4,
+  "Imperial Magus": 1,
+  "Shade": 3,
+  "Tower Guard Captain": 1
+ },
+ "JC_Mission1": {
+  "Imperial Champion": 1,
+  "Imperial Guard": 4,
+  "Imperial Mage": 5,
+  "Shade": 7
+ },
+ "JC_Mission10": {
+  "Bone Golem": 2,
+  "Demon Reaper": 2,
+  "Greater Abyssal Stinger": 4,
+  "Greater Demon Maligner": 4,
+  "Marker": 5,
+  "Shade": 16,
+  "Temple Dragon": 1
+ },
+ "JC_Mission11": {
+  "Adult Sewer Raptor": 4,
+  "Brigand Brawler": 12,
+  "Brigand Champ": 2,
+  "Brigand Champ Marker": 2,
+  "Brigand Cryomancer": 8,
+  "Brigand Cutthroat": 12,
+  "Ratling Shaman Hood": 5
+ },
+ "JC_Mission2": {
+  "Brigand Brawler": 10,
+  "Brigand Cryomancer": 6,
+  "Brigand Cutthroat": 10,
+  "Defector Mage": 2,
+  "Greater Bone Golem": 2,
+  "Marker": 2,
+  "Ratling Shaman Hood": 4
+ },
+ "JC_Mission3": {
+  "Bone Golem": 7,
+  "Defector Mage": 5,
+  "Marker": 1,
+  "Shade": 5
+ },
+ "JC_Mission4": {
+  "Adult Sewer Raptor": 7,
+  "Ratling Shaman Hood": 5,
+  "Sewer King": 1,
+  "Shade": 2
+ },
+ "JC_Mission5": {
+  "Bone Golem": 4,
+  "Greater Demon Maligner": 6,
+  "Phantom Knight": 3,
+  "Phantom Knight Marker": 11,
+  "Portal Master": 1,
+  "Shade": 11
+ },
+ "JC_Mission6": {
+  "Abomination": 2,
+  "Dream Lizard Heavy": 3,
+  "Dream Lizard Lord": 1,
+  "Infused Skeleton Elite": 1,
+  "Infused Skeleton Sorcerer": 3,
+  "Jackal Chieftain (Mini Boss)": 1,
+  "Nightmare Dragon": 36,
+  "Priest of Krassnil (Lieutenant)": 5,
+  "Priest of Krassnil (Mini Boss)": 1,
+  "Steward Horst (Mini Boss)": 1,
+  "Temporal Dream Rift": 4
+ },
+ "JC_Mission7": {
+  "Demon Reaper": 3,
+  "Emperor": 1,
+  "Emperor Image": 10,
+  "Emperor Marker": 2,
+  "Evil Aura": 2,
+  "Greater Abyssal Stinger": 1,
+  "Greater Demon Maligner": 3,
+  "Imperial Guard": 3,
+  "Imperial Mage": 8,
+  "Imperial Magus": 2,
+  "Jade Dragon Statue": 2,
+  "Shade": 3
+ },
+ "JC_Mission8": {
+  "Barracks Captain": 1,
+  "Bone Golem": 1,
+  "Demon Reaper": 2,
+  "Fire Pit": 12,
+  "Greater Demon Maligner": 2,
+  "Imperial Guard": 4,
+  "Imperial Mage": 10,
+  "Imperial Magus": 2,
+  "Shade": 7
+ },
+ "JC_Mission9": {
+  "Adult Sewer Raptor": 3,
+  "Bandit Twin": 2,
+  "Brigand Brawler": 8,
+  "Brigand Cryomancer": 7,
+  "Brigand Cutthroat": 11,
+  "Ratling Shaman Hood": 10
+ },
+ "JadeCity": {
+  "Adult Sewer Raptor": 1,
+  "Brigand Brawler": 1,
+  "Brigand Cutthroat": 1,
+  "Imperial Guard": 4,
+  "Imperial Mage": 13,
+  "Imperial Magus": 3,
+  "Ratling Shaman Hood": 1,
+  "Shade": 9
+ },
+ "LDArena1": {
+  "Base Paladin": 3,
+  "Dark Knight": 1,
+  "Demon Reaver": 4,
+  "Shade Inquisitor": 2,
+  "Skeleton Dervish": 3,
+  "Skeleton Scourge": 3,
+  "Swamp Lifebane": 1,
+  "The Green Knight": 1
+ },
+ "NewbieRoad": {
+  "Goblin Brute": 2,
+  "Goblin Hatchet": 2,
+  "Goblin Shaman Hood": 2,
+  "Goblin Thief": 1,
+  "Skeleton Elite": 1,
+  "Skeleton Knight": 1,
+  "Skeleton Sorcerer": 1
+ },
+ "OMM_Mission1": {
+  "Hobgoblin Axe": 5,
+  "Hobgoblin Brute": 8,
+  "Hobgoblin Chief": 1,
+  "Hobgoblin Shaman Hood": 10,
+  "Rock Hulk": 14
+ },
+ "OMM_Mission10": {
+  "Granite Rock Hulk": 2,
+  "Gray Dragon": 1,
+  "Hobgoblin Axe": 3,
+  "Hobgoblin Brute": 4,
+  "Hobgoblin Shaman Hood": 3,
+  "Rock Cyclops": 1,
+  "Rock Cyclops Berserker": 4,
+  "Rock Cyclops Coward": 1,
+  "Storm Cyclops Berserker": 1,
+  "Storm Cyclops Coward": 3
+ },
+ "OMM_Mission11": {
+  "Ashen Dryad": 5,
+  "Deep Lizard Greater": 1,
+  "Deep Lizard Heavy": 13,
+  "Granite Rock Hulk": 1,
+  "Marble Rock Hulk": 1,
+  "Rock Hulk": 18,
+  "Rock Hulk King": 1
+ },
+ "OMM_Mission12": {
+  "Priest of Krassnil (Lieutenant)": 9,
+  "Rock Cyclops": 2,
+  "Rock Cyclops Berserker": 1,
+  "Rock Cyclops Chieftain": 1,
+  "Rock Cyclops Coward": 1,
+  "Rock Hulk": 9,
+  "Storm Cyclops": 1,
+  "Storm Cyclops Chieftain": 1
+ },
+ "OMM_Mission2": {
+  "Insane Villager": 1,
+  "Rock Hulk": 34,
+  "Rock Hulk Greater": 1
+ },
+ "OMM_Mission3": {
+  "Cyclops": 2,
+  "Cyclops Berserker": 5,
+  "Cyclops Chieftain": 1,
+  "Cyclops Coward": 3,
+  "Hobgoblin Axe": 7,
+  "Hobgoblin Brute": 3,
+  "Hobgoblin Shaman Hood": 7,
+  "Rock Cyclops Berserker": 1,
+  "Storm Cyclops": 1,
+  "Storm Cyclops Berserker": 3
+ },
+ "OMM_Mission4": {
+  "Black Ghost Knight": 9,
+  "Black Ghost Lord": 1,
+  "Green Ghost Knight": 5,
+  "Green Ghost Lord": 1,
+  "Infused Skeleton Elite": 8,
+  "Infused Skeleton Sorcerer": 11,
+  "Lion Alpha": 2
+ },
+ "OMM_Mission5": {
+  "Lion Alpha": 29,
+  "Lion Greater": 1,
+  "Lion Lord": 1,
+  "Rock Hulk": 10,
+  "White Dragon": 1
+ },
+ "OMM_Mission6": {
+  "Alric the Master Smith": 1,
+  "Black Ghost Knight": 8,
+  "Green Ghost Knight": 8,
+  "Infused Skeleton Elite": 10,
+  "Infused Skeleton Sorcerer": 10,
+  "Lion Alpha": 2,
+  "Red Dragon": 1
+ },
+ "OMM_Mission7": {
+  "Lion Alpha": 23,
+  "Rock Hulk": 5,
+  "Storm Cyclops": 5,
+  "Storm Cyclops Berserker": 7,
+  "Storm Cyclops Coward": 5,
+  "Sun Griffon": 1
+ },
+ "OMM_Mission8": {
+  "Hobgoblin Axe": 4,
+  "Hobgoblin Brute": 4,
+  "Hobgoblin Shaman Hood": 8,
+  "Lion Alpha": 6,
+  "Mine Shaft": 11,
+  "Rock Cyclops": 4,
+  "Rock Cyclops Berserker": 4,
+  "Rock Cyclops Chieftain": 1,
+  "Rock Cyclops Coward": 9
+ },
+ "OMM_Mission9": {
+  "Hobgoblin Axe": 4,
+  "Hobgoblin Brute": 2,
+  "Hobgoblin MiniBoss": 1,
+  "Hobgoblin Shaman Hood": 6,
+  "Moon Griffon": 1,
+  "Rock Cyclops": 2,
+  "Rock Cyclops Berserker": 3,
+  "Rock Cyclops Coward": 2
+ },
+ "OldMineMountain": {
+  "Cougar Greater": 4,
+  "Cyclops": 4,
+  "Cyclops Berserker": 4,
+  "Cyclops Coward": 3,
+  "Hobgoblin Axe": 1,
+  "Hobgoblin Brute": 3,
+  "Hobgoblin Shaman Hood": 3,
+  "Lion Alpha": 4,
+  "Rock Hulk": 9
+ },
+ "SD_Mission1": {
+  "Amenrahtep": 1,
+  "Greater Horned Desert Raptor": 9,
+  "Mimic": 1,
+  "Shade": 6,
+  "Temple Mummy": 1
+ },
+ "SD_Mission2": {
+  "Cocoon": 5,
+  "Hive Guardian": 1,
+  "Hive Soldier": 5,
+  "Hornet": 12,
+  "Predator Scorpion": 10,
+  "Scarab Scorpion": 1
+ },
+ "SD_Mission3": {
+  "Dune Wyrm": 1,
+  "Fire Minotaur (Lieutenant)": 7,
+  "Greater Horned Desert Raptor": 5,
+  "Hornet": 4,
+  "Outlander Gladiator": 3,
+  "Outlander Scamp": 3,
+  "Pitlord": 2,
+  "Predator Scorpion": 2
+ },
+ "SD_Mission4": {
+  "Greater Horned Desert Raptor": 2,
+  "Predator Scorpion": 2,
+  "Shazarai Sentinal": 10,
+  "Shazarai Visier": 4,
+  "Shazarai Warlock": 8
+ },
+ "SD_Mission5": {
+  "Greater Sand Worm": 1,
+  "Predator Scorpion": 5,
+  "Sand Worm": 8,
+  "Shade": 10,
+  "Shazarai Sentinal": 1,
+  "Shazarai Warlock": 3,
+  "Wasp Hive": 4
+ },
+ "SD_Mission6": {
+  "Destroyer": 8,
+  "Heavy Golem": 5,
+  "Keeper": 1,
+  "Mimic": 1,
+  "Sentry Platform": 13
+ },
+ "SRN_Mission1": {
+  "Lizard Heavy": 8,
+  "Lizard Lord": 1,
+  "Swamp Spider Giant": 7
+ },
+ "SRN_Mission2": {
+  "Devourer Heavy": 2,
+  "Devourer Shooting": 7,
+  "Lizard Heavy": 6,
+  "Swamp King": 1,
+  "Swamp Spider Giant": 8
+ },
+ "SRN_Mission3": {
+  "Devourer Heavy": 5,
+  "Devourer Shooting": 6,
+  "Lizard Heavy": 10,
+  "Swamp Spider Giant": 1,
+  "Young Green Dragon": 1
+ },
+ "SRN_Mission4": {
+  "Great Lizard Heavy": 8,
+  "Great Lizard Master": 1,
+  "Ooyak": 1,
+  "Young Wyrm": 5
+ },
+ "SRN_Mission5": {
+  "Great Lizard Heavy": 9,
+  "Great Lizard Lord": 1,
+  "Young Wyrm": 5
+ },
+ "SRN_Mission6": {
+  "Devourer Great": 1,
+  "Devourer Heavy": 5,
+  "Devourer Shooting": 11,
+  "Swamp Brute": 4,
+  "Swamp Monster": 6,
+  "Swamp Spider Giant": 8
+ },
+ "SRN_Mission7": {
+  "Devourer Heavy": 1,
+  "Devourer Shooting": 4,
+  "Gray Ghost Knight": 8,
+  "Green Dragon": 1,
+  "Swamp Skeleton Elite": 7,
+  "Swamp Skeleton Sorcerer": 7
+ },
+ "ShazariDesert": {
+  "Greater Horned Desert Raptor": 6,
+  "Sentry Platform": 1,
+  "Wasp Hive": 6
+ },
+ "SwampRoadConnection": {
+  "Devourer Shooting": 5,
+  "Swamp Brute": 2,
+  "Swamp Monster": 2,
+  "Swamp Spider Giant": 4
+ },
+ "SwampRoadConnectionMission": {
+  "Arachnae": 1,
+  "Devourer Heavy": 1,
+  "Devourer Shooting": 5,
+  "Swamp Brute": 3,
+  "Swamp Monster": 1,
+  "Swamp Spider Giant": 10
+ },
+ "SwampRoadNorth": {
+  "Devourer Heavy": 5,
+  "Devourer Shooting": 8,
+  "Devourer Well Beast": 1,
+  "Great Lizard Heavy": 7,
+  "Great Lizard Master": 1,
+  "Lizard Heavy": 3,
+  "Swamp Spider Giant": 2,
+  "Swamp Spider MiniBoss": 1
+ },
+ "TutorialDungeon": {
+  "Goblin Brute": 5,
+  "Goblin Hatchet": 1,
+  "Goblin Shaman Hood": 1,
+  "Tak-Ugo": 1
+ }
+}

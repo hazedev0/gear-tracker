@@ -1,0 +1,6080 @@
+{
+"Abomination": {
+"n": "Abomination",
+"p": [
+"AbomMelee",
+"AbomSmash"
+],
+"rank": "Lieutenant"
+},
+"AbominationBrute": {
+"n": "Steward Horst",
+"p": [
+"AbomMeleeL",
+"AbomSmashWave"
+],
+"rank": "Boss"
+},
+"AbominationBruteHard": {
+"n": "Steward Horst",
+"p": [
+"AbomMeleeL",
+"AbomSmashWave"
+],
+"rank": "Boss"
+},
+"AbominationHard": {
+"n": "Abomination",
+"p": [
+"AbomMelee",
+"AbomSmash"
+],
+"rank": "Lieutenant"
+},
+"AbominationSpider": {
+"n": "Abomination Spider",
+"p": [
+"AbomSpiderFireball",
+"AbomSpiderMelee"
+],
+"rank": "Lieutenant"
+},
+"AbominationSpiderHard": {
+"n": "Abomination Spider",
+"p": [
+"AbomSpiderFireball",
+"SpiderVampMeleeL"
+],
+"rank": "Lieutenant"
+},
+"AncientDragonBlack": {
+"n": "Ancient Black Dragon",
+"p": [
+"DragonBreathL",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"AncientDragonBlackHard": {
+"n": "Ancient Black Dragon",
+"p": [
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonPoisonCloud",
+"DragonPounceH"
+],
+"rank": "Boss"
+},
+"AncientDragonGold": {
+"n": "Ancient Gold Dragon",
+"p": [
+"DragonBreathL",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"AncientDragonGoldHard": {
+"n": "Ancient Gold Dragon",
+"p": [
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonQuickMeteor",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"AncientDragonGoldMini": {
+"n": "Ancient Gold Dragon",
+"p": [
+"DragonBreathL",
+"DragonPounce",
+"DragonSwipeL"
+],
+"rank": "MiniBoss"
+},
+"AncientDragonGoldMiniHard": {
+"n": "Ancient Gold Dragon",
+"p": [
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonPounce",
+"DragonSwipeL"
+],
+"rank": "MiniBoss"
+},
+"AncientDragonSilver": {
+"n": "Ancient Silver Dragon",
+"p": [
+"DragonBreathL",
+"DragonSwipeL",
+"DragonTripleShot"
+],
+"rank": "Boss"
+},
+"AncientDragonSilverHard": {
+"n": "Ancient Silver Dragon",
+"p": [
+"DragonIceBlast",
+"DragonIceNova",
+"DragonIceSalvo",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"AshenDryad": {
+"n": "Ashen Dryad",
+"p": [
+"DryadMeleeMage",
+"DryadPoisonball",
+"DryadVineNova"
+],
+"rank": "Lieutenant"
+},
+"AshenDryad2": {
+"n": "Ashen Dryad",
+"p": [
+"DryadFireBlast",
+"DryadFireball",
+"DryadMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"AshenDryad2Hard": {
+"n": "Ashen Dryad",
+"p": [
+"DryadFireBlast",
+"DryadFireball",
+"DryadMeleeMage",
+"DryadVineNova"
+],
+"rank": "Lieutenant"
+},
+"AshenDryadHard": {
+"n": "Ashen Dryad",
+"p": [
+"DryadGroupHoT",
+"DryadMeleeMage",
+"DryadPoisonCloud",
+"DryadPoisonball"
+],
+"rank": "Lieutenant"
+},
+"AshenDryadHero": {
+"n": "Coalglow",
+"p": [
+"DryadCleave",
+"DryadMeleeHero",
+"DryadRush"
+],
+"rank": "Boss"
+},
+"AshenDryadHeroHard": {
+"n": "Coalglow",
+"p": [
+"DryadCleave",
+"DryadMeleeHero",
+"DryadRush"
+],
+"rank": "Boss"
+},
+"AshenDryadWizard": {
+"n": "Ashen Dryad Wizard",
+"p": [
+"DryadFireBlast",
+"DryadFireball",
+"DryadMeleeMage"
+],
+"rank": "Boss"
+},
+"AshenDryadWizardHard": {
+"n": "Ashen Dryad Wizard",
+"p": [
+"DryadFireNova",
+"DryadFlames",
+"DryadMeleeMage",
+"HumanMeteorball"
+],
+"rank": "Boss"
+},
+"BanditBoss": {
+"n": "Svagg",
+"p": [
+"HumanCyclone",
+"HumanMeleeLR",
+"HumanQuickStrike"
+],
+"rank": "Boss"
+},
+"BanditBossHard": {
+"n": "Svagg",
+"p": [
+"HumanCyclone",
+"HumanEnfeebleStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike"
+],
+"rank": "Boss"
+},
+"BanditGreatRogue": {
+"n": "Bandit Rogue",
+"p": [
+"HumanMeleeLR",
+"HumanQuickStrike"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatRogueHard": {
+"n": "Bandit Rogue",
+"p": [
+"HumanEnfeebleStrike",
+"HumanHawkStrike",
+"HumanMeleeLR"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatSpider": {
+"n": "Great Spider",
+"p": [
+"SpiderMelee"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatSpiderHard": {
+"n": "Great Spider",
+"p": [
+"SpiderVampMeleeL"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatWarrior": {
+"n": "Bandit Warrior",
+"p": [
+"HumanMeleeM",
+"HumanSkewer"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatWarriorHard": {
+"n": "Bandit Warrior",
+"p": [
+"HumanJumpSlam",
+"HumanMaceSlam",
+"HumanMeleeM",
+"HumanStaggerStrike"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatWizard": {
+"n": "Bandit Wizard",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonball",
+"HumanVineNova"
+],
+"rank": "MiniBoss"
+},
+"BanditGreatWizardHard": {
+"n": "Bandit Wizard",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonCloud",
+"HumanPoisonball",
+"HumanVineNova"
+],
+"rank": "MiniBoss"
+},
+"BanditRogue": {
+"n": "Bandit",
+"p": [
+"HumanMaceStrike",
+"HumanMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"BanditRogue2": {
+"n": "Bandit",
+"p": [
+"HumanMeleeMR",
+"HumanSpinStrike"
+],
+"rank": "Lieutenant"
+},
+"BanditRogue2Hard": {
+"n": "Bandit",
+"p": [
+"HumanEnfeebleStrike",
+"HumanMeleeMR",
+"HumanPoisonStrike"
+],
+"rank": "Lieutenant"
+},
+"BanditRogueHard": {
+"n": "Bandit",
+"p": [
+"HumanMaceStrike",
+"HumanMeleeMR",
+"HumanQuickStrike",
+"HumanStealth"
+],
+"rank": "Lieutenant"
+},
+"BanditTwinA": {
+"n": "Bandit Twin",
+"p": [
+"HumanHawkStrike",
+"HumanMeleeLR"
+],
+"rank": "Boss"
+},
+"BanditTwinAHard": {
+"n": "Bandit Twin",
+"p": [
+"HumanHawkStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"BanditTwinB": {
+"n": "Bandit Twin",
+"p": [
+"HumanCyclone",
+"HumanMeleeLR"
+],
+"rank": "Boss"
+},
+"BanditTwinBHard": {
+"n": "Bandit Twin",
+"p": [
+"HumanCyclone",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"BlackGhostKnight": {
+"n": "Black Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BlackGhostKnightHard": {
+"n": "Black Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM",
+"GhostQuickCharge"
+],
+"rank": "Lieutenant"
+},
+"BlackGhostLord": {
+"n": "Black Ghost Lord",
+"p": [
+"GhostBlastBlack",
+"GhostMeleeL"
+],
+"rank": "Boss"
+},
+"BlackGhostLordHard": {
+"n": "Black Ghost Lord",
+"p": [
+"GhostBlastBlack",
+"GhostMeleeL",
+"GhostQuickCharge"
+],
+"rank": "Boss"
+},
+"BlackGoblinAxe": {
+"n": "Hobgoblin Axe",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BlackGoblinAxeHard": {
+"n": "Hobgoblin Axe",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BlackGoblinBoss1": {
+"n": "Hobgoblin Chief",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"BlackGoblinBoss1Hard": {
+"n": "Hobgoblin Chief",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"BlackGoblinBrute": {
+"n": "Hobgoblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"BlackGoblinBruteHard": {
+"n": "Hobgoblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"BlackGoblinMiniBoss": {
+"n": "Hobgoblin MiniBoss",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL"
+],
+"rank": "Boss"
+},
+"BlackGoblinMiniBossHard": {
+"n": "Hobgoblin MiniBoss",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"BlackGoblinShamanHood": {
+"n": "Hobgoblin Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BlackGoblinShamanHoodHard": {
+"n": "Hobgoblin Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BoneGolem": {
+"n": "Bone Golem",
+"p": [
+"DreadMelee",
+"MinoWave"
+],
+"rank": "Lieutenant"
+},
+"BoneGolemHard": {
+"n": "Bone Golem",
+"p": [
+"DreadMelee",
+"MinoWave"
+],
+"rank": "Lieutenant"
+},
+"BrigandBrawler": {
+"n": "Brigand Brawler",
+"p": [
+"HumanCleave",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BrigandBrawler2": {
+"n": "Brigand Brawler",
+"p": [
+"HumanCleave",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BrigandBrawler2Hard": {
+"n": "Brigand Brawler",
+"p": [
+"HumanCleave",
+"HumanMeleeM",
+"HumanStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"BrigandBrawlerHard": {
+"n": "Brigand Brawler",
+"p": [
+"HumanCleave",
+"HumanMaceSlam",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"BrigandChamp": {
+"n": "Brigand Champ",
+"p": [
+"HumanMeleeL",
+"HumanSkewer",
+"HumanStaggerStrike",
+"PhantomShot"
+],
+"rank": "Boss"
+},
+"BrigandChampHard": {
+"n": "Brigand Champ",
+"p": [
+"HumanMeleeL",
+"HumanSkewer",
+"HumanStaggerStrike",
+"PhantomShot"
+],
+"rank": "Boss"
+},
+"BrigandChampMarker": {
+"n": "Brigand Champ Marker",
+"p": [],
+"rank": "Boss"
+},
+"BrigandChampMarkerHard": {
+"n": "Brigand Champ Marker",
+"p": [],
+"rank": "Boss"
+},
+"BrigandCryomancer": {
+"n": "Brigand Cryomancer",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"HumanNova"
+],
+"rank": "Lieutenant"
+},
+"BrigandCryomancerHard": {
+"n": "Brigand Cryomancer",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"HumanNova"
+],
+"rank": "Lieutenant"
+},
+"BrigandCutthroat": {
+"n": "Brigand Cutthroat",
+"p": [
+"HumanMeleeMR",
+"HumanSpinStrike"
+],
+"rank": "Lieutenant"
+},
+"BrigandCutthroat2": {
+"n": "Brigand Cutthroat",
+"p": [
+"HumanMeleeMR",
+"HumanSpinStrike"
+],
+"rank": "Lieutenant"
+},
+"BrigandCutthroat2Hard": {
+"n": "Brigand Cutthroat",
+"p": [
+"HumanMeleeMR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanStealth"
+],
+"rank": "Lieutenant"
+},
+"BrigandCutthroatHard": {
+"n": "Brigand Cutthroat",
+"p": [
+"HumanEnfeebleStrike",
+"HumanMeleeMR",
+"HumanSnare",
+"HumanStealth"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardCarnisaur1": {
+"n": "Castle Carnisaur",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardCarnisaur1Hard": {
+"n": "Castle Carnisaur",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardHeavy1": {
+"n": "Castle Lizard Heavy",
+"p": [
+"LizardCleave",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardHeavy1Hard": {
+"n": "Castle Lizard Heavy",
+"p": [
+"LizardCleave",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardHeavy2": {
+"n": "Castle Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardHeavy2Hard": {
+"n": "Castle Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"CastleLizardMaster": {
+"n": "Castle Lizard Master",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM"
+],
+"rank": "MiniBoss"
+},
+"CastleLizardMasterHard": {
+"n": "Castle Lizard Master",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM"
+],
+"rank": "MiniBoss"
+},
+"CaveMummy": {
+"n": "Alric the Master Smith",
+"p": [
+"MummyMelee",
+"MummySmashWave"
+],
+"rank": "MiniBoss"
+},
+"CaveMummyHard": {
+"n": "Alric the Master Smith",
+"p": [
+"MummyMelee",
+"MummySmashWave"
+],
+"rank": "MiniBoss"
+},
+"CaveWizard": {
+"n": "Insane Villager",
+"p": [
+"HumanFireBlast",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "Boss"
+},
+"CaveWizardHard": {
+"n": "Insane Villager",
+"p": [
+"HumanFireNova",
+"HumanFireball",
+"HumanFlames",
+"HumanMeleeMage",
+"HumanNova"
+],
+"rank": "Boss"
+},
+"CougarGreater": {
+"n": "Cougar Greater",
+"p": [
+"LionMaceSlam",
+"LionMeleeM"
+],
+"rank": "Lieutenant"
+},
+"CougarGreater2": {
+"n": "Cougar Greater",
+"p": [
+"LionMeleeM",
+"LionSkewer"
+],
+"rank": "Lieutenant"
+},
+"CougarGreater2Hard": {
+"n": "Cougar Greater",
+"p": [
+"LionJumpSlam",
+"LionMeleeM",
+"LionSkewer"
+],
+"rank": "Lieutenant"
+},
+"CougarGreaterHard": {
+"n": "Cougar Greater",
+"p": [
+"LionJumpSlam",
+"LionMaceSlam",
+"LionMeleeM"
+],
+"rank": "Lieutenant"
+},
+"Cyclops": {
+"n": "Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"CyclopsBerserker": {
+"n": "Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"CyclopsBerserkerHard": {
+"n": "Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"CyclopsChieftain": {
+"n": "Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"CyclopsChieftainHard": {
+"n": "Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"CyclopsCoward": {
+"n": "Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"CyclopsCowardHard": {
+"n": "Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"CyclopsHard": {
+"n": "Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"DeathKnight": {
+"n": "Dark Knight",
+"p": [
+"DreadMeleeL",
+"DreadShockWave"
+],
+"rank": "MiniBoss"
+},
+"DeathKnightHard": {
+"n": "Dark Knight",
+"p": [
+"DreadMeleeL",
+"DreadShockWave",
+"DreadSlam"
+],
+"rank": "MiniBoss"
+},
+"DeepLizardGreater": {
+"n": "Deep Lizard Greater",
+"p": [
+"LizardJumpSlam",
+"LizardMeleeL"
+],
+"rank": "MiniBoss"
+},
+"DeepLizardGreaterHard": {
+"n": "Deep Lizard Greater",
+"p": [
+"LizardJumpSlam",
+"LizardMaceSlam",
+"LizardMeleeL",
+"LizardStaggerStrike"
+],
+"rank": "MiniBoss"
+},
+"DeepLizardHeavy": {
+"n": "Deep Lizard Heavy",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"DeepLizardHeavy2": {
+"n": "Deep Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"DeepLizardHeavy2Hard": {
+"n": "Deep Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSelfHeal",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"DeepLizardHeavyHard": {
+"n": "Deep Lizard Heavy",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM",
+"LizardToughShout"
+],
+"rank": "Lieutenant"
+},
+"DefectorMage": {
+"n": "Defector Mage",
+"p": [],
+"rank": "Boss"
+},
+"DefectorMageHard": {
+"n": "Defector Mage",
+"p": [],
+"rank": "Boss"
+},
+"DefectorMageMarker": {
+"n": "Marker",
+"p": [],
+"rank": "Boss"
+},
+"DefectorMageMarkerHard": {
+"n": "Marker",
+"p": [],
+"rank": "Boss"
+},
+"DemonMaligner": {
+"n": "Demon Maligner",
+"p": [
+"DemonCyclone",
+"DemonHawkStrike",
+"DemonMelee"
+],
+"rank": "Boss"
+},
+"DemonMalignerHard": {
+"n": "Demon Maligner",
+"p": [
+"DemonCyclone",
+"DemonHawkStrike",
+"DemonMelee",
+"DemonStrike"
+],
+"rank": "Boss"
+},
+"DemonReaper": {
+"n": "Demon Reaper",
+"p": [
+"BruteHeavy",
+"BruteMelee1",
+"BruteShot"
+],
+"rank": "Lieutenant"
+},
+"DemonReaperHard": {
+"n": "Demon Reaper",
+"p": [
+"BruteHeavy",
+"BruteMelee1",
+"BruteShot"
+],
+"rank": "Lieutenant"
+},
+"DemonReaver": {
+"n": "Demon Reaver",
+"p": [
+"BruteHeavy",
+"BruteMelee1"
+],
+"rank": "Lieutenant"
+},
+"DemonReaverHard": {
+"n": "Demon Reaver",
+"p": [
+"BruteHeavy",
+"BruteMelee1",
+"BruteNova",
+"BruteShot2"
+],
+"rank": "Lieutenant"
+},
+"DesolateDevourerHeavy": {
+"n": "DesolateDevourer",
+"p": [
+"DevourerMelee",
+"DevourerSnare"
+],
+"rank": "Lieutenant"
+},
+"DesolateDevourerHeavyHard": {
+"n": "DesolateDevourer",
+"p": [
+"DevourerMeleeHard",
+"DevourerSnareHard"
+],
+"rank": "Lieutenant"
+},
+"DesolateDevourerShooting": {
+"n": "DesolateDevourer",
+"p": [
+"DevourerFireball",
+"DevourerMelee",
+"DevourerPoisonCloud"
+],
+"rank": "Lieutenant"
+},
+"DesolateDevourerShootingHard": {
+"n": "DesolateDevourer",
+"p": [
+"DevourerFireballHard",
+"DevourerMeleeHard",
+"DevourerPoisonCloudHard"
+],
+"rank": "Lieutenant"
+},
+"DevourerGreat": {
+"n": "Devourer Great",
+"p": [
+"DevourerMelee",
+"DevourerSummon",
+"DevourerSuperSpit"
+],
+"rank": "Boss"
+},
+"DevourerGreatHard": {
+"n": "Devourer Great",
+"p": [
+"DevourerMelee",
+"DevourerSummon",
+"DevourerSuperSpit"
+],
+"rank": "Boss"
+},
+"DevourerHeavy": {
+"n": "Devourer Heavy",
+"p": [
+"DevourerMelee",
+"DevourerSnare"
+],
+"rank": "Lieutenant"
+},
+"DevourerHeavyHard": {
+"n": "Devourer Heavy",
+"p": [
+"DevourerMeleeHard",
+"DevourerSnareHard"
+],
+"rank": "Lieutenant"
+},
+"DevourerHeavyTales": {
+"n": "Devourer Heavy",
+"p": [
+"DevourerMelee",
+"DevourerSnare"
+],
+"rank": "Lieutenant"
+},
+"DevourerMiniBoss": {
+"n": "Devourer Well Beast",
+"p": [
+"DevourerMelee",
+"DevourerSnare"
+],
+"rank": "MiniBoss"
+},
+"DevourerMiniBossHard": {
+"n": "Devourer Well Beast",
+"p": [
+"DevourerMeleeHard",
+"DevourerSnareHard"
+],
+"rank": "MiniBoss"
+},
+"DevourerShooting": {
+"n": "Devourer Shooting",
+"p": [
+"DevourerFireball",
+"DevourerMelee",
+"DevourerPoisonCloud"
+],
+"rank": "Lieutenant"
+},
+"DevourerShootingHard": {
+"n": "Devourer Shooting",
+"p": [
+"DevourerFireballHard",
+"DevourerMeleeHard",
+"DevourerPoisonCloudHard"
+],
+"rank": "Lieutenant"
+},
+"DogAlpha": {
+"n": "Dog Alpha",
+"p": [
+"DogMaceSlam",
+"DogMeleeM"
+],
+"rank": "Lieutenant"
+},
+"DogAlphaHard": {
+"n": "Dog Alpha",
+"p": [
+"DogCleave",
+"DogMeleeM",
+"DogSkewer"
+],
+"rank": "Lieutenant"
+},
+"DogChieftain": {
+"n": "Dog Chieftain",
+"p": [
+"DogJumpSlam",
+"DogMeleeL"
+],
+"rank": "Boss"
+},
+"DogChieftainHard": {
+"n": "Dog Chieftain",
+"p": [
+"DogJumpSlam",
+"DogMaceSlam",
+"DogMeleeL"
+],
+"rank": "Boss"
+},
+"DogRogue": {
+"n": "Dog Rogue",
+"p": [
+"DogMeleeMR",
+"DogQuickStrike"
+],
+"rank": "Lieutenant"
+},
+"DogRogueHard": {
+"n": "Dog Rogue",
+"p": [
+"DogMeleeMR",
+"DogQuickStrike",
+"DogSnare"
+],
+"rank": "Lieutenant"
+},
+"DragonBone": {
+"n": "Bone Dragon",
+"p": [
+"DragonBreath",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonBoneHard": {
+"n": "Bone Dragon",
+"p": [
+"DragonIceNova",
+"DragonIceSalvo",
+"DragonPounce",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonBruteBoss": {
+"n": "Base Brute",
+"p": [
+"BruteHeavy",
+"BruteMelee1",
+"BruteShot2"
+],
+"rank": "Boss"
+},
+"DragonGray": {
+"n": "Gray Dragon",
+"p": [
+"DragonBreath",
+"DragonSwipeL",
+"DragonTripleShot"
+],
+"rank": "Boss"
+},
+"DragonGrayHard": {
+"n": "Gray Dragon",
+"p": [
+"DragonPoisonCloud",
+"DragonPounceH"
+],
+"rank": "Boss"
+},
+"DragonGreen": {
+"n": "Green Dragon",
+"p": [
+"DragonBreath",
+"DragonSwipe",
+"DragonTripleShot"
+],
+"rank": "Boss"
+},
+"DragonGreenHard": {
+"n": "Green Dragon",
+"p": [
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonPounceH"
+],
+"rank": "Boss"
+},
+"DragonRed": {
+"n": "Red Dragon",
+"p": [
+"DragonBreath",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonRedHard": {
+"n": "Red Dragon",
+"p": [
+"DragonBreath",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonSea": {
+"n": "Sea Dragon",
+"p": [
+"DragonBreath",
+"DragonPounce",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonSeaHard": {
+"n": "Sea Dragon",
+"p": [
+"DragonIceBlast",
+"DragonIceNova",
+"DragonIceSalvo",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonTemple": {
+"n": "Temple Dragon",
+"p": [
+"DragonFloatingFlare",
+"DragonIceBlast",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonTempleHard": {
+"n": "Temple Dragon",
+"p": [
+"DragonFloatingFlare",
+"DragonIceBlast",
+"DragonIceNova",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DragonTempleMarker": {
+"n": "Marker",
+"p": [],
+"rank": "Boss"
+},
+"DragonTempleMarkerHard": {
+"n": "Marker",
+"p": [],
+"rank": "Boss"
+},
+"DragonWhite": {
+"n": "White Dragon",
+"p": [
+"DragonBreath",
+"DragonSwipeL",
+"DragonTripleShot"
+],
+"rank": "Boss"
+},
+"DragonWhiteHard": {
+"n": "White Dragon",
+"p": [
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"DreadChampion": {
+"n": "Dread Champion",
+"p": [
+"DreadFireWave",
+"DreadMeleeL"
+],
+"rank": "MiniBoss"
+},
+"DreadChampion2": {
+"n": "Dread Champion",
+"p": [
+"DreadMeleeL",
+"DreadShockWave"
+],
+"rank": "MiniBoss"
+},
+"DreadChampion2Hard": {
+"n": "Dread Champion",
+"p": [
+"DreadMeleeL",
+"DreadShockWave"
+],
+"rank": "MiniBoss"
+},
+"DreadChampion3": {
+"n": "Dread Champion",
+"p": [
+"DreadFireWave",
+"DreadMeleeL"
+],
+"rank": "MiniBoss"
+},
+"DreadChampion3Hard": {
+"n": "Dread Champion",
+"p": [
+"DreadFireWave",
+"DreadMeleeL"
+],
+"rank": "MiniBoss"
+},
+"DreadChampionHard": {
+"n": "Dread Champion",
+"p": [
+"DreadFireWave",
+"DreadMeleeL"
+],
+"rank": "MiniBoss"
+},
+"DreadLord": {
+"n": "Dread Lord Verus",
+"p": [
+"DreadMeleeL",
+"DreadSlam"
+],
+"rank": "Boss"
+},
+"DreadLordHard": {
+"n": "Dread Lord Verus",
+"p": [
+"DreadMeleeL",
+"DreadSlam"
+],
+"rank": "Boss"
+},
+"DreadPaladin": {
+"n": "Dread Paladin",
+"p": [
+"DreadMelee",
+"DreadSmash"
+],
+"rank": "Lieutenant"
+},
+"DreadPaladin2": {
+"n": "Dread Paladin",
+"p": [
+"DreadMelee",
+"DreadSmash"
+],
+"rank": "Lieutenant"
+},
+"DreadPaladin2Hard": {
+"n": "Dread Paladin",
+"p": [
+"DreadMelee",
+"DreadSmash"
+],
+"rank": "Lieutenant"
+},
+"DreadPaladin3": {
+"n": "Dread Paladin",
+"p": [
+"DreadMelee",
+"DreadSmash"
+],
+"rank": "Lieutenant"
+},
+"DreadPaladin3Hard": {
+"n": "Dread Paladin",
+"p": [
+"DreadMelee",
+"DreadSmash"
+],
+"rank": "Lieutenant"
+},
+"DreadPaladinHard": {
+"n": "Dread Paladin",
+"p": [
+"DreadMelee",
+"DreadSmash"
+],
+"rank": "Lieutenant"
+},
+"DreamAbomination": {
+"n": "Abomination",
+"p": [
+"AbomMelee",
+"AbomSmash"
+],
+"rank": "Lieutenant"
+},
+"DreamAbominationBrute": {
+"n": "Steward Horst",
+"p": [
+"AbomMeleeL",
+"AbomSmashWave"
+],
+"rank": "MiniBoss"
+},
+"DreamAbominationBruteHard": {
+"n": "Steward Horst",
+"p": [
+"AbomMeleeL",
+"AbomSmashWave"
+],
+"rank": "MiniBoss"
+},
+"DreamAbominationHard": {
+"n": "Abomination",
+"p": [
+"AbomMelee",
+"AbomSmash"
+],
+"rank": "Lieutenant"
+},
+"DreamFirePriest": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"DreamFirePriest2": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanMeleeM",
+"HumanSkewer"
+],
+"rank": "Lieutenant"
+},
+"DreamFirePriest2Hard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanMeleeM",
+"HumanSelfHeal",
+"HumanSkewer"
+],
+"rank": "Lieutenant"
+},
+"DreamFirePriestHard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeM",
+"HumanStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"DreamFirePriestWizard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanFireBlast",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "MiniBoss"
+},
+"DreamFirePriestWizardHard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanFireNova",
+"HumanFireball",
+"HumanGroupHoT",
+"HumanMeleeMage"
+],
+"rank": "MiniBoss"
+},
+"DreamInfusedSkeletonElite": {
+"n": "Infused Skeleton Elite",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSkewer"
+],
+"rank": "Lieutenant"
+},
+"DreamInfusedSkeletonEliteHard": {
+"n": "Infused Skeleton Elite",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSkewer",
+"SkeletonSmash"
+],
+"rank": "Lieutenant"
+},
+"DreamInfusedSkeletonSorcerer": {
+"n": "Infused Skeleton Sorcerer",
+"p": [
+"SkeletonFireNova",
+"SkeletonFireball",
+"SkeletonMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"DreamInfusedSkeletonSorcererHard": {
+"n": "Infused Skeleton Sorcerer",
+"p": [
+"SkeletonFireNova",
+"SkeletonFireball",
+"SkeletonMeleeMage",
+"SkeletonPoisonCloud"
+],
+"rank": "Lieutenant"
+},
+"DreamJackalChieftain": {
+"n": "Jackal Chieftain",
+"p": [
+"DogCyclone",
+"DogMeleeLR",
+"DogPoisonStrike"
+],
+"rank": "MiniBoss"
+},
+"DreamJackalChieftainHard": {
+"n": "Jackal Chieftain",
+"p": [
+"DogCyclone",
+"DogMeleeLR",
+"DogPoisonStrike",
+"DogStealth"
+],
+"rank": "MiniBoss"
+},
+"DreamLizardHeavy": {
+"n": "Dream Lizard Heavy",
+"p": [
+"LizardCleave",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"DreamLizardHeavy2": {
+"n": "Dream Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"DreamLizardHeavy2Hard": {
+"n": "Dream Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSkewer",
+"LizardToughShout"
+],
+"rank": "Lieutenant"
+},
+"DreamLizardHeavyHard": {
+"n": "Dream Lizard Heavy",
+"p": [
+"LizardCleave",
+"LizardMaceSlam",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"DreamLizardLord": {
+"n": "Dream Lizard Lord",
+"p": [
+"LizardJumpSlam",
+"LizardMeleeL"
+],
+"rank": "MiniBoss"
+},
+"DreamLizardLordHard": {
+"n": "Dream Lizard Lord",
+"p": [
+"LizardJumpSlam",
+"LizardMeleeL",
+"LizardStaggerStrike"
+],
+"rank": "MiniBoss"
+},
+"Emperor": {
+"n": "Emperor",
+"p": [],
+"rank": "Boss"
+},
+"EmperorAura": {
+"n": "Evil Aura",
+"p": [
+"AuraMelee"
+],
+"rank": "Boss"
+},
+"EmperorAuraHard": {
+"n": "Evil Aura",
+"p": [
+"AuraMelee"
+],
+"rank": "Boss"
+},
+"EmperorDummy": {
+"n": "Emperor Image",
+"p": [],
+"rank": "Boss"
+},
+"EmperorDummyHard": {
+"n": "Emperor Image",
+"p": [],
+"rank": "Boss"
+},
+"EmperorHard": {
+"n": "Emperor",
+"p": [],
+"rank": "Boss"
+},
+"EmperorMarker": {
+"n": "Emperor Marker",
+"p": [],
+"rank": "Boss"
+},
+"EmperorMarkerHard": {
+"n": "Emperor Marker",
+"p": [],
+"rank": "Boss"
+},
+"EmperorStatue": {
+"n": "Jade Dragon Statue",
+"p": [
+"StatueShot"
+],
+"rank": "Boss"
+},
+"EmperorStatueHard": {
+"n": "Jade Dragon Statue",
+"p": [
+"StatueShot"
+],
+"rank": "Boss"
+},
+"FatGoblinBoss": {
+"n": "Base Goblin",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"FireMinotaur": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "MiniBoss"
+},
+"FireMinotaur2": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "MiniBoss"
+},
+"FireMinotaur2Hard": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "MiniBoss"
+},
+"FireMinotaurHard": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "MiniBoss"
+},
+"FirePit": {
+"n": "Fire Pit",
+"p": [
+"FirePitMelee"
+],
+"rank": "Boss"
+},
+"FirePitHard": {
+"n": "Fire Pit",
+"p": [
+"FirePitMelee"
+],
+"rank": "Boss"
+},
+"FirePriest": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"FirePriest2": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanMeleeM",
+"HumanSkewer"
+],
+"rank": "Lieutenant"
+},
+"FirePriest2Hard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanMeleeM",
+"HumanSkewer",
+"HumanStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"FirePriestBoss": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeL"
+],
+"rank": "Boss"
+},
+"FirePriestBossHard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeL",
+"HumanSkewer",
+"HumanStaggerStrike"
+],
+"rank": "Boss"
+},
+"FirePriestHard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeM",
+"HumanToughShout"
+],
+"rank": "Lieutenant"
+},
+"FirePriestWizard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanFireBlast",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "Boss"
+},
+"FirePriestWizardHard": {
+"n": "Priest of Krassnil",
+"p": [
+"HumanFireNova",
+"HumanFlames",
+"HumanGroupHoT",
+"HumanMeleeMage",
+"HumanMeteorball"
+],
+"rank": "Boss"
+},
+"GhostBoss": {
+"n": "Base Ghost",
+"p": [
+"GhostFrostBlast",
+"GhostQuickCharge",
+"GhostVampMelee"
+],
+"rank": "Boss"
+},
+"GlowingSkeletonBoss": {
+"n": "Base Cyclops",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"GoblinBoss1": {
+"n": "Tak-Ugo",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"GoblinBoss1Hard": {
+"n": "Tak-Ugo",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"GoblinBoss2": {
+"n": "Tak-Ogg",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL"
+],
+"rank": "Boss"
+},
+"GoblinBoss2Hard": {
+"n": "Tak-Ogg",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"GoblinBrute": {
+"n": "Goblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"GoblinBruteHard": {
+"n": "Goblin Brute",
+"p": [
+"GoblinBuff",
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"GoblinHatchet": {
+"n": "Goblin Hatchet",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GoblinHatchetHard": {
+"n": "Goblin Hatchet",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GoblinKrakenBoss": {
+"n": "Kraken",
+"p": [
+"KrakenSmaken"
+],
+"rank": "Boss"
+},
+"GoblinMimic": {
+"n": "Mimic",
+"p": [
+"MimicFlame",
+"MimicMelee"
+],
+"rank": "MiniBoss"
+},
+"GoblinMimicHard": {
+"n": "Mimic",
+"p": [
+"MimicFlame",
+"MimicMelee"
+],
+"rank": "MiniBoss"
+},
+"GoblinMiniBoss": {
+"n": "Goblin Thief",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "MiniBoss"
+},
+"GoblinMiniBossHard": {
+"n": "Goblin Thief",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "MiniBoss"
+},
+"GoblinShamanHood": {
+"n": "Goblin Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GoblinShamanHoodHard": {
+"n": "Goblin Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinHeal",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GolemBrute": {
+"n": "Destroyer",
+"p": [
+"BruteHeavy",
+"BruteMelee1"
+],
+"rank": "Lieutenant"
+},
+"GolemBruteHard": {
+"n": "Destroyer",
+"p": [
+"BruteHeavy",
+"BruteMelee1"
+],
+"rank": "Lieutenant"
+},
+"GolemDefender": {
+"n": "Heavy Golem",
+"p": [
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"GolemDefenderHard": {
+"n": "Heavy Golem",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"GolemLord": {
+"n": "Keeper",
+"p": [
+"GhostCharge",
+"GhostMeleeM",
+"GhostShotBoss",
+"GhostVampMelee"
+],
+"rank": "Boss"
+},
+"GolemLordHard": {
+"n": "Keeper",
+"p": [
+"GhostCharge",
+"GhostMeleeM",
+"GhostShotBoss",
+"GhostVampMelee"
+],
+"rank": "Boss"
+},
+"GolemPlatform": {
+"n": "Sentry Platform",
+"p": [
+"PlatformFireBlast",
+"PlatformFireShot",
+"PlatformMeleeL"
+],
+"rank": "Lieutenant"
+},
+"GolemPlatform2": {
+"n": "Sentry Platform",
+"p": [
+"PlatformIceBlast",
+"PlatformIceShot",
+"PlatformMeleeL"
+],
+"rank": "Lieutenant"
+},
+"GolemPlatform2Hard": {
+"n": "Sentry Platform",
+"p": [
+"PlatformIceBlast",
+"PlatformIceShot",
+"PlatformMeleeL"
+],
+"rank": "Lieutenant"
+},
+"GolemPlatformHard": {
+"n": "Sentry Platform",
+"p": [
+"PlatformFireBlast",
+"PlatformFireShot",
+"PlatformMeleeL"
+],
+"rank": "Lieutenant"
+},
+"GraniteRockHulk": {
+"n": "Granite Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"GraniteRockHulkHard": {
+"n": "Granite Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"GrayGhostKnight": {
+"n": "Gray Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GrayGhostKnightHard": {
+"n": "Gray Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM",
+"GhostQuickCharge"
+],
+"rank": "Lieutenant"
+},
+"GrayGhostLord": {
+"n": "Gray Ghost Lord",
+"p": [
+"GhostBlastGray",
+"GhostMeleeL"
+],
+"rank": "Boss"
+},
+"GrayGhostLordHard": {
+"n": "Gray Ghost Lord",
+"p": [
+"GhostBlastGray",
+"GhostMeleeL",
+"GhostQuickCharge"
+],
+"rank": "Boss"
+},
+"GreatLizardHeavy": {
+"n": "Great Lizard Heavy",
+"p": [
+"LizardCleave",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GreatLizardHeavy2": {
+"n": "Great Lizard Heavy",
+"p": [
+"LizardMeleeM",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"GreatLizardHeavy2Hard": {
+"n": "Great Lizard Heavy",
+"p": [
+"LizardJumpSlam",
+"LizardMeleeM",
+"LizardSkewer"
+],
+"rank": "Lieutenant"
+},
+"GreatLizardHeavyHard": {
+"n": "Great Lizard Heavy",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM",
+"LizardToughShout"
+],
+"rank": "Lieutenant"
+},
+"GreatLizardLord": {
+"n": "Great Lizard Lord",
+"p": [
+"LizardJumpSlam",
+"LizardMeleeL"
+],
+"rank": "Boss"
+},
+"GreatLizardLordHard": {
+"n": "Great Lizard Lord",
+"p": [
+"LizardJumpSlam",
+"LizardMaceSlam",
+"LizardMeleeL",
+"LizardToughShout"
+],
+"rank": "Boss"
+},
+"GreatLizardMaster": {
+"n": "Great Lizard Master",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM"
+],
+"rank": "MiniBoss"
+},
+"GreatLizardMasterHard": {
+"n": "Great Lizard Master",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM",
+"LizardSelfHeal",
+"LizardSkewer"
+],
+"rank": "MiniBoss"
+},
+"GreatNephit": {
+"n": "Nephit",
+"p": [
+"GhostBlastGray",
+"GhostMeleeL"
+],
+"rank": "Boss"
+},
+"GreatNephitHard": {
+"n": "Nephit",
+"p": [
+"GhostCharge",
+"GhostMeleeL",
+"GhostVampMelee"
+],
+"rank": "Boss"
+},
+"GreatPumpkin": {
+"n": "The Great Pumpkin",
+"p": [
+"GhostFrostBlast",
+"GhostQuickCharge",
+"GhostVampMelee"
+],
+"rank": "Boss"
+},
+"GreaterAbyssalStinger": {
+"n": "Greater Abyssal Stinger",
+"p": [
+"ScorpionHeavy",
+"ScorpionMelee"
+],
+"rank": "Lieutenant"
+},
+"GreaterAbyssalStingerHard": {
+"n": "Greater Abyssal Stinger",
+"p": [
+"ScorpionHeavy",
+"ScorpionMelee",
+"ScorpionStinger"
+],
+"rank": "Lieutenant"
+},
+"GreaterBoneGolem": {
+"n": "Greater Bone Golem",
+"p": [
+"BoneGolemShot",
+"BoneGolemShotFast",
+"DreadMelee",
+"DreadSlam"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolem2": {
+"n": "Greater Bone Golem",
+"p": [
+"MummyMeleeL",
+"MummySmashWave"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolem2Hard": {
+"n": "Greater Bone Golem",
+"p": [
+"MummyMeleeL",
+"MummySmashWave"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolemHard": {
+"n": "Greater Bone Golem",
+"p": [
+"BoneGolemShot",
+"BoneGolemShotFast",
+"DreadMelee",
+"DreadSlam"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolemMarker": {
+"n": "Marker",
+"p": [
+"BoneGolemStorm"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolemMarker2": {
+"n": "Marker",
+"p": [
+"BoneGolemStormOffset"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolemMarker2Hard": {
+"n": "Marker",
+"p": [
+"BoneGolemStormOffset"
+],
+"rank": "Boss"
+},
+"GreaterBoneGolemMarkerHard": {
+"n": "Marker",
+"p": [
+"BoneGolemStorm"
+],
+"rank": "Boss"
+},
+"GreaterDemonMaligner": {
+"n": "Greater Demon Maligner",
+"p": [
+"DemonCyclone",
+"DemonHawkStrike",
+"DemonMelee"
+],
+"rank": "Lieutenant"
+},
+"GreaterDemonMalignerHard": {
+"n": "Greater Demon Maligner",
+"p": [
+"DemonCyclone",
+"DemonHawkStrike",
+"DemonMelee"
+],
+"rank": "Lieutenant"
+},
+"GreaterSkeletonBoss": {
+"n": "Greater Skeleton Boss",
+"p": [
+"SkeletonCleave",
+"SkeletonMeleeL"
+],
+"rank": "Boss"
+},
+"GreaterSkeletonBossHard": {
+"n": "Greater Skeleton Boss",
+"p": [
+"SkeletonCleave",
+"SkeletonMeleeL",
+"SkeletonSelfHeal",
+"SkeletonSmash"
+],
+"rank": "Boss"
+},
+"GreaterSkeletonElite": {
+"n": "Greater Skeleton Elite",
+"p": [
+"SkeletonJumpSlam",
+"SkeletonMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GreaterSkeletonEliteHard": {
+"n": "Greater Skeleton Elite",
+"p": [
+"SkeletonJumpSlam",
+"SkeletonMeleeM",
+"SkeletonToughShout"
+],
+"rank": "Lieutenant"
+},
+"GreaterSkeletonRogue": {
+"n": "Greater Skeleton Rogue",
+"p": [
+"SkeletonMeleeMR",
+"SkeletonQuickStrike"
+],
+"rank": "MiniBoss"
+},
+"GreaterSkeletonRogueHard": {
+"n": "Greater Skeleton Rogue",
+"p": [
+"SkeletonMeleeMR",
+"SkeletonPoisonStrike",
+"SkeletonStealth"
+],
+"rank": "MiniBoss"
+},
+"GreaterSkeletonSorcerer": {
+"n": "Greater Skeleton Sorcerer",
+"p": [
+"SkeletonIceball",
+"SkeletonMeleeMage",
+"SkeletonNova"
+],
+"rank": "Lieutenant"
+},
+"GreaterSkeletonSorcererHard": {
+"n": "Greater Skeleton Sorcerer",
+"p": [
+"SkeletonIceball",
+"SkeletonMeleeMage",
+"SkeletonNova",
+"SummonSpirit"
+],
+"rank": "Lieutenant"
+},
+"GreenGhostKnight": {
+"n": "Green Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM"
+],
+"rank": "Lieutenant"
+},
+"GreenGhostKnightHard": {
+"n": "Green Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM",
+"GhostQuickCharge"
+],
+"rank": "Lieutenant"
+},
+"GreenGhostLord": {
+"n": "Green Ghost Lord",
+"p": [
+"GhostBlastGreen",
+"GhostMeleeL"
+],
+"rank": "MiniBoss"
+},
+"GreenGhostLordHard": {
+"n": "Green Ghost Lord",
+"p": [
+"GhostBlastGreen",
+"GhostMeleeL",
+"GhostQuickCharge"
+],
+"rank": "MiniBoss"
+},
+"GreenKnight": {
+"n": "The Green Knight",
+"p": [
+"KnightFlames",
+"KnightMelee"
+],
+"rank": "Boss"
+},
+"GreenKnightFalse": {
+"n": "Base Paladin",
+"p": [],
+"rank": "MiniBoss"
+},
+"GreenKnightFalseHard": {
+"n": "Base Paladin",
+"p": [],
+"rank": "MiniBoss"
+},
+"GreenKnightHard": {
+"n": "The Green Knight",
+"p": [
+"KnightFlames",
+"KnightMelee"
+],
+"rank": "Boss"
+},
+"GriffonMoon": {
+"n": "Moon Griffon",
+"p": [
+"GriffonPounce",
+"GriffonScreech",
+"GriffonSwipe"
+],
+"rank": "Boss"
+},
+"GriffonMoonHard": {
+"n": "Moon Griffon",
+"p": [
+"GriffonLightning",
+"GriffonPounce",
+"GriffonScreechHard",
+"GriffonSwipe"
+],
+"rank": "Boss"
+},
+"GriffonStar": {
+"n": "Star Griffon",
+"p": [
+"GriffonPounce",
+"GriffonScreech",
+"GriffonSwipe"
+],
+"rank": "Boss"
+},
+"GriffonStarHard": {
+"n": "Star Griffon",
+"p": [
+"GriffonLightning",
+"GriffonPounce",
+"GriffonScreechHard",
+"GriffonSwipe"
+],
+"rank": "Boss"
+},
+"GriffonSun": {
+"n": "Sun Griffon",
+"p": [
+"GriffonPounce",
+"GriffonScreech",
+"GriffonSwipe"
+],
+"rank": "Boss"
+},
+"GriffonSunHard": {
+"n": "Sun Griffon",
+"p": [
+"GriffonLightning",
+"GriffonPounce",
+"GriffonScreechHard",
+"GriffonSwipe"
+],
+"rank": "Boss"
+},
+"GuardCaptain": {
+"n": "Barracks Captain",
+"p": [
+"HumanMeleeL",
+"ImperialBombDrop"
+],
+"rank": "Boss"
+},
+"GuardCaptainHard": {
+"n": "Barracks Captain",
+"p": [
+"HumanMeleeL",
+"ImperialBombDrop"
+],
+"rank": "Boss"
+},
+"ImperialChampion": {
+"n": "Imperial Champion",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Boss"
+},
+"ImperialChampionHard": {
+"n": "Imperial Champion",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Boss"
+},
+"ImperialGuard": {
+"n": "Imperial Guard",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"ImperialGuardHard": {
+"n": "Imperial Guard",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"ImperialMagi": {
+"n": "Imperial Mage",
+"p": [
+"HumanFlames",
+"HumanMeleeMage",
+"MageSummonBomb"
+],
+"rank": "Lieutenant"
+},
+"ImperialMagi2": {
+"n": "Imperial Mage",
+"p": [
+"HumanFireNova",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"ImperialMagi2Hard": {
+"n": "Imperial Mage",
+"p": [
+"HumanFireBlast",
+"HumanFireNova",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"ImperialMagiHard": {
+"n": "Imperial Mage",
+"p": [
+"HumanFireNova",
+"HumanFlames",
+"HumanMeleeMage",
+"MageSummonBomb"
+],
+"rank": "Lieutenant"
+},
+"ImperialMagus": {
+"n": "Imperial Magus",
+"p": [
+"WarlockHeal",
+"WarlockMelee1",
+"WarlockSummonBomb"
+],
+"rank": "Lieutenant"
+},
+"ImperialMagusHard": {
+"n": "Imperial Magus",
+"p": [
+"WarlockBlast",
+"WarlockHeal",
+"WarlockMelee1",
+"WarlockSummonBomb"
+],
+"rank": "Lieutenant"
+},
+"InfusedSkeletonElite": {
+"n": "Infused Skeleton Elite",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSkewer"
+],
+"rank": "Lieutenant"
+},
+"InfusedSkeletonEliteHard": {
+"n": "Infused Skeleton Elite",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSkewer",
+"SkeletonStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"InfusedSkeletonRogue": {
+"n": "Infused Skeleton Rogue",
+"p": [
+"SkeletonMeleeMR",
+"SkeletonRapierStrike"
+],
+"rank": "MiniBoss"
+},
+"InfusedSkeletonRogue2": {
+"n": "Infused Skeleton Rogue",
+"p": [
+"SkeletonMaceStrike",
+"SkeletonMeleeLR"
+],
+"rank": "MiniBoss"
+},
+"InfusedSkeletonRogue2Hard": {
+"n": "Infused Skeleton Rogue",
+"p": [
+"SkeletonCyclone",
+"SkeletonMaceStrike",
+"SkeletonMeleeLR",
+"SkeletonSnare"
+],
+"rank": "MiniBoss"
+},
+"InfusedSkeletonRogueHard": {
+"n": "Infused Skeleton Rogue",
+"p": [
+"SkeletonEnfeebleStrike",
+"SkeletonMeleeMR",
+"SkeletonPoisonStrike"
+],
+"rank": "MiniBoss"
+},
+"InfusedSkeletonSorcerer": {
+"n": "Infused Skeleton Sorcerer",
+"p": [
+"SkeletonFireNova",
+"SkeletonFireball",
+"SkeletonMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"InfusedSkeletonSorcererHard": {
+"n": "Infused Skeleton Sorcerer",
+"p": [
+"SkeletonFireNova",
+"SkeletonFireball",
+"SkeletonMeleeMage",
+"SummonSpirit"
+],
+"rank": "Lieutenant"
+},
+"IntroGoblinBrute": {
+"n": "Goblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"IntroGoblinHatchet": {
+"n": "Goblin Hatchet",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"IntroGoblinShamanHood": {
+"n": "Goblin Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"IntroKraken": {
+"n": "Kraken",
+"p": [
+"KrakenSmaken"
+],
+"rank": "Boss"
+},
+"JackalAlpha": {
+"n": "Jackal Alpha",
+"p": [
+"DogMeleeM",
+"DogSkewer"
+],
+"rank": "Lieutenant"
+},
+"JackalAlphaHard": {
+"n": "Jackal Alpha",
+"p": [
+"DogCleave",
+"DogMeleeM",
+"DogSkewer"
+],
+"rank": "Lieutenant"
+},
+"JackalChieftain": {
+"n": "Jackal Chieftain",
+"p": [
+"DogCyclone",
+"DogMaceStrike",
+"DogMeleeLR"
+],
+"rank": "Boss"
+},
+"JackalChieftainHard": {
+"n": "Jackal Chieftain",
+"p": [
+"DogCyclone",
+"DogMeleeLR",
+"DogPoisonStrike",
+"DogQuickStrike"
+],
+"rank": "Boss"
+},
+"JackalRogue": {
+"n": "Jackal Rogue",
+"p": [
+"DogHawkStrike",
+"DogMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"JackalRogueHard": {
+"n": "Jackal Rogue",
+"p": [
+"DogEnfeebleStrike",
+"DogHawkStrike",
+"DogMeleeMR",
+"DogStealth"
+],
+"rank": "Lieutenant"
+},
+"KrakenHeavy": {
+"n": "Kraken",
+"p": [
+"KrakenSmaken2"
+],
+"rank": "MiniBoss"
+},
+"KrakenMain": {
+"n": "Kraken",
+"p": [
+"KrakenSmaken2"
+],
+"rank": "Boss"
+},
+"LarvaSpawner": {
+"n": "Cocoon",
+"p": [
+"ScorpionSpawnLarvaBasic"
+],
+"rank": "Lieutenant"
+},
+"LarvaSpawnerHard": {
+"n": "Cocoon",
+"p": [
+"ScorpionSpawnLarvaBasic"
+],
+"rank": "Lieutenant"
+},
+"LegendsInnBoss1": {
+"n": "Vehr the Courier",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss1Hard": {
+"n": "Vehr the Courier",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss2": {
+"n": "Osk the Witness",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss2Hard": {
+"n": "Osk the Witness",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss3A": {
+"n": "Sarn, the Left Hand",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss3AHard": {
+"n": "Sarn, the Left Hand",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss3B": {
+"n": "Vael, the Right Hand",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss3BHard": {
+"n": "Vael, the Right Hand",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss4": {
+"n": "Elsyn the Bought",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss4Hard": {
+"n": "Elsyn the Bought",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss5": {
+"n": "Karrog the Forgemaster",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss5Hard": {
+"n": "Karrog the Forgemaster",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss6": {
+"n": "Ysel the Keeper",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss6Hard": {
+"n": "Ysel the Keeper",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss7": {
+"n": "Arden Hollowhelm",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss7Hard": {
+"n": "Arden Hollowhelm",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss8": {
+"n": "Nekhet the Warden",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss8Hard": {
+"n": "Nekhet the Warden",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss9": {
+"n": "Maugrim, the Last Lock",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LegendsInnBoss9Hard": {
+"n": "Maugrim, the Last Lock",
+"p": [
+"HumanHawkStrike",
+"HumanMaceStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanQuickStrike",
+"HumanRapierStrike",
+"HumanSpinStrike",
+"HumanStealth"
+],
+"rank": "Boss"
+},
+"LionAlpha": {
+"n": "Lion Alpha",
+"p": [
+"LionMaceSlam",
+"LionMeleeM"
+],
+"rank": "Lieutenant"
+},
+"LionAlpha2": {
+"n": "Lion Alpha",
+"p": [
+"LionJumpSlam",
+"LionMeleeM"
+],
+"rank": "Lieutenant"
+},
+"LionAlpha2Hard": {
+"n": "Lion Alpha",
+"p": [
+"LionJumpSlam",
+"LionMeleeM",
+"LionSelfHeal"
+],
+"rank": "Lieutenant"
+},
+"LionAlphaHard": {
+"n": "Lion Alpha",
+"p": [
+"LionMaceSlam",
+"LionMeleeM",
+"LionStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"LionGreater": {
+"n": "Lion Greater",
+"p": [
+"LionMeleeL",
+"LionSkewer"
+],
+"rank": "MiniBoss"
+},
+"LionGreaterHard": {
+"n": "Lion Greater",
+"p": [
+"LionMaceSlam",
+"LionMeleeL",
+"LionSkewer"
+],
+"rank": "MiniBoss"
+},
+"LionLord": {
+"n": "Lion Lord",
+"p": [
+"LionCleave",
+"LionMeleeL"
+],
+"rank": "Boss"
+},
+"LionLordHard": {
+"n": "Lion Lord",
+"p": [
+"LionCleave",
+"LionMeleeL",
+"LionSelfHeal",
+"LionToughShout"
+],
+"rank": "Boss"
+},
+"LizardHeavy": {
+"n": "Lizard Heavy",
+"p": [
+"LizardJumpSlam",
+"LizardMeleeM"
+],
+"rank": "Lieutenant"
+},
+"LizardHeavyHard": {
+"n": "Lizard Heavy",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeM",
+"LizardStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"LizardLord": {
+"n": "Lizard Lord",
+"p": [
+"LizardMaceSlam",
+"LizardMeleeL"
+],
+"rank": "Boss"
+},
+"LizardLordHard": {
+"n": "Lizard Lord",
+"p": [
+"LizardCleave",
+"LizardMaceSlam",
+"LizardMeleeL",
+"LizardSelfHeal"
+],
+"rank": "Boss"
+},
+"MagmaCyclopsBoss": {
+"n": "Rock Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"MagmaCyclopsBossHard": {
+"n": "Rock Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"MagmaCyclopsLt01": {
+"n": "Rock Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt01Hard": {
+"n": "Rock Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt02": {
+"n": "Rock Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt02Hard": {
+"n": "Rock Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt03": {
+"n": "Rock Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt03Hard": {
+"n": "Rock Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt04": {
+"n": "Storm Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsLt04Hard": {
+"n": "Storm Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"MagmaCyclopsMiniBoss": {
+"n": "Storm Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "MiniBoss"
+},
+"MagmaCyclopsMiniBossHard": {
+"n": "Storm Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "MiniBoss"
+},
+"MagmaRockHulk": {
+"n": "Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"MagmaRockHulkHard": {
+"n": "Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"MarbleRockHulk": {
+"n": "Marble Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"MarbleRockHulkHard": {
+"n": "Marble Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"MeylourBossMage": {
+"n": "Meylour Summoner",
+"p": [
+"HumanFireNova",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "Boss"
+},
+"MeylourBossMageHard": {
+"n": "Meylour Summoner",
+"p": [
+"HumanFireNova",
+"HumanFireball",
+"HumanMeleeMage",
+"SummonAbom"
+],
+"rank": "Boss"
+},
+"MeylourEnthralledMage": {
+"n": "Isabelle",
+"p": [
+"HumanFireBlast",
+"HumanFireball",
+"HumanMeleeMage"
+],
+"rank": "MiniBoss"
+},
+"MeylourEnthralledMageHard": {
+"n": "Isabelle",
+"p": [
+"HumanFireNova",
+"HumanFireball",
+"HumanFlames",
+"HumanMeleeMage",
+"SummonAbom"
+],
+"rank": "MiniBoss"
+},
+"MeylourEnthralledPaladin": {
+"n": "Connor",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeL"
+],
+"rank": "MiniBoss"
+},
+"MeylourEnthralledPaladinHard": {
+"n": "Connor",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeL",
+"HumanSelfHeal",
+"HumanToughShout"
+],
+"rank": "MiniBoss"
+},
+"MeylourEnthralledRogue": {
+"n": "Elsyn",
+"p": [
+"HumanMeleeLR",
+"HumanSpinStrike"
+],
+"rank": "MiniBoss"
+},
+"MeylourEnthralledRogueHard": {
+"n": "Elsyn",
+"p": [
+"HumanEnfeebleStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanSnare"
+],
+"rank": "MiniBoss"
+},
+"MeylourGreatWarrior": {
+"n": "Meylour Warrior",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeL"
+],
+"rank": "MiniBoss"
+},
+"MeylourGreatWarriorHard": {
+"n": "Meylour Warrior",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeL",
+"HumanStaggerStrike"
+],
+"rank": "MiniBoss"
+},
+"MeylourGreatWizard": {
+"n": "Meylour Wizard",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonCloud",
+"HumanPoisonball"
+],
+"rank": "MiniBoss"
+},
+"MeylourGreatWizardHard": {
+"n": "Meylour Wizard",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonCloud",
+"HumanPoisonball",
+"HumanVineNova",
+"SummonAbom"
+],
+"rank": "MiniBoss"
+},
+"MeylourMage": {
+"n": "Meylour Mage",
+"p": [
+"HumanFireball",
+"HumanFlames",
+"HumanMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"MeylourMage2": {
+"n": "Meylour Mage",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"HumanNova"
+],
+"rank": "Lieutenant"
+},
+"MeylourMage2Hard": {
+"n": "Meylour Mage",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"HumanNova",
+"SummonAbom"
+],
+"rank": "Lieutenant"
+},
+"MeylourMageHard": {
+"n": "Meylour Mage",
+"p": [
+"HumanFireBlast",
+"HumanFireball",
+"HumanFlames",
+"HumanMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"Mimic": {
+"n": "Mimic",
+"p": [
+"MimicFlame",
+"MimicMelee"
+],
+"rank": "MiniBoss"
+},
+"MimicHard": {
+"n": "Mimic",
+"p": [
+"MimicFlame",
+"MimicMelee"
+],
+"rank": "MiniBoss"
+},
+"MineShaftBlackGoblin": {
+"n": "Mine Shaft",
+"p": [
+"MineBlackGoblinSpawner"
+],
+"rank": "Lieutenant"
+},
+"MineShaftBlackGoblinHard": {
+"n": "Mine Shaft",
+"p": [
+"MineBlackGoblinSpawner"
+],
+"rank": "Lieutenant"
+},
+"MountBearCat": {
+"n": "Bear Cat",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBearCat2": {
+"n": "Bear Cat",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBearCat3": {
+"n": "Bear Cat",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBeast": {
+"n": "Beast",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBeast2": {
+"n": "Beast",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBeast3": {
+"n": "Beast",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBunnyBear": {
+"n": "Bunny Bear",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBunnyBear2": {
+"n": "Bunny Bear",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountBunnyBear3": {
+"n": "Bunny Bear",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDeathMask": {
+"n": "Death Fang",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDeathMask2": {
+"n": "Death Fang",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDeathMask3": {
+"n": "Death Fang",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDestrier": {
+"n": "Destrier",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDestrier2": {
+"n": "Destrier",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDestrier3": {
+"n": "Destrier",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDonkey": {
+"n": "Bezix",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDraftHorse": {
+"n": "Draft Horse",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDraftHorse2": {
+"n": "Draft Horse",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDraftHorse3": {
+"n": "Draft Horse",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragon": {
+"n": "Beloch",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragon2": {
+"n": "Beloch",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragon3": {
+"n": "Beloch",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonArmored": {
+"n": "Glory Dragon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonArmored2": {
+"n": "Glory Dragon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonArmored3": {
+"n": "Glory Dragon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonBaku": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonBaku2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonBaku3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonBoar": {
+"n": "Boar",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonBoar2": {
+"n": "Boar",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonBoar3": {
+"n": "Boar",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonClassic": {
+"n": "Penwin",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonClassic2": {
+"n": "Penwin",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonClassic3": {
+"n": "Penwin",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonDewback": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonDewback2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonDewback3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonHaku": {
+"n": "Haku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonHaku2": {
+"n": "Haku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonHaku3": {
+"n": "Haku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonPolarBear": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonPolarBear2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonPolarBear3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonRhino": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonRhino2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonRhino3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSmaug": {
+"n": "Snog",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSmaug2": {
+"n": "Snog",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSmaug3": {
+"n": "Snog",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSnap": {
+"n": "Snap Dragon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSnap2": {
+"n": "Snap Dragon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSnap3": {
+"n": "Snap Dragon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSnapTurtle": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSnapTurtle2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonSnapTurtle3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonTiger": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonTiger2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonTiger3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonTusker": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonTusker2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonTusker3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonZombie": {
+"n": "Deathscathe",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonZombie2": {
+"n": "Deathscathe",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDragonZombie3": {
+"n": "Deathscathe",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDrake": {
+"n": "Drake",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDrake2": {
+"n": "Drake",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDrake3": {
+"n": "Drake",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDrakon": {
+"n": "Drakon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDrakon2": {
+"n": "Drakon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountDrakon3": {
+"n": "Drakon",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountFangDragon": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountFangDragon2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountFangDragon3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountHorseDragon": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountHorseDragon2": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountHorseDragon3": {
+"n": "Baku",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountInfernal": {
+"n": "Infernal Beast",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountInfernal2": {
+"n": "Infernal Beast",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountInfernal3": {
+"n": "Infernal Beast",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountKirin": {
+"n": "Kirin",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountKirin2": {
+"n": "Kirin",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountKirin3": {
+"n": "Kirin",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLightHorse": {
+"n": "Unicorn",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLightHorse2": {
+"n": "Unicorn",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLightHorse3": {
+"n": "Unicorn",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLockbox01L01": {
+"n": "Ivorystorm Guardian",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLockbox01L02": {
+"n": "Hatebreed Charger",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLockbox01R01": {
+"n": "Stormhoof Stallion",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLongma": {
+"n": "Longma",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLongma2": {
+"n": "Longma",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountLongma3": {
+"n": "Longma",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountMare": {
+"n": "White Mare",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountMare2": {
+"n": "White Mare",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountMare3": {
+"n": "White Mare",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountMojack": {
+"n": "Mojack",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountMojack2": {
+"n": "Mojack",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountMojack3": {
+"n": "Mojack",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountNightmare": {
+"n": "Nightmare",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountNightmare2": {
+"n": "Nightmare",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountNightmare3": {
+"n": "Nightmare",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountStallion": {
+"n": "Black Stallion",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountStallion2": {
+"n": "Black Stallion",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountStallion3": {
+"n": "Black Stallion",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountToothDragon": {
+"n": "Gildmort",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountToothDragon2": {
+"n": "Gildmort",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountToothDragon3": {
+"n": "Gildmort",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountWolfBear": {
+"n": "Wolf Bear",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountWolfBear2": {
+"n": "Wolf Bear",
+"p": [],
+"rank": "Lieutenant"
+},
+"MountWolfBear3": {
+"n": "Wolf Bear",
+"p": [],
+"rank": "Lieutenant"
+},
+"Mummy": {
+"n": "Mummy",
+"p": [
+"MummyMelee",
+"MummySmash"
+],
+"rank": "Lieutenant"
+},
+"MummyBoss": {
+"n": "Mummy Boss",
+"p": [
+"MummyMeleeL",
+"MummySmashWave"
+],
+"rank": "Boss"
+},
+"MummyBossHard": {
+"n": "Mummy Boss",
+"p": [
+"MummyMeleeL",
+"MummySmashWave"
+],
+"rank": "Boss"
+},
+"MummyHard": {
+"n": "Mummy",
+"p": [
+"MummyMelee",
+"MummySmash"
+],
+"rank": "Lieutenant"
+},
+"NephitDragon": {
+"n": "Nightmare Dragon",
+"p": [
+"DragonBreath",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"NephitDragonHard": {
+"n": "Nightmare Dragon",
+"p": [
+"DragonBreath",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"NephitDragonMarker": {
+"n": "Nightmare Dragon",
+"p": [],
+"rank": "Boss"
+},
+"NephitDragonMarkerHard": {
+"n": "Nightmare Dragon",
+"p": [],
+"rank": "Boss"
+},
+"NephitDragonPortal": {
+"n": "Temporal Dream Rift",
+"p": [
+"SummonDreamCreatures"
+],
+"rank": "MiniBoss"
+},
+"NephitDragonPortalHard": {
+"n": "Temporal Dream Rift",
+"p": [
+"SummonDreamCreatures"
+],
+"rank": "MiniBoss"
+},
+"NephitLargeEye": {
+"n": "Nephit",
+"p": [],
+"rank": "Boss"
+},
+"NephitLargeEyeHard": {
+"n": "Nephit",
+"p": [],
+"rank": "Boss"
+},
+"NephitLeftEye": {
+"n": "Nephit",
+"p": [
+"NephitDamage",
+"NephitStorm"
+],
+"rank": "Lieutenant"
+},
+"NephitLeftEyeHard": {
+"n": "Nephit",
+"p": [
+"NephitDamage",
+"NephitStorm"
+],
+"rank": "Lieutenant"
+},
+"NephitPortal": {
+"n": "Astral Rift",
+"p": [
+"PortalSpirit"
+],
+"rank": "Lieutenant"
+},
+"NephitPortalHard": {
+"n": "Astral Rift",
+"p": [
+"PortalSpirit"
+],
+"rank": "Lieutenant"
+},
+"NephitRightEye": {
+"n": "Nephit",
+"p": [
+"NephitArmor",
+"NephitStorm"
+],
+"rank": "Lieutenant"
+},
+"NephitRightEyeHard": {
+"n": "Nephit",
+"p": [
+"NephitArmor",
+"NephitStorm"
+],
+"rank": "Lieutenant"
+},
+"OasisColossus": {
+"n": "Shazarai Collossus",
+"p": [
+"ShieldArmor",
+"ShieldBashL",
+"ShieldMeleeL"
+],
+"rank": "MiniBoss"
+},
+"OasisColossusHard": {
+"n": "Shazarai Collossus",
+"p": [
+"ShieldArmor",
+"ShieldBashL",
+"ShieldMeleeL"
+],
+"rank": "MiniBoss"
+},
+"OasisGiant": {
+"n": "Shazarai Sentinal",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"OasisGiant2": {
+"n": "Shazarai Sentinal",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"OasisGiant2Hard": {
+"n": "Shazarai Sentinal",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"OasisGiantHard": {
+"n": "Shazarai Sentinal",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"OasisVizier": {
+"n": "Shazarai Visier",
+"p": [
+"OasisSummonPuck",
+"WarlockHeal",
+"WarlockMelee1",
+"WarlockShot",
+"WarlockStorm"
+],
+"rank": "Boss"
+},
+"OasisVizierGreen": {
+"n": "Shazarai Visier",
+"p": [
+"OasisSummonPuck",
+"WarlockHeal",
+"WarlockShot"
+],
+"rank": "Boss"
+},
+"OasisVizierGreenHard": {
+"n": "Shazarai Visier",
+"p": [
+"OasisSummonPuck",
+"WarlockHeal",
+"WarlockShot"
+],
+"rank": "Boss"
+},
+"OasisVizierHard": {
+"n": "Shazarai Visier",
+"p": [
+"OasisSummonPuck",
+"WarlockHeal",
+"WarlockMelee1",
+"WarlockShot",
+"WarlockStorm"
+],
+"rank": "Boss"
+},
+"OasisVizierRed": {
+"n": "Shazarai Visier",
+"p": [
+"WarlockBlast",
+"WarlockMelee1"
+],
+"rank": "Boss"
+},
+"OasisVizierRedHard": {
+"n": "Shazarai Visier",
+"p": [
+"WarlockBlast",
+"WarlockMelee1"
+],
+"rank": "Boss"
+},
+"OasisVizierYellow": {
+"n": "Shazarai Visier",
+"p": [
+"WarlockShot",
+"WarlockStorm"
+],
+"rank": "Boss"
+},
+"OasisVizierYellowHard": {
+"n": "Shazarai Visier",
+"p": [
+"WarlockShot",
+"WarlockStorm"
+],
+"rank": "Boss"
+},
+"OasisWarlock": {
+"n": "Shazarai Warlock",
+"p": [
+"WarlockHeal",
+"WarlockMelee1",
+"WarlockShot"
+],
+"rank": "Lieutenant"
+},
+"OasisWarlockHard": {
+"n": "Shazarai Warlock",
+"p": [
+"WarlockBlast",
+"WarlockHeal",
+"WarlockMelee1",
+"WarlockShot"
+],
+"rank": "Lieutenant"
+},
+"OutlanderBoss": {
+"n": "Pitlord",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeL",
+"HumanSkewer",
+"PitLordSmash"
+],
+"rank": "Boss"
+},
+"OutlanderBossHard": {
+"n": "Pitlord",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeL",
+"HumanSkewer",
+"HumanStaggerStrike",
+"PitLordSmash"
+],
+"rank": "Boss"
+},
+"OutlanderGladiator": {
+"n": "Outlander Gladiator",
+"p": [
+"HumanCleave",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"OutlanderGladiatorHard": {
+"n": "Outlander Gladiator",
+"p": [
+"HumanMaceSlam",
+"HumanMeleeM",
+"HumanSelfHeal",
+"HumanStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"OutlanderMinotaur": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "Lieutenant"
+},
+"OutlanderMinotaur2": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "Lieutenant"
+},
+"OutlanderMinotaur2Hard": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "Lieutenant"
+},
+"OutlanderMinotaurHard": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "Lieutenant"
+},
+"OutlanderRogue": {
+"n": "Outlander Scamp",
+"p": [
+"HumanMeleeMR",
+"HumanSpinStrike"
+],
+"rank": "Lieutenant"
+},
+"OutlanderRogueHard": {
+"n": "Outlander Scamp",
+"p": [
+"HumanEnfeebleStrike",
+"HumanMeleeMR",
+"HumanQuickStrike",
+"HumanStealth"
+],
+"rank": "Lieutenant"
+},
+"OutlanderWyrm": {
+"n": "Dune Wyrm",
+"p": [
+"DragonTripleShot",
+"WyrmScreech",
+"WyrmSwipeL"
+],
+"rank": "MiniBoss"
+},
+"OutlanderWyrmHard": {
+"n": "Dune Wyrm",
+"p": [
+"DragonIceSalvo",
+"DragonPoisonCloud",
+"WyrmSwipeL"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnight1": {
+"n": "Phantom Knight",
+"p": [
+"PhantomAxeMelee",
+"PhantomCleave",
+"PhantomShot",
+"PhantomToughShout"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnight1Hard": {
+"n": "Phantom Knight",
+"p": [
+"PhantomAxeMelee",
+"PhantomCleave",
+"PhantomShot",
+"PhantomToughShout"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnight2": {
+"n": "Phantom Knight",
+"p": [
+"PhantomHeal",
+"PhantomMaceMelee",
+"PhantomRoot",
+"PhantomShot",
+"PhantomSmash"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnight2Hard": {
+"n": "Phantom Knight",
+"p": [
+"PhantomHeal",
+"PhantomMaceMelee",
+"PhantomRoot",
+"PhantomShot",
+"PhantomSmash"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnight3": {
+"n": "Phantom Knight",
+"p": [
+"PhantomFireBomb",
+"PhantomShot",
+"PhantomSkewer",
+"PhantomSwordMelee",
+"PhantomWarcry"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnight3Hard": {
+"n": "Phantom Knight",
+"p": [
+"PhantomFireBomb",
+"PhantomShot",
+"PhantomSkewer",
+"PhantomSwordMelee",
+"PhantomWarcry"
+],
+"rank": "MiniBoss"
+},
+"PhantomKnightMarker": {
+"n": "Phantom Knight Marker",
+"p": [],
+"rank": "MiniBoss"
+},
+"PhantomKnightMarkerHard": {
+"n": "Phantom Knight Marker",
+"p": [],
+"rank": "MiniBoss"
+},
+"PharoahOgreBoss01": {
+"n": "Base Brute",
+"p": [
+"BruteHeavy",
+"BruteMelee1",
+"BruteShot2"
+],
+"rank": "Boss"
+},
+"PortalBlackGhost": {
+"n": "Portal Black Ghost",
+"p": [
+"PortalBlackGhost"
+],
+"rank": "Lieutenant"
+},
+"PortalBlackGhost2": {
+"n": "Portal Black Ghost",
+"p": [
+"PortalBlackGhost2"
+],
+"rank": "Lieutenant"
+},
+"PortalBlackGhost2Hard": {
+"n": "Portal Black Ghost",
+"p": [
+"PortalBlackGhost2"
+],
+"rank": "Lieutenant"
+},
+"PortalBlackGhostHard": {
+"n": "Portal Black Ghost",
+"p": [
+"PortalBlackGhost"
+],
+"rank": "Lieutenant"
+},
+"PortalMaster": {
+"n": "Portal Master",
+"p": [
+"ImpMeleeS",
+"ImpShot"
+],
+"rank": "Boss"
+},
+"PortalMasterHard": {
+"n": "Portal Master",
+"p": [
+"ImpMeleeS",
+"ImpShot"
+],
+"rank": "Boss"
+},
+"PrisonerMage": {
+"n": "Defector Mage",
+"p": [],
+"rank": "Lieutenant"
+},
+"PyrFiend": {
+"n": "PyrFiend",
+"p": [
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"PyrFiend2": {
+"n": "PyrFiend",
+"p": [
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"PyrFiend2Hard": {
+"n": "PyrFiend",
+"p": [
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"PyrFiendGreat": {
+"n": "Great PyrFiend",
+"p": [
+"EmberFireWave",
+"RaptorFlameBlast",
+"RaptorMeleeL",
+"WispDamage"
+],
+"rank": "MiniBoss"
+},
+"PyrFiendGreatHard": {
+"n": "Great PyrFiend",
+"p": [
+"EmberFireWave",
+"RaptorFlameBlast",
+"RaptorMeleeL",
+"WispDamage"
+],
+"rank": "MiniBoss"
+},
+"PyrFiendHard": {
+"n": "PyrFiend",
+"p": [
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"RageGuardian": {
+"n": "Amenrahtep",
+"p": [
+"BruteMelee2",
+"BruteNova",
+"BruteShot"
+],
+"rank": "Boss"
+},
+"RageGuardianHard": {
+"n": "Amenrahtep",
+"p": [
+"BruteMelee2",
+"BruteNova",
+"BruteShot2"
+],
+"rank": "Boss"
+},
+"RaptorHornedGreater": {
+"n": "Greater Horned Desert Raptor",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"RaptorHornedGreater2": {
+"n": "Greater Horned Desert Raptor",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"RaptorHornedGreater2Hard": {
+"n": "Greater Horned Desert Raptor",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"RaptorHornedGreaterHard": {
+"n": "Greater Horned Desert Raptor",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"RatlingKing": {
+"n": "Sewer King",
+"p": [
+"BruteMelee2",
+"BruteShot2"
+],
+"rank": "Boss"
+},
+"RatlingKingHard": {
+"n": "Sewer King",
+"p": [
+"BruteMelee2",
+"BruteShot2"
+],
+"rank": "Boss"
+},
+"RatlingShamanHood": {
+"n": "Ratling Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"RatlingShamanHoodHard": {
+"n": "Ratling Shaman Hood",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"RedGhostKnight": {
+"n": "Red Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM"
+],
+"rank": "Lieutenant"
+},
+"RedGhostKnightHard": {
+"n": "Red Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM",
+"GhostQuickCharge"
+],
+"rank": "Lieutenant"
+},
+"RedGhostKnightSummon": {
+"n": "Red Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM"
+],
+"rank": "Lieutenant"
+},
+"RedGhostKnightSummonHard": {
+"n": "Red Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM",
+"GhostQuickCharge"
+],
+"rank": "Lieutenant"
+},
+"RedGhostLord": {
+"n": "Red Ghost Lord",
+"p": [
+"GhostBlastRed",
+"GhostMeleeL"
+],
+"rank": "Boss"
+},
+"RedGhostLordHard": {
+"n": "Red Ghost Lord",
+"p": [
+"GhostBlastRed",
+"GhostMeleeL",
+"GhostQuickCharge"
+],
+"rank": "Boss"
+},
+"RisenBandit": {
+"n": "Bandit Twin",
+"p": [
+"HumanCyclone",
+"HumanMeleeLR"
+],
+"rank": "Boss"
+},
+"RisenBandit2": {
+"n": "Bandit Twin",
+"p": [
+"PhantomRoot",
+"PhantomShot"
+],
+"rank": "Boss"
+},
+"RisenBandit2Hard": {
+"n": "Bandit Twin",
+"p": [
+"HumanQuickStrike",
+"PhantomRoot",
+"PhantomShot"
+],
+"rank": "Boss"
+},
+"RisenBanditHard": {
+"n": "Bandit Twin",
+"p": [
+"HumanCyclone",
+"HumanEnfeebleStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike"
+],
+"rank": "Boss"
+},
+"RockCyclops": {
+"n": "Rock Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"RockCyclopsBerserker": {
+"n": "Rock Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"RockCyclopsBerserkerHard": {
+"n": "Rock Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"RockCyclopsChieftain": {
+"n": "Rock Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"RockCyclopsChieftainHard": {
+"n": "Rock Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "Boss"
+},
+"RockCyclopsCoward": {
+"n": "Rock Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"RockCyclopsCowardHard": {
+"n": "Rock Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"RockCyclopsHard": {
+"n": "Rock Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"RockHulk": {
+"n": "Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"RockHulkBoss": {
+"n": "Base RockHulk",
+"p": [
+"RockMelee"
+],
+"rank": "Boss"
+},
+"RockHulkGreater": {
+"n": "Rock Hulk Greater",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "MiniBoss"
+},
+"RockHulkGreaterHard": {
+"n": "Rock Hulk Greater",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "MiniBoss"
+},
+"RockHulkHard": {
+"n": "Rock Hulk",
+"p": [
+"RockMelee",
+"RockRoll"
+],
+"rank": "Lieutenant"
+},
+"RockHulkKing": {
+"n": "Rock Hulk King",
+"p": [
+"RockMelee",
+"RockRoll",
+"RockSpit"
+],
+"rank": "Boss"
+},
+"RockHulkKingHard": {
+"n": "Rock Hulk King",
+"p": [
+"RockMelee",
+"RockRoll",
+"RockSpit"
+],
+"rank": "Boss"
+},
+"SandMummy": {
+"n": "Temple Mummy",
+"p": [
+"MummyMelee",
+"MummySmashWave",
+"PuckShot",
+"WispSpeed"
+],
+"rank": "MiniBoss"
+},
+"SandMummyHard": {
+"n": "Temple Mummy",
+"p": [
+"MummyMelee",
+"MummySmashWave",
+"PuckShot",
+"WispSpeed"
+],
+"rank": "MiniBoss"
+},
+"SandWorm": {
+"n": "Sand Worm",
+"p": [
+"SandWormMelee",
+"SandWormShot"
+],
+"rank": "Lieutenant"
+},
+"SandWorm2": {
+"n": "Sand Worm",
+"p": [
+"SandWormMelee",
+"SandWormShot"
+],
+"rank": "Lieutenant"
+},
+"SandWorm2Hard": {
+"n": "Sand Worm",
+"p": [
+"SandWormMelee",
+"SandWormShot"
+],
+"rank": "Lieutenant"
+},
+"SandWormGreater": {
+"n": "Greater Sand Worm",
+"p": [
+"SandWormMeleeL",
+"SandWormShot"
+],
+"rank": "Boss"
+},
+"SandWormGreaterHard": {
+"n": "Greater Sand Worm",
+"p": [
+"SandWormMeleeL",
+"SandWormShot"
+],
+"rank": "Boss"
+},
+"SandWormHard": {
+"n": "Sand Worm",
+"p": [
+"SandWormMelee",
+"SandWormShot"
+],
+"rank": "Lieutenant"
+},
+"ScarabHunter": {
+"n": "Hornet",
+"p": [
+"ImpMeleeS",
+"ImpShot2",
+"WaspFrenzy"
+],
+"rank": "Lieutenant"
+},
+"ScarabHunterHard": {
+"n": "Hornet",
+"p": [
+"ImpMeleeS",
+"ImpShot2",
+"WaspFrenzy"
+],
+"rank": "Lieutenant"
+},
+"ScarabPredator": {
+"n": "Predator Scorpion",
+"p": [
+"ScorpionHeavy",
+"ScorpionMelee"
+],
+"rank": "Lieutenant"
+},
+"ScarabPredator2": {
+"n": "Predator Scorpion",
+"p": [
+"ScorpionMelee",
+"ScorpionStinger"
+],
+"rank": "Lieutenant"
+},
+"ScarabPredator2Hard": {
+"n": "Predator Scorpion",
+"p": [
+"ScorpionMelee",
+"ScorpionStinger"
+],
+"rank": "Lieutenant"
+},
+"ScarabPredatorHard": {
+"n": "Predator Scorpion",
+"p": [
+"ScorpionHeavy",
+"ScorpionMelee",
+"ScorpionTripleStinger"
+],
+"rank": "Lieutenant"
+},
+"ScarabRogue": {
+"n": "Hive Guardian",
+"p": [
+"HumanCyclone",
+"HumanHawkStrike",
+"HumanMeleeLR"
+],
+"rank": "MiniBoss"
+},
+"ScarabRogueHard": {
+"n": "Hive Guardian",
+"p": [
+"HumanCyclone",
+"HumanHawkStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike",
+"HumanSnare"
+],
+"rank": "MiniBoss"
+},
+"ScarabScorpion": {
+"n": "Scarab Scorpion",
+"p": [
+"ScorpionHeavyL",
+"ScorpionHeavyLEnrage",
+"ScorpionMeleeL",
+"ScorpionTripleStinger"
+],
+"rank": "Boss"
+},
+"ScarabScorpionHard": {
+"n": "Scarab Scorpion",
+"p": [
+"ScorpionHeavyL",
+"ScorpionHeavyLEnrage",
+"ScorpionMeleeL",
+"ScorpionTripleStinger"
+],
+"rank": "Boss"
+},
+"ScarabSoldier": {
+"n": "Hive Soldier",
+"p": [
+"ScarabSoldierMelee",
+"ScarabSoldierWave"
+],
+"rank": "Lieutenant"
+},
+"ScarabSoldier2": {
+"n": "Hive Soldier",
+"p": [
+"ScarabSoldierMelee",
+"ScarabSoldierWave"
+],
+"rank": "Lieutenant"
+},
+"ScarabSoldier2Hard": {
+"n": "Hive Soldier",
+"p": [
+"ScarabSoldierMelee",
+"ScarabSoldierWave"
+],
+"rank": "Lieutenant"
+},
+"ScarabSoldierHard": {
+"n": "Hive Soldier",
+"p": [
+"ScarabSoldierMelee",
+"ScarabSoldierWave"
+],
+"rank": "Lieutenant"
+},
+"SewerRaptorGreater": {
+"n": "Adult Sewer Raptor",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"SewerRaptorGreaterHard": {
+"n": "Adult Sewer Raptor",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"ShadeInquisitor": {
+"n": "Shade Inquisitor",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"ShadeSummonBomb1"
+],
+"rank": "Lieutenant"
+},
+"ShadeInquisitor2Hard": {
+"n": "Shade Inquisitor",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"ShadeSummonBomb2"
+],
+"rank": "Lieutenant"
+},
+"ShadeMage": {
+"n": "Shade",
+"p": [
+"HumanFireball",
+"HumanMeleeMage",
+"ShadePuckSpawn"
+],
+"rank": "Lieutenant"
+},
+"ShadeMage2": {
+"n": "Shade",
+"p": [
+"HumanFireball",
+"HumanMeleeMage",
+"ShadePuckSpawn"
+],
+"rank": "Lieutenant"
+},
+"ShadeMage2Hard": {
+"n": "Shade",
+"p": [
+"HumanFireball",
+"HumanFlames",
+"HumanGroupHoT",
+"HumanMeleeMage",
+"ShadePuckSpawn"
+],
+"rank": "Lieutenant"
+},
+"ShadeMageHard": {
+"n": "Shade",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonCloud",
+"HumanPoisonball",
+"HumanVineNova",
+"ShadePuckSpawn"
+],
+"rank": "Lieutenant"
+},
+"ShadeSummoner": {
+"n": "Shade",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonCloud",
+"HumanPoisonball",
+"ShadeHarrierSpawn"
+],
+"rank": "Lieutenant"
+},
+"ShadeSummoner2": {
+"n": "Shade",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"HumanNova"
+],
+"rank": "Lieutenant"
+},
+"ShadeSummoner2Hard": {
+"n": "Shade",
+"p": [
+"HumanIceball",
+"HumanMeleeMage",
+"HumanNova"
+],
+"rank": "Lieutenant"
+},
+"ShadeSummonerHard": {
+"n": "Shade",
+"p": [
+"HumanMeleeMage",
+"HumanPoisonCloud",
+"HumanPoisonball",
+"ShadeHarrierSpawn"
+],
+"rank": "Lieutenant"
+},
+"ShadowPuppet": {
+"n": "Tower Guard Captain",
+"p": [
+"HumanEnfeebleStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike"
+],
+"rank": "Lieutenant"
+},
+"ShadowPuppetHard": {
+"n": "Tower Guard Captain",
+"p": [
+"HumanEnfeebleStrike",
+"HumanMeleeLR",
+"HumanPoisonStrike"
+],
+"rank": "Lieutenant"
+},
+"SkeletonDervish": {
+"n": "Skeleton Dervish",
+"p": [
+"SkeletonCyclone",
+"SkeletonMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"SkeletonDervishHard": {
+"n": "Skeleton Dervish",
+"p": [
+"SkeletonCyclone",
+"SkeletonMeleeMR",
+"SkeletonPoisonStrike"
+],
+"rank": "Lieutenant"
+},
+"SkeletonElite": {
+"n": "Skeleton Elite",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSmash"
+],
+"rank": "Lieutenant"
+},
+"SkeletonEliteHard": {
+"n": "Skeleton Elite",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSmash",
+"SkeletonToughShout"
+],
+"rank": "Lieutenant"
+},
+"SkeletonKnight": {
+"n": "Skeleton Knight",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSkewer"
+],
+"rank": "MiniBoss"
+},
+"SkeletonKnightHard": {
+"n": "Skeleton Knight",
+"p": [
+"SkeletonMeleeM",
+"SkeletonSelfHeal",
+"SkeletonSkewer"
+],
+"rank": "MiniBoss"
+},
+"SkeletonLifebane": {
+"n": "Swamp Lifebane",
+"p": [
+"SkeletonMeleeMage",
+"SkeletonPoisonCloud",
+"SkeletonPoisonball"
+],
+"rank": "Lieutenant"
+},
+"SkeletonLifebaneHard": {
+"n": "Swamp Lifebane",
+"p": [
+"SkeletonMeleeMage",
+"SkeletonPoisonCloud",
+"SkeletonPoisonball",
+"SummonSpirit"
+],
+"rank": "Lieutenant"
+},
+"SkeletonScourge": {
+"n": "Skeleton Scourge",
+"p": [
+"SkeletonLungeStrike",
+"SkeletonMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"SkeletonScourgeHard": {
+"n": "Skeleton Scourge",
+"p": [
+"SkeletonEnfeebleStrike",
+"SkeletonLungeStrike",
+"SkeletonMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"SkeletonSorcerer": {
+"n": "Skeleton Sorcerer",
+"p": [
+"SkeletonFireNova",
+"SkeletonFireball",
+"SkeletonMeleeMage"
+],
+"rank": "Lieutenant"
+},
+"SkeletonSorcererHard": {
+"n": "Skeleton Sorcerer",
+"p": [
+"SkeletonFireNova",
+"SkeletonFireball",
+"SkeletonMeleeMage",
+"SummonMinorSpirit"
+],
+"rank": "Lieutenant"
+},
+"SpiritAshenDryad": {
+"n": "Ashen Dryad",
+"p": [
+"DryadMeleeMage",
+"DryadPoisonball",
+"DryadVineNova"
+],
+"rank": "Lieutenant"
+},
+"SpiritAshenDryadHard": {
+"n": "Ashen Dryad",
+"p": [
+"DryadGroupHoT",
+"DryadMeleeMage",
+"DryadPoisonCloud",
+"DryadPoisonball",
+"DryadVineNova"
+],
+"rank": "Lieutenant"
+},
+"SpiritBlackGoblinBrute": {
+"n": "Hobgoblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"SpiritBlackGoblinBruteHard": {
+"n": "Hobgoblin Brute",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"SpiritDemonMaligner": {
+"n": "Nephit",
+"p": [
+"GhostBlastGray",
+"GhostMeleeL"
+],
+"rank": "Boss"
+},
+"SpiritDemonMalignerHard": {
+"n": "Nephit",
+"p": [
+"GhostCharge",
+"GhostMeleeL",
+"GhostVampMelee"
+],
+"rank": "Boss"
+},
+"SpiritDogRogue": {
+"n": "Dog Rogue",
+"p": [
+"DogHawkStrike",
+"DogMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"SpiritDogRogueHard": {
+"n": "Dog Rogue",
+"p": [
+"DogEnfeebleStrike",
+"DogHawkStrike",
+"DogMeleeMR"
+],
+"rank": "Lieutenant"
+},
+"SpiritDragon": {
+"n": "Ancient Gray Dragon",
+"p": [
+"DragonBreathL",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"SpiritDragonHard": {
+"n": "Ancient Gray Dragon",
+"p": [
+"DragonBreathL",
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"SpiritFireMinotaur": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "MiniBoss"
+},
+"SpiritFireMinotaurHard": {
+"n": "Fire Minotaur",
+"p": [
+"MinoMelee",
+"MinoWave"
+],
+"rank": "MiniBoss"
+},
+"SpiritGoblinBigLt1": {
+"n": "Spirit Goblin Chief",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinBigLt1Hard": {
+"n": "Spirit Goblin Chief",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinBigLt2": {
+"n": "Spirit Goblin Lord",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinBigLt2Hard": {
+"n": "Spirit Goblin Lord",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinCarnisaur1": {
+"n": "Spirit Carnisaur",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinCarnisaur1Hard": {
+"n": "Spirit Carnisaur",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinLt1": {
+"n": "Spirit Goblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinLt1Hard": {
+"n": "Spirit Goblin Brute",
+"p": [
+"GoblinMeleeM",
+"GoblinRush"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinLt2": {
+"n": "Spirit Goblin Axe",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinLt2Hard": {
+"n": "Spirit Goblin Axe",
+"p": [
+"GoblinCleave",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinShamanLt1": {
+"n": "Spirit Goblin Shaman",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritGoblinShamanLt1Hard": {
+"n": "Spirit Goblin Shaman",
+"p": [
+"GoblinFireball",
+"GoblinFlames",
+"GoblinMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritGreatLizardLord": {
+"n": "Great Lizard Lord",
+"p": [
+"LizardMeleeL",
+"LizardSkewer"
+],
+"rank": "MiniBoss"
+},
+"SpiritGreatLizardLordHard": {
+"n": "Great Lizard Lord",
+"p": [
+"LizardJumpSlam",
+"LizardMaceSlam",
+"LizardMeleeL",
+"LizardStaggerStrike"
+],
+"rank": "MiniBoss"
+},
+"SpiritImperialCenturion1": {
+"n": "SpiritCenturion",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritImperialCenturion1Hard": {
+"n": "SpiritCenturion",
+"p": [
+"HumanJumpSlam",
+"HumanMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritImperialSergeant1": {
+"n": "Spirit Sergeant",
+"p": [
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"SpiritImperialSergeant1Hard": {
+"n": "Spirit Sergeant",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"SpiritImperialSergeant2": {
+"n": "Spirit Sergeant",
+"p": [
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"SpiritImperialSergeant2Hard": {
+"n": "Spirit Sergeant",
+"p": [
+"ShieldArmor",
+"ShieldBash",
+"ShieldMelee1"
+],
+"rank": "Lieutenant"
+},
+"SpiritJackalAlpha": {
+"n": "Jackal Alpha",
+"p": [
+"DogMeleeM",
+"DogSkewer"
+],
+"rank": "Lieutenant"
+},
+"SpiritJackalAlphaHard": {
+"n": "Jackal Alpha",
+"p": [
+"DogMeleeM",
+"DogSkewer",
+"DogStaggerStrike"
+],
+"rank": "Lieutenant"
+},
+"SpiritJackalRogue": {
+"n": "Jackal Rogue",
+"p": [
+"DogMeleeLR",
+"DogQuickStrike"
+],
+"rank": "MiniBoss"
+},
+"SpiritJackalRogueHard": {
+"n": "Jackal Rogue",
+"p": [
+"DogCyclone",
+"DogMeleeLR",
+"DogQuickStrike",
+"DogSpinStrike"
+],
+"rank": "MiniBoss"
+},
+"SpiritLionAlpha": {
+"n": "Lion Alpha",
+"p": [
+"LionCleave",
+"LionMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SpiritLionAlphaHard": {
+"n": "Lion Alpha",
+"p": [
+"LionMaceSlam",
+"LionMeleeM",
+"LionToughShout"
+],
+"rank": "Lieutenant"
+},
+"SpiritPyrFiend": {
+"n": "PyrFiend",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"SpiritPyrFiendGreat": {
+"n": "Great PyrFiend",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeL"
+],
+"rank": "MiniBoss"
+},
+"SpiritPyrFiendGreatHard": {
+"n": "Great PyrFiend",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeL"
+],
+"rank": "MiniBoss"
+},
+"SpiritPyrFiendHard": {
+"n": "PyrFiend",
+"p": [
+"RaptorFlameBlast",
+"RaptorMeleeM",
+"RaptorPounce"
+],
+"rank": "Lieutenant"
+},
+"SpiritStormCyclops": {
+"n": "Storm Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"SpiritStormCyclopsHard": {
+"n": "Storm Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"SpiritWyrm": {
+"n": "Young Wyrm",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"SpiritWyrmHard": {
+"n": "Young Wyrm",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"SpyPaladinBoss": {
+"n": "Base Paladin",
+"p": [
+"HumanMeleeM"
+],
+"rank": "Boss"
+},
+"SpyRogueBoss": {
+"n": "Base Rogue",
+"p": [
+"EggPodToss",
+"HumanCyclone",
+"HumanMeleeLR"
+],
+"rank": "Boss"
+},
+"StormCyclops": {
+"n": "Storm Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"StormCyclopsBerserker": {
+"n": "Storm Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"StormCyclopsBerserkerHard": {
+"n": "Storm Cyclops Berserker",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"StormCyclopsChieftain": {
+"n": "Storm Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "MiniBoss"
+},
+"StormCyclopsChieftainHard": {
+"n": "Storm Cyclops Chieftain",
+"p": [
+"CyclopsMeleeL",
+"CyclopsShockWave",
+"CyclopsUber"
+],
+"rank": "MiniBoss"
+},
+"StormCyclopsCoward": {
+"n": "Storm Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"StormCyclopsCowardHard": {
+"n": "Storm Cyclops Coward",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"StormCyclopsHard": {
+"n": "Storm Cyclops",
+"p": [
+"CyclopsMelee",
+"CyclopsUber"
+],
+"rank": "Lieutenant"
+},
+"SwampBrute": {
+"n": "Swamp Brute",
+"p": [
+"TreantMelee",
+"TreantSmash"
+],
+"rank": "Lieutenant"
+},
+"SwampBruteHard": {
+"n": "Swamp Brute",
+"p": [
+"TreantMelee",
+"TreantSmash"
+],
+"rank": "Lieutenant"
+},
+"SwampKing": {
+"n": "Swamp King",
+"p": [
+"TreantMeleeL",
+"TreantSmashWave"
+],
+"rank": "Boss"
+},
+"SwampKingHard": {
+"n": "Swamp King",
+"p": [
+"TreantMeleeL",
+"TreantSmashWave"
+],
+"rank": "Boss"
+},
+"SwampMonster": {
+"n": "Swamp Monster",
+"p": [
+"TreantMelee",
+"TreantSmash"
+],
+"rank": "Lieutenant"
+},
+"SwampMonsterHard": {
+"n": "Swamp Monster",
+"p": [
+"TreantMelee",
+"TreantSmash"
+],
+"rank": "Lieutenant"
+},
+"SwampSkeletonElite": {
+"n": "Swamp Skeleton Elite",
+"p": [
+"SkeletonCleave",
+"SkeletonMeleeM"
+],
+"rank": "Lieutenant"
+},
+"SwampSkeletonEliteHard": {
+"n": "Swamp Skeleton Elite",
+"p": [
+"SkeletonCleave",
+"SkeletonMeleeM",
+"SkeletonSelfHeal"
+],
+"rank": "Lieutenant"
+},
+"SwampSkeletonSorcerer": {
+"n": "Swamp Skeleton Sorcerer",
+"p": [
+"SkeletonMeleeMage",
+"SkeletonPoisonCloud",
+"SkeletonPoisonball"
+],
+"rank": "Lieutenant"
+},
+"SwampSkeletonSorcererHard": {
+"n": "Swamp Skeleton Sorcerer",
+"p": [
+"SkeletonMeleeMage",
+"SkeletonPoisonCloud",
+"SkeletonPoisonball",
+"SummonSpirit"
+],
+"rank": "Lieutenant"
+},
+"SwampSpiderGiant": {
+"n": "Swamp Spider Giant",
+"p": [
+"SpiderMelee",
+"SpiderPoison",
+"SpiderWebShot"
+],
+"rank": "Lieutenant"
+},
+"SwampSpiderGiantHard": {
+"n": "Swamp Spider Giant",
+"p": [
+"SpiderMelee",
+"SpiderPoison",
+"SpiderWebShot"
+],
+"rank": "Lieutenant"
+},
+"SwampSpiderQueen": {
+"n": "Arachnae",
+"p": [
+"SpiderMeleeL",
+"SpiderPoisonL",
+"SpiderWebShot"
+],
+"rank": "Boss"
+},
+"SwampSpiderQueenHard": {
+"n": "Arachnae",
+"p": [
+"SpiderMeleeL",
+"SpiderPoisonL",
+"SpiderWebShot"
+],
+"rank": "Boss"
+},
+"SwampSpiderSuperGiant": {
+"n": "Swamp Spider MiniBoss",
+"p": [
+"SpiderMelee",
+"SpiderPoison",
+"SpiderWebShot"
+],
+"rank": "MiniBoss"
+},
+"SwampSpiderSuperGiantHard": {
+"n": "Swamp Spider MiniBoss",
+"p": [
+"SpiderMelee",
+"SpiderPoison",
+"SpiderWebShot"
+],
+"rank": "MiniBoss"
+},
+"ToughGoblinBoss": {
+"n": "Base Goblin",
+"p": [
+"GoblinCleave",
+"GoblinMeleeL",
+"GoblinRush"
+],
+"rank": "Boss"
+},
+"TowerGuard1": {
+"n": "Tower Guard Captain",
+"p": [
+"HumanMeleeL",
+"HumanSkewer",
+"PhantomShot",
+"PhantomToughShout"
+],
+"rank": "Boss"
+},
+"TowerGuard1Hard": {
+"n": "Tower Guard Captain",
+"p": [
+"HumanMeleeL",
+"HumanSkewer",
+"PhantomShot",
+"PhantomToughShout"
+],
+"rank": "Boss"
+},
+"TowerGuard2": {
+"n": "Tower Guard Captain",
+"p": [
+"HumanCyclone",
+"HumanMeleeLR",
+"HumanQuickStrike"
+],
+"rank": "Boss"
+},
+"TowerGuard2Hard": {
+"n": "Tower Guard Captain",
+"p": [
+"HumanCyclone",
+"HumanMeleeLR",
+"HumanQuickStrike"
+],
+"rank": "Boss"
+},
+"TreeHiveSpawner": {
+"n": "Wasp Hive",
+"p": [
+"SpawnWasp1",
+"SpawnWasp2",
+"WaspFrenzy"
+],
+"rank": "Lieutenant"
+},
+"TreeHiveSpawnerHard": {
+"n": "Wasp Hive",
+"p": [
+"SpawnWasp1",
+"SpawnWasp2",
+"WaspFrenzy"
+],
+"rank": "Lieutenant"
+},
+"WaterTitanBoss": {
+"n": "Base SandWorm",
+"p": [
+"SandWormMelee",
+"SandWormShot"
+],
+"rank": "Boss"
+},
+"Wraith": {
+"n": "Wraith",
+"p": [
+"GhostMeleeM",
+"GhostQuickCharge",
+"GhostVampMelee"
+],
+"rank": "Lieutenant"
+},
+"WraithHard": {
+"n": "Wraith",
+"p": [
+"GhostMeleeM",
+"GhostQuickCharge",
+"GhostVampMelee"
+],
+"rank": "Lieutenant"
+},
+"WyrmGreat": {
+"n": "Ooyak",
+"p": [
+"WyrmPounceL",
+"WyrmScreech",
+"WyrmSwipeL"
+],
+"rank": "Boss"
+},
+"WyrmGreatHard": {
+"n": "Ooyak",
+"p": [
+"WyrmPounceL",
+"WyrmScreech",
+"WyrmSwipeL"
+],
+"rank": "Boss"
+},
+"WyrmYoung": {
+"n": "Young Wyrm",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"WyrmYoungHard": {
+"n": "Young Wyrm",
+"p": [
+"WyrmPounce",
+"WyrmScreech",
+"WyrmSwipe"
+],
+"rank": "Lieutenant"
+},
+"YellowGhostKnight": {
+"n": "Yellow Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM"
+],
+"rank": "Lieutenant"
+},
+"YellowGhostKnightHard": {
+"n": "Yellow Ghost Knight",
+"p": [
+"GhostGrab",
+"GhostMeleeM",
+"GhostQuickCharge"
+],
+"rank": "Lieutenant"
+},
+"YellowGhostLord": {
+"n": "Yellow Ghost Lord",
+"p": [
+"GhostBlastYellow",
+"GhostMeleeL"
+],
+"rank": "MiniBoss"
+},
+"YellowGhostLordHard": {
+"n": "Yellow Ghost Lord",
+"p": [
+"GhostBlastYellow",
+"GhostMeleeL",
+"GhostQuickCharge"
+],
+"rank": "MiniBoss"
+},
+"YoungDragonDream": {
+"n": "Young Dream Dragon",
+"p": [
+"DragonBreath",
+"DragonPounce",
+"DragonSwipe"
+],
+"rank": "Boss"
+},
+"YoungDragonDreamHard": {
+"n": "Young Dream Dragon",
+"p": [
+"DragonBreath",
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonSwipeL"
+],
+"rank": "Boss"
+},
+"YoungDragonGray": {
+"n": "Young Gray Dragon",
+"p": [
+"DragonBreath",
+"DragonSwipe",
+"DragonTripleShot"
+],
+"rank": "Boss"
+},
+"YoungDragonGrayHard": {
+"n": "Young Gray Dragon",
+"p": [
+"DragonFirePillar",
+"DragonMeteorShot",
+"DragonSwipe"
+],
+"rank": "Boss"
+},
+"YoungDragonGreen": {
+"n": "Young Green Dragon",
+"p": [
+"DragonBreath",
+"DragonSwipe",
+"DragonTripleShot"
+],
+"rank": "Boss"
+},
+"YoungDragonGreenHard": {
+"n": "Young Green Dragon",
+"p": [
+"DragonPoisonCloud",
+"DragonPounce",
+"DragonSwipe"
+],
+"rank": "Boss"
+}
+}
