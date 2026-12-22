@@ -36,7 +36,7 @@ jobs:
           $tauri = (Get-Content app/tauri.conf.json -Raw | ConvertFrom-Json).version
           $cargo = (Select-String -Path Cargo.toml -Pattern '^version\s*=\s*"([^"]+)"').Matches[0].Groups[1].Value
           if ($tag -ne $tauri -or $tag -ne $cargo) {
-            Write-Output "::error::Tag $tag, app/tauri.conf.json $tauri, Cargo.toml $cargo: set all three to the same version"
+            Write-Output "::error::Tag $tag, app/tauri.conf.json $tauri, Cargo.toml ${cargo}: set all three to the same version"
             exit 1
           }
 
