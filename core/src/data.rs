@@ -125,6 +125,32 @@ pub struct Monster {
     pub at: Vec<String>,
 }
 
+/// The wiki's monster list as the app uses it: one entry per name and rank, with every place
+/// it appears. Since 2026-12-22 the wiki also lists monster types no level places (no `at`),
+/// some under a rank the placed one doesn't have ("Defector Mage" as a Lieutenant), and a
+/// monster once per place or difficulty. Left in, those would rename monsters ("Defector Mage
+/// (Boss)"), change their ranks (Jackal Rogue as a Mini Boss) and list them twice.
+fn placed_monsters(monsters: Vec<Monster>) -> Vec<Monster> {
+    let mut out: Vec<Monster> = Vec::new();
+    let mut index: HashMap<(String, String), usize> = HashMap::new();
+    for m in monsters.into_iter().filter(|m| !m.at.is_empty()) {
+        match index.get(&(m.n.clone(), m.rank.clone())) {
+            Some(&i) => {
+                for a in m.at {
+                    if !out[i].at.contains(&a) {
+                        out[i].at.push(a);
+                    }
+                }
+            }
+            None => {
+                index.insert((m.n.clone(), m.rank.clone()), out.len());
+                out.push(m);
+            }
+        }
+    }
+    out
+}
+
 #[derive(Debug, Clone, Deserialize)]
 pub struct World {
     pub zones: Vec<Zone>,
@@ -357,6 +383,7 @@ impl GameData {
         powers: HashMap<u32, String>,
     ) -> Self {
         let (mut equipment, mut world, mut ents) = (equipment, world, ents);
+        world.monsters = placed_monsters(std::mem::take(&mut world.monsters));
         // Names the wiki gives monsters of more than one gear rank get the rank added.
         let mut ranks: HashMap<String, HashSet<String>> = HashMap::new();
         for m in world.monsters.iter().filter(|m| GEAR_RANKS.contains(&m.rank.as_str())) {

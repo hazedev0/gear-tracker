@@ -61,10 +61,11 @@ jobs:
         with:
           shared-key: core-tests
 
-      - name: Check the app still reads it (cargo test on the data)
+      - name: Check the app still reads it (cargo test)
         # GameData::load is what the app runs at startup: if the wiki renamed or moved a field,
-        # this fails. The other data tests check the odds, drops and dungeon views still work.
-        run: cargo test -p dbt-core --test data
+        # this fails. The other tests check the odds, drops, monster names and ranks, kill
+        # counting and dungeon views still work with the new data (the release runs them too).
+        run: cargo test -p dbt-core
 
       - name: Commit the new data
         run: |

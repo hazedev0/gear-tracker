@@ -221,6 +221,22 @@ fn monsters_sharing_a_name_are_told_apart_by_rank() {
     assert_eq!(s["AC_Mission4Hard"].kills.keys().collect::<Vec<_>>(), ["Nephit (Boss)"], "the boss there");
 }
 
+/// Monster types the wiki lists but no level places keep out of names and ranks
+/// (2026-12-22: an unplaced "Defector Mage" Lieutenant renamed the boss "Defector Mage (Boss)",
+/// and an unplaced Mini Boss "Jackal Rogue" made the Lieutenants Mini Bosses).
+#[test]
+fn unplaced_monsters_change_nothing() {
+    let data = load();
+    let alley = data.world.dungeons.iter().position(|d| d.n == "Back Alley Deals").expect("Back Alley Deals");
+    let here = data.ranked_monsters(alley);
+    assert!(here.contains(&("Defector Mage", "Boss")), "{here:?}");
+    let witch = data.map_info("CH_Mission1Hard").unwrap();
+    let here = data.ranked_monsters(witch.dungeon);
+    assert!(here.contains(&("Jackal Rogue", "Lieutenant")), "{here:?}");
+    let mut seen = std::collections::HashSet::new();
+    assert!(here.iter().all(|m| seen.insert(*m)), "listed twice: {here:?}");
+}
+
 /// A data update that changes a build piece is listed once, with what changed, until dismissed.
 #[test]
 fn changed_build_pieces_are_listed() {
