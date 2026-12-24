@@ -95,15 +95,19 @@ fn main() -> anyhow::Result<()> {
         _ => dbt_core::store::Show::Wanted,
     };
     store.settings.dungeon_show = show;
+    // DBT_EVENT=1 previews a gear event
+    let event = std::env::var("DBT_EVENT").is_ok();
     let c = &store.characters[&name];
-    let dungeon = t.dungeon_view(&data, &store, &hard, &info, show);
+    let dungeon = t.dungeon_view(&data, &store, &hard, &info, show, event);
     let overview = json!({
         "status": { "npcap_installed": true, "capturing": true, "device": "Realtek Gaming 2.5GbE Family Controller",
                     "error": null, "replaying": false, "data_source": "bundled wiki data", "data_error": null },
         "character": name,
         "characters": store.characters.values().map(|c| json!({
             "name": c.name, "class": c.class, "level": c.level, "owned": c.owned.len(),
-            "gear_find": store.gear_find(c), "gear_find_auto": c.gear_find_auto, "gear_find_source": store.gear_find_source(c), "inventory_synced": c.inventory_synced })).collect::<Vec<_>>(),
+            "gear_find": store.gear_find(c), "gear_find_auto": c.gear_find_auto, "gear_find_source": store.gear_find_source(c), "inventory_synced": c.inventory_synced,
+            "gold_find": c.gold_find_auto, "legendary_owned": 0, "legendary_total": 1,
+            "event_gear_find": event.then(|| store.settings.odds_gear_find(store.gear_find(c), true)) })).collect::<Vec<_>>(),
         "map": hard,
         "map_name": data.map_name(&hard),
         "dungeon": dungeon,
@@ -111,12 +115,13 @@ fn main() -> anyhow::Result<()> {
         "settings": store.settings,
         "builds": store.builds,
         "recent": recent,
+        "gear_event_now": event,
     });
     let write = |n: &str, v: serde_json::Value| std::fs::write(out.join(format!("{n}.json")), serde_json::to_string(&v).unwrap()).unwrap();
     write("overview", overview);
     write("replay", json!({ "path": capture.display().to_string(), "start": start, "end": end, "pos": start + (end - start) * 0.4, "marks": marks }));
-    write("gear_list", serde_json::to_value(views::gear_list(&data, &store, &class, Some(c)))?);
-    write("plan", serde_json::to_value(views::plan(&data, &store, c))?);
+    write("gear_list", serde_json::to_value(views::gear_list(&data, &store, &class, Some(c), event))?);
+    write("plan", serde_json::to_value(views::plan(&data, &store, c, event))?);
     write("stats", serde_json::to_value(views::stats(&data, &store, c))?);
     println!("fixtures for {name} ({class}) in {}", out.display());
     Ok(())

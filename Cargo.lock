@@ -496,7 +496,7 @@ dependencies = [
 
 [[package]]
 name = "dbt-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "chrono",
@@ -507,7 +507,7 @@ dependencies = [
 
 [[package]]
 name = "dbt-gear-tracker"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "dbt-core",

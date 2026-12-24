@@ -7,8 +7,8 @@ use serde::Serialize;
 
 use crate::data::{GameData, MapInfo};
 use crate::odds;
-use crate::protocol::{Event, GearRef, Pet, PetKey};
-use crate::store::{game_week_minute, BossTally, Character, DropLog, Show, Store};
+use crate::protocol::{Event, GearRef, Pet, PetKey, Rift};
+use crate::store::{game_week_minute, BossTally, Character, DropLog, RiftDropper, RiftKill, Show, Stats, Store};
 use crate::TimedEvent;
 
 /// Something the UI should react to.
@@ -42,7 +42,7 @@ impl Notice {
 }
 
 /// Which set to wear in a dungeon. Outside bosses a run gives at most
-/// `maxGearDropsPerRun` (2) gear drops per player; a boss always drops a piece.
+/// `maxGearDropsPerRun` (2) gear drops per player; a boss's drop comes on top.
 #[derive(Debug, Clone, PartialEq, Serialize)]
 pub struct SetAdvice {
     /// "gear" or "gold": what to wear now
@@ -74,9 +74,9 @@ pub struct PieceView {
     pub name: String,
     pub rarity: char,
     pub slot: String,
-    /// estimated chance per kill of this monster, at the current Gear Find
+    /// estimated chance per kill of this monster, at the current Gear Find (0 once owned)
     pub chance: f64,
-    /// chance from all of them in one run (every one of `MonsterView::count` killed)
+    /// chance from all of them in one full run (see `odds::run_chances`)
     pub chance_run: f64,
     pub owned: bool,
     pub wanted_by: Vec<String>,
@@ -110,9 +110,21 @@ pub struct DungeonView {
     pub level: u32,
     pub clears: u32,
     pub gear_find: f64,
+    /// the chances are those of a gear event
+    pub event: bool,
+    /// the Dungeon Rift of this run, counted in the chances
+    pub rift: Option<RiftView>,
     /// which pieces are listed
     pub show: Show,
     pub monsters: Vec<MonsterView>,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize)]
+pub struct RiftView {
+    #[serde(flatten)]
+    pub rift: Rift,
+    /// the Gear Find it counts as (see `odds::rift_gear_find`)
+    pub gear_find: f64,
 }
 
 /// How long a GearDropped waits for its GearReceived before they count as different drops.
@@ -142,14 +154,34 @@ pub struct Tracker {
     map_kills: HashMap<String, u32>,
     /// The pet XP a Lieutenant gave on this map: Mini Bosses give twice that, Bosses four times.
     lieutenant_xp: Option<u32>,
-    /// a Boss just died (when, during a gear event): the next piece on the ground is its drop
-    boss_drop: Option<(f64, bool)>,
+    /// a Boss just died (when, during a gear event, in a Rift): the next piece on the ground is its drop
+    boss_drop: Option<(f64, bool, bool)>,
+    /// When the last kill that could drop gear was, and what it could drop (indices into the
+    /// equipment list) and no drop is matched to it yet.
+    last_kill: Option<(f64, Vec<usize>)>,
+    /// A drop no kill explains yet: its kill can be reported just after it.
+    early_drop: Option<EarlyDrop>,
+    /// the Dungeon Rift of the run on this map
+    rift: Option<Rift>,
     /// the gear really worn, sent before the character is known (at login)
     pending_worn: Option<[crate::protocol::WornGear; 6]>,
 }
 
 /// How long after a Boss dies its drop can show up.
 const BOSS_DROP_SECS: f64 = 10.0;
+/// A kill and its drop come from two senders, in either order: within 0.1 s in every log so far.
+const EARLY_DROP_SECS: f64 = 0.3;
+
+/// A drop that came before its kill, and what it changed: undone while the kill is counted.
+#[derive(Debug, Clone, Copy)]
+struct EarlyDrop {
+    ts: f64,
+    gear: GearRef,
+    /// the character didn't own the piece before
+    new: bool,
+    /// it counted toward the run's drop limit
+    in_run: bool,
+}
 
 impl Tracker {
     pub fn new() -> Self {
@@ -186,6 +218,7 @@ impl Tracker {
                 self.seen_loot.clear();
                 self.map_kills.clear();
                 self.lieutenant_xp = None;
+                self.rift = None; // the banner comes after this, once the map loads
                 let (dungeon, dread) = match &self.map_info {
                     Some(m) => (Some(data.dungeon(m.dungeon).n.clone()), m.dread),
                     None => (None, false),
@@ -341,16 +374,23 @@ impl Tracker {
             }
             Event::GearDropped { loot_id, gear } => {
                 if self.seen_loot.insert(*loot_id) {
-                    if let Some((at, event)) = self.boss_drop.take() {
+                    if let Some((at, event, rift)) = self.boss_drop.take() {
                         if ts - at < BOSS_DROP_SECS && gear.tier < 3 {
                             if let Some(c) = self.character.as_ref().and_then(|n| store.characters.get_mut(n)) {
-                                let t = if event { &mut c.stats.boss_event } else { &mut c.stats.boss_normal };
-                                t.got[gear.tier as usize] += 1;
+                                if let Some(t) = boss_tally(&mut c.stats, event, rift) {
+                                    t.got[gear.tier as usize] += 1;
+                                }
                             }
                         }
                     }
                     self.unclaimed.retain(|(_, t)| ts - t < PICKUP_WINDOW_SECS);
                     self.unclaimed.push((*gear, ts));
+                    let explained = self.last_kill.take_if(|(at, pieces)| {
+                        ts - *at < EARLY_DROP_SECS && pieces.iter().any(|&i| data.equipment.gear[i].gear_ref() == *gear)
+                    });
+                    let new = self.current_character(store).is_some_and(|c| !c.owned.contains(gear));
+                    let in_run = self.run.as_ref().is_some_and(|r| !r.boss_reached);
+                    self.early_drop = explained.is_none().then_some(EarlyDrop { ts, gear: *gear, new, in_run });
                     out.extend(self.on_drop(data, store, *gear, ts));
                 }
             }
@@ -380,6 +420,12 @@ impl Tracker {
                     }
                 }
                 self.run = None;
+            }
+            Event::RiftSent { map, rift } => {
+                if self.map.as_ref() == Some(map) {
+                    self.rift = rift.clone();
+                    out.push(Notice::Changed);
+                }
             }
             _ => {}
         }
@@ -457,6 +503,15 @@ impl Tracker {
         }
         let share = 1.0 / who.candidates.len() as f64;
         let droppers = data.droppers(mi.dungeon, mi.dread);
+        let could_drop: Vec<usize> = droppers.iter().filter(|d| who.candidates.contains(&d.monster)).flat_map(|d| d.gear.iter().copied()).collect();
+        // Its own drop can have come just before: the kill counts as things were without it.
+        let early = self.early_drop.take_if(|d| ts - d.ts < EARLY_DROP_SECS && could_drop.iter().any(|&i| data.equipment.gear[i].gear_ref() == d.gear));
+        if early.is_none() {
+            self.last_kill = Some((ts, could_drop));
+        }
+        // Once a run has given all its drops, only Bosses can still drop something.
+        let drops_before = |r: &Run| r.gear_drops - early.is_some_and(|d| d.in_run) as u32;
+        let used_up = self.run.as_ref().is_some_and(|r| drops_before(r) >= data.stats.max_gear_drops_per_run);
         let rank_of = |m: &str| data.monster_rank(m).unwrap_or("Lieutenant").to_string();
         let (label, rank) = if who.candidates.len() == 1 {
             (who.candidates[0].clone(), rank_of(&who.candidates[0]))
@@ -476,6 +531,9 @@ impl Tracker {
         if observed.is_some() {
             c.gear_find_observed = observed;
         }
+        if let Some(d) = early.filter(|d| d.new) {
+            c.owned.remove(&d.gear);
+        }
         *c.stats.dungeons.entry(map).or_default().kills.entry(label.clone()).or_default() += 1;
         // A kill that could have been any of k monsters gives each of them 1/k of a chance. It
         // counts as a kill for a piece only when every one of them can drop it: once per kill,
@@ -484,12 +542,12 @@ impl Tracker {
         let mut pieces: HashMap<usize, ([f64; 3], usize)> = HashMap::new();
         for m in &who.candidates {
             let Some(dropper) = droppers.iter().find(|d| &d.monster == m) else { continue };
+            if used_up && dropper.rank != "Boss" {
+                continue;
+            }
             for &gi in &dropper.gear {
-                // A piece replaced by a better version no longer drops: no expected drops for it.
-                if c.outgrown(data.equipment.gear[gi].gear_ref()) {
-                    continue;
-                }
-                let p = |gf: f64| odds::piece_chance(data, mi.dungeon, mi.dread, m, &c.class, gi, gf) * share;
+                // Owned pieces no longer drop: 0, so no expected drops for them.
+                let p = |gf: f64| odds::piece_chance(data, mi.dungeon, mi.dread, m, &c.class, gi, gf, Some(&*c)) * share;
                 let p0 = p(gear_find);
                 if p0 > 0.0 {
                     let e = pieces.entry(gi).or_default();
@@ -502,8 +560,37 @@ impl Tracker {
                 }
             }
         }
+        // For a Boss's rarity tally: which rarities it still has pieces of (a roll of another
+        // drops nothing).
+        let left = who.candidates.iter().fold([0; 3], |mut sum, m| {
+            let n = odds::pieces_left(data, mi.dungeon, mi.dread, m, &c.class, Some(&*c));
+            (0..3).for_each(|i| sum[i] += n[i]);
+            sum
+        });
+        // How a Rift changes the odds is a guess: those kills are kept apart, with what it takes
+        // to work them out again.
+        if let Some(rift) = self.rift.as_ref().filter(|_| !pieces.is_empty()) {
+            let from = |m: &String| {
+                let d = droppers.iter().find(|d| &d.monster == m).filter(|d| !used_up || d.rank == "Boss")?;
+                let gear: Vec<GearRef> = d.gear.iter().filter(|gi| pieces.contains_key(gi)).map(|&gi| data.equipment.gear[gi].gear_ref()).collect();
+                (!gear.is_empty()).then(|| RiftDropper { rank: d.rank.clone(), odds: odds::rank_weights(data, &d.rank, mi.dread), gear })
+            };
+            let kill = RiftKill {
+                ts,
+                count: 1,
+                map: self.map.clone().unwrap_or_default(),
+                monster: label.clone(),
+                rift: rift.clone(),
+                event,
+                gear_find,
+                candidates: who.candidates.len(),
+                droppers: who.candidates.iter().filter_map(from).collect(),
+            };
+            c.stats.add_rift_kill(kill);
+            pieces.clear();
+        }
         // During a gear event the odds aren't the normal ones: those kills are kept apart, with
-        // the chances under each guess of what the event does.
+        // the chances for each way to count an event.
         let items = if event { &mut c.stats.event_items } else { &mut c.stats.items };
         for (gi, (p, droppers)) in pieces {
             let s = items.entry(data.equipment.gear[gi].gear_ref()).or_default();
@@ -515,9 +602,17 @@ impl Tracker {
             s.expected_double_chance += p[2];
         }
         if rank == "Boss" {
-            let t = if event { &mut c.stats.boss_event } else { &mut c.stats.boss_normal };
-            tally_boss(t, data, mi.dread, gear_find);
-            self.boss_drop = Some((ts, event));
+            let rift = self.rift.as_ref();
+            if let Some(t) = boss_tally(&mut c.stats, event, rift.is_some()) {
+                tally_boss(t, data, mi.dread, gear_find, rift, left);
+                if let Some(d) = early.filter(|d| d.gear.tier < 3) {
+                    t.got[d.gear.tier as usize] += 1;
+                }
+            }
+            self.boss_drop = early.is_none().then_some((ts, event, rift.is_some()));
+        }
+        if let Some(d) = early {
+            c.owned.insert(d.gear);
         }
         Some(Notice::Kill { monster: data.monster_label(mi.dungeon, &label), rank })
     }
@@ -529,9 +624,13 @@ impl Tracker {
         let event = Self::gear_event_at(store, ts);
         let Some(c) = store.characters.get_mut(&name) else { return Vec::new() };
         let owned = c.owned.contains(&gear);
-        let items = if event { &mut c.stats.event_items } else { &mut c.stats.items };
+        let items = match (&self.rift, event) {
+            (Some(_), _) => &mut c.stats.rift_items,
+            (None, true) => &mut c.stats.event_items,
+            (None, false) => &mut c.stats.items,
+        };
         items.entry(gear).or_default().dropped += 1;
-        c.stats.drops.push(DropLog { ts, map: self.map.clone().unwrap_or_default(), gear, event });
+        c.stats.drops.push(DropLog { ts, map: self.map.clone().unwrap_or_default(), gear, event, rift: self.rift.clone() });
         let mut out = vec![Notice::Drop { gear, name: g.n.clone(), rarity: gear.rarity(), wanted_by, owned }];
         if let Some(run) = self.run.as_mut().filter(|r| !r.boss_reached) {
             run.gear_drops += 1;
@@ -568,10 +667,10 @@ impl Tracker {
         let run = self.run.as_ref()?;
         let info = self.map_info.as_ref()?;
         let c = self.current_character(store)?;
-        let view = build_dungeon_view(data, store, c, &run.map, info, Show::Wanted)?;
+        let view = build_dungeon_view(data, store, c, &run.map, info, Show::Wanted, false, self.rift.as_ref())?;
         let count = |boss: bool| -> usize {
             let pieces: HashSet<GearRef> =
-                view.monsters.iter().filter(|m| (m.rank == "Boss") == boss).flat_map(|m| m.pieces.iter().map(|p| p.gear)).collect();
+                view.monsters.iter().filter(|m| (m.rank == "Boss") == boss).flat_map(|m| m.pieces.iter().filter(|p| p.chance > 0.0).map(|p| p.gear)).collect();
             pieces.len()
         };
         let (before, at_boss) = (count(false), count(true));
@@ -603,10 +702,12 @@ impl Tracker {
         })
     }
 
-    /// The pieces the playing character can get in a dungeon, by monster (see `Show`).
-    pub fn dungeon_view(&self, data: &GameData, store: &Store, map: &str, info: &MapInfo, show: Show) -> Option<DungeonView> {
+    /// The pieces the playing character can get in a dungeon, by monster (see `Show`), with the
+    /// chances of a gear event or the normal ones, and of the run's Rift when it's the current map.
+    pub fn dungeon_view(&self, data: &GameData, store: &Store, map: &str, info: &MapInfo, show: Show, event: bool) -> Option<DungeonView> {
         let c = self.current_character(store)?;
-        build_dungeon_view(data, store, c, map, info, show)
+        let rift = self.rift.as_ref().filter(|_| self.map.as_deref() == Some(map));
+        build_dungeon_view(data, store, c, map, info, show, event, rift)
     }
 }
 
@@ -673,13 +774,33 @@ fn effective_worn(c: &Character) -> Vec<Option<crate::protocol::WornGear>> {
         .collect()
 }
 
+/// Where a Boss kill's rarity counts. Rift kills are kept apart, so that a wrong guess about a
+/// Rift's bonus can't skew the gear event comparison (or the other way round: with both on, a kill
+/// counts for neither).
+fn boss_tally(stats: &mut Stats, event: bool, rift: bool) -> Option<&mut BossTally> {
+    match (event, rift) {
+        (false, false) => Some(&mut stats.boss_normal),
+        (true, false) => Some(&mut stats.boss_event),
+        (false, true) => Some(&mut stats.boss_rift),
+        (true, true) => None,
+    }
+}
+
 /// One Boss kill at `gear_find`: its rarity odds now, if the event doubled Gear Find, and if
-/// it doubled the drop odds (the whole multiplier, 1 + Gear Find).
-fn tally_boss(t: &mut BossTally, data: &GameData, dread: bool, gear_find: f64) {
+/// it doubled the drop odds (the whole multiplier, 1 + Gear Find). A rarity with no pieces
+/// `left` to drop is left out: that roll gives nothing. In a Rift, also with
+/// its bonus at its lowest and highest.
+fn tally_boss(t: &mut BossTally, data: &GameData, dread: bool, gear_find: f64, rift: Option<&Rift>, left: [usize; 3]) {
     t.kills += 1;
-    for (sum, gf) in [(&mut t.normal, gear_find), (&mut t.double_gear_find, 2.0 * gear_find), (&mut t.double_chance, 1.0 + 2.0 * gear_find)] {
+    for (sum, gf) in [
+        (&mut t.normal, gear_find),
+        (&mut t.double_gear_find, 2.0 * gear_find),
+        (&mut t.double_chance, 1.0 + 2.0 * gear_find),
+        (&mut t.rift_added, gear_find + rift.map_or(0.0, odds::rift_gear_find)),
+        (&mut t.rift_multiplied, odds::boosted_gear_find(gear_find, rift.map_or(1.0, odds::rift_multiplier))),
+    ] {
         let p = odds::rank_odds(data, "Boss", dread, gf);
-        for i in 0..3 {
+        for i in (0..3).filter(|&i| left[i] > 0) {
             sum[i] += p[i];
         }
     }
@@ -693,9 +814,13 @@ fn rank_label(rank: &str) -> &str {
     }
 }
 
-pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &str, info: &MapInfo, show: Show) -> Option<DungeonView> {
+#[allow(clippy::too_many_arguments)]
+pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &str, info: &MapInfo, show: Show, event: bool, rift: Option<&Rift>) -> Option<DungeonView> {
     let d = data.dungeon(info.dungeon);
     let gear_find = store.gear_find(c);
+    let rift = rift.map(|r| RiftView { rift: r.clone(), gear_find: odds::rift_gear_find(r) });
+    let odds_gear_find = store.settings.odds_gear_find(gear_find, event) + rift.as_ref().map_or(0.0, |r| r.gear_find);
+    let run = odds::run_chances(data, info.dungeon, info.dread, &c.class, odds_gear_find, Some(c), |_| false);
     let stats = c.stats.dungeons.get(map);
     let mut monsters = Vec::new();
     for dropper in data.droppers(info.dungeon, info.dread) {
@@ -706,10 +831,11 @@ pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &s
                 continue;
             }
             let gref = g.gear_ref();
-            let chance = odds::piece_chance(data, info.dungeon, info.dread, &dropper.monster, &c.class, gi, gear_find);
-            if chance <= 0.0 {
+            // At no Gear Find: enough of it takes a Boss's Magic chance to 0, but it's still listed.
+            if odds::rarity_roll(data, info.dungeon, info.dread, &dropper.monster, &c.class, gi, 0.0) <= 0.0 {
                 continue;
             }
+            let chance = odds::piece_chance(data, info.dungeon, info.dread, &dropper.monster, &c.class, gi, odds_gear_find, Some(c));
             let s = c.item_stats(gref, store.settings.luck_assumption());
             let wanted_by = store.wanted_by(data, c, gref);
             let owned = c.has(gref);
@@ -719,7 +845,7 @@ pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &s
                 rarity: gref.rarity(),
                 slot: g.s.clone(),
                 chance,
-                chance_run: chance,
+                chance_run: run.pieces.get(&(dropper.monster.clone(), gi)).copied().unwrap_or(0.0),
                 owned,
                 wanted_by,
                 kills: s.kills,
@@ -759,6 +885,9 @@ pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &s
             Some(g) => {
                 g.name = format!("{}, {}", g.name, m.name);
                 g.members.extend(m.members);
+                for (p, q) in g.pieces.iter_mut().zip(&m.pieces) {
+                    p.chance_run += q.chance_run;
+                }
             }
             None => grouped.push(m),
         }
@@ -767,9 +896,6 @@ pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &s
     // Kills are saved by monster, or "A or B" when the kill could have been either.
     for m in &mut monsters {
         m.count = m.members.iter().map(|x| data.monster_count(info.dungeon, x)).sum();
-        for p in &mut m.pieces {
-            p.chance_run = odds::chance_in(p.chance, m.count.max(1));
-        }
         m.kills = stats
             .map(|s| {
                 s.kills
@@ -793,6 +919,8 @@ pub fn build_dungeon_view(data: &GameData, store: &Store, c: &Character, map: &s
         level: if info.dread { d.hlv } else { d.lv },
         clears: stats.map(|s| s.clears).unwrap_or(0),
         gear_find,
+        event,
+        rift,
         show,
         monsters,
     })

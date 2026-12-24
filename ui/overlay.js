@@ -51,7 +51,7 @@ function chipsHtml(view) {
   const list = [...byGear.values()];
   if (!list.length) return `<span class="muted">${emptyText(view.show)}</span>`;
   return list.sort((a, b) => byRarity(a.p, b.p) || chanceOf(b.p, perRun) - chanceOf(a.p, perRun))
-    .map(({ p, ranks }) => `<span class="chip ${ranks.Boss ? "boss" : ""} ${p.owned ? "is-owned" : ""}" title="${esc(sourcesText(ranks))}"><span class="r-${esc(p.rarity)}">${esc(p.name)}</span> <span class="num">${pct(chanceOf(p, perRun))}</span></span>`).join("");
+    .map(({ p, ranks }) => `<span class="chip ${ranks.Boss ? "boss" : ""} ${p.owned ? "is-owned" : ""}" title="${esc(sourcesText(ranks))}"><span class="r-${esc(p.rarity)}">${esc(p.name)}</span> <span class="num">${oddsHtml(chanceOf(p, perRun))}</span></span>`).join("");
 }
 
 /** Strip: the set to wear, short. */
@@ -65,7 +65,7 @@ function piecesHtml(view, limit) {
   return mons.map((m) => `<div class="mon">
     <div class="mon-name"><span>${esc(m.name)}</span><span>${esc(RANK[m.rank] || m.rank)} · ${countText(m)}${m.kills} killed</span></div>
     ${m.pieces.slice(0, limit).map((p) => `<div class="piece ${p.owned ? "is-owned" : ""}">
-      <span>${gearName(p.name, p.rarity)}${p.owned ? ' <span class="badge owned">owned</span>' : ""}</span><span class="num">${pct(chanceOf(p, perRun))}</span>
+      <span>${gearName(p.name, p.rarity)}${p.owned ? ' <span class="badge owned">owned</span>' : ""}</span><span class="num">${oddsHtml(chanceOf(p, perRun))}</span>
       <span class="meta">${esc(p.slot)}${p.wanted_by.length ? " · for " + p.wanted_by.map(esc).join(", ") : ""} · ${luckText(p.dropped, p.expected, p.luck)}</span>
     </div>`).join("")}
     ${m.pieces.length > limit ? `<div class="muted small">+${m.pieces.length - limit} more</div>` : ""}
@@ -78,6 +78,7 @@ async function render() {
   $("#lock").textContent = o.settings.overlay_click_through ? "Locked" : "Lock";
   perRun = o.settings.odds_per_run;
   const c = o.characters.find((x) => x.name === o.character);
+  markEvent(c);
   if (!o.status.capturing && o.status.error) {
     $("#title").textContent = "DB Gear Tracker";
     $("#top").innerHTML = "";
@@ -99,6 +100,7 @@ async function render() {
       <div class="ov-sub">${eventToggleHtml(o.settings.gear_event, o.gear_event_now)}</div>`;
   };
   const stripFinds = `<span class="chip muted">Gear Find ${gf(c.gear_find)}</span><span class="chip muted">Gold Find ${gf(c.gold_find)}</span>`;
+  const note = !strip ? eventNoteHtml(c) : eventRaises(c) ? `<span class="chip event-chip" title="${eventText(c)}">Gear event chances</span>` : "";
   if (o.dungeon) {
     const v = o.dungeon;
     if (o.settings.overlay_legendary_only) {
@@ -106,20 +108,21 @@ async function render() {
     }
     $("#title").textContent = v.name + (v.dread ? " · Dread" : "");
     top(`<span>${v.clears} clears</span>`);
-    $("#body").innerHTML = strip ? stripFinds + adviceChip(o.advice) + chipsHtml(v) : adviceHtml(o.advice) + piecesHtml(v, layout === "wide" ? 10 : 6);
+    const rift = !strip ? riftNoteHtml(v) : v.rift ? `<span class="chip rift-chip" title="${RIFT_HELP}">${riftText(v.rift)}</span>` : "";
+    $("#body").innerHTML = strip ? stripFinds + rift + note + adviceChip(o.advice) + chipsHtml(v) : rift + note + adviceHtml(o.advice) + piecesHtml(v, layout === "wide" ? 10 : 6);
     return;
   }
   $("#title").textContent = o.map_name ? `${c.name} · ${o.map_name}` : c.name;
   top("");
-  let html = strip ? stripFinds : "";
+  let html = (strip ? stripFinds : "") + note;
   if (!c.inventory_synced) html += strip ? `<span class="chip bad">Inventory not read: relog</span>` : `<div class="bad small" style="margin-bottom:6px">Inventory not read: relog to sync.</div>`;
   const plan = await invoke("plan", { character: c.name });
   if (strip && plan && plan.dungeons.length) {
-    html += plan.dungeons.slice(0, 8).map((d) => `<span class="chip">${esc(d.dungeon)}${d.dread ? " (Dread)" : ""} <span class="num">${pct(d.chance_any_per_run)}/run</span></span>`).join("");
+    html += plan.dungeons.slice(0, 8).map((d) => `<span class="chip">${esc(d.dungeon)}${d.dread ? " (Dread)" : ""} <span class="num">${oddsHtml(d.chance_any_per_run)}/run</span></span>`).join("");
   } else if (plan && plan.dungeons.length) {
     html += `<div class="muted small" style="margin-bottom:4px">Best places to farm your builds:</div>` +
       plan.dungeons.slice(0, 4).map((d) => `<div class="piece"><span>${esc(d.dungeon)}${d.dread ? " (Dread)" : ""}</span><span class="num">${d.pieces.length} wanted</span>
-        <span class="meta">${pct(d.chance_any_per_run)} per run for any · ${runs(d.expected_runs)}</span></div>`).join("");
+        <span class="meta">${oddsHtml(d.chance_any_per_run)} per run for any · ${runs(d.expected_runs)}</span></div>`).join("");
   } else if (plan && plan.total_wanted) {
     html += `<div class="muted">Everything your builds want is owned.</div>`;
   } else if (plan && plan.builds && !plan.builds_on) {

@@ -75,18 +75,37 @@ Starring the repo and reporting bugs help too.
 
 ## How the numbers are worked out
 
-- **Gear events:** the game doesn't say what a gear event doubles, so for now the tracker
-  assumes it doubles your Gear Find (+350% counts as +700%). That's the more careful of the two
-  likely guesses (the other is that it doubles the drop odds).
-  - This only changes the *Luck & stats* figures: kills and drops during an event are kept apart,
-    and their expected drops use the doubled Gear Find.
-  - The chances in the overlay, the dungeon list and the farm planner are always the normal,
-    non-event ones.
+- **Drop chances:** a kill rolls once, at the wiki's rate for the monster and your Gear Find. If a
+  rarity comes up, one piece of it is picked from those the monster still has to drop for you.
+  - Pieces you already own don't drop again, so the ones left get likelier. With 2 Legendaries left
+    on a Boss that rolls Legendary 6.5% of the time, each has a 3.25% chance per kill.
+  - The chance per run is for a full clear and counts every kill: 1.5% from one Lieutenant and 6.5%
+    from the Boss make 1 - 0.985 x 0.935 = 7.9% chance to drop *at least one*.
+  - A run gives at most 2 drops before the Boss, of any rarity, so Magic and Rare pieces you still
+    lack can use them up. Each drop also changes what's left: a Magic piece and then its Rare version
+    takes both drops. The chance per run follows all of this, kill by kill.
+  - It assumes you kill Lieutenants and Mini Bosses in an evenly mixed order, with bosses last. This only
+    matters once the 2-drop limit comes into play: a little for getting any piece, more for one specific piece.
+    The effect fades as you collect the Magic and Rare pieces there.
+- **Gear events:** the wiki says a gear event doubles the drop chance, on top of your Gear Find.
+  For a Boss that's its Rare and Legendary odds, not the total, as it rolls a rarity on every kill:
+  at +400% Gear Find, a Dread Boss's Legendary goes from 6.5% to 13% and a Lieutenant's from 1.5% to 3%.
+  The Boss's difference comes out of Magic: once Rare and Legendary reach 100% together, it never drops Magic.
+  - While an event is on, the chances in the overlay, the dungeon list, the builds and the farm
+    planner are the event's. They turn green and a note says they're doubled until it ends. Chances per
+    run can go up by less than double, because of the 2 drops before the Boss.
+  - In *Luck & stats*, kills and drops during an event are kept apart, and their expected drops use
+    the doubled chances.
   - Event hours are Saturday 00:00 to Monday 00:00 Turkish time (UTC+3) by default, shown in your
     own time in Settings. You can change them there, or switch the event on or off by hand there
     or in the overlay.
-  - Event kills are saved in a way that the numbers can be corrected once we know which
-    one is right.
+- **Dungeon Rifts:** a Rift's reward bonus and *Bountiful* (gear drops 25% more often) raise the drop
+  chances while you're in it. How the game combines them isn't documented, so the tracker uses the
+  lowest estimate, and the real chances may be higher.
+  - It adds both to your Gear Find, up to +50% together: a Rift with +40% rewards counts as +40% Gear
+    Find, and one with +30% rewards and Bountiful as +50%.
+  - During a gear event, your own Gear Find's chances are doubled first and the Rift is added after.
+  - Kills in a Rift are saved with its details, so your luck figures can be corrected once we know more.
 
 ## Game data updates in the app
 

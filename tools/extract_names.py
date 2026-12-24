@@ -290,16 +290,21 @@ def main():
     print(f"dungeon_powers.json: {len(dungeon_powers)} maps")
 
     # How many of each Lieutenant, Mini Boss and Boss a dungeon places, by wiki name (types that
-    # share a name add up). The Dread version places the same.
+    # share a name add up). The Dread version places the same. A boss's helpers can have its name
+    # and rank but never drop anything (the Nightmare Dragon's 35 attack markers): they don't count
+    # next to one that does.
     monster_counts = {}
     for key, level in sorted(classes.items()):
         if key.endswith("Hard") or level not in counts:
             continue
-        by_name = Counter()
+        by_name, looted = Counter(), Counter()
         for t, n in counts[level].items():
             info = all_types.get(t)
             if info and info["rank"] in build_data.GEAR_RANKS:
                 by_name[monster_key(info)] += n
+                if info["loot"]:
+                    looted[monster_key(info)] += n
+        by_name.update({name: n - by_name[name] for name, n in looted.items()})
         if by_name:
             monster_counts[key] = dict(sorted(by_name.items()))
     (DATA / "monster_counts.json").write_text(json.dumps(monster_counts, indent=1) + "\n", encoding="utf-8")

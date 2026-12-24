@@ -5,7 +5,7 @@
 //! decoder. Packet ids: ENT_INCREMENTAL_UPDATE = 7, then +1 per `TYPE_ITERATOR++` constant.
 //! The login packet (0x14, email + token) is never decoded.
 
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 
 use crate::bits::{BitReader, Result};
 use crate::net::{ConnId, StreamEvent};
@@ -22,6 +22,9 @@ pub mod ids {
     pub const RECEIVE_GEAR: u16 = 0x33;
     pub const REQUEST_DOOR_STATE: u16 = 0x41;
     pub const DOOR_STATE: u16 = 0x42;
+    /// PKTTYPE_CHAT_STATUS (method_1844): a line of status text. The server also uses it to hand
+    /// the client data, marked with a prefix like `RIFT_BANNER`.
+    pub const CHAT_STATUS: u16 = 0x44;
     pub const RECV_LEVEL_COMPLETE: u16 = 0x87;
     /// Client: PKTTYPE_UPDATE_EQUIPMENT (WriteUpdateEquipment), a whole gear set put on.
     pub const UPDATE_EQUIPMENT: u16 = 0x30;
@@ -94,6 +97,37 @@ pub const SLOTS: [&str; 6] = ["Armor", "Gloves", "Boots", "Hat", "Sword", "Shiel
 pub struct WornGear {
     pub gear: GearRef,
     pub charms: [u16; 3],
+}
+
+/// Marks the status text that names a run's Dungeon Rift: this, the map, "|", then the text the
+/// client puts on the entry banner. Every player in the run gets it as the map loads, and only in
+/// a real Rift. The similar `[[RiftMode]]` is only the player's own switch (the party leader's
+/// decides), and `[[RiftRules]]` also comes in Dread runs without a Rift.
+const RIFT_BANNER: &str = "[[RiftBanner]]";
+
+/// The Dungeon Rift of a run, as its entry banner names it.
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+pub struct Rift {
+    /// e.g. "Starved", "Bountiful"
+    pub affixes: Vec<String>,
+    /// the total reward bonus (0.3 = +30%); None when the banner's text doesn't say
+    pub rewards: Option<f64>,
+}
+
+impl Rift {
+    /// "Rift: HP +30%, DMG +20%, Starved, Bountiful - Rewards +30%" (recorded 2026-12-23).
+    fn parse(text: &str) -> Self {
+        let (list, rewards) = match text.rsplit_once("Rewards") {
+            Some((list, r)) => (list.trim_end().trim_end_matches('-'), r.trim().trim_start_matches('+').trim_end_matches('%').parse::<f64>().ok()),
+            None => (text, None),
+        };
+        let affixes = list.trim().trim_start_matches("Rift:").split(',').map(str::trim);
+        Self {
+            // "HP +30%" and "DMG +20%" are what every Rift does to the monsters
+            affixes: affixes.filter(|a| !a.is_empty() && !a.contains('%')).map(str::to_string).collect(),
+            rewards: rewards.filter(|r| r.is_finite() && *r >= 0.0).map(|r| r / 100.0),
+        }
+    }
 }
 
 /// PetID bits (class_7.const_19) and pet level bits (class_7.const_75).
@@ -208,6 +242,8 @@ pub enum Event {
     /// Where a door leads, e.g. "SRN_Mission5Hard".
     DoorState { door_id: u32, state: u32, target_map: Option<String> },
     LevelCompleted { rank: u32 },
+    /// The Dungeon Rift of the run on `map` (None: the server cleared the banner).
+    RiftSent { map: String, rift: Option<Rift> },
     /// A packet that should have decoded but did not (layout drift after a game update).
     DecodeError { id: u16, from_server: bool, error: String },
 }
@@ -275,6 +311,11 @@ fn decode_down(id: u16, r: &mut BitReader) -> Result<Option<Event>> {
             Some(Event::GearReceived { gear })
         }
         ids::DOOR_STATE => Some(decode_door_state(r)?),
+        // Other status text isn't ours to read (some of it is chat), so it's not an error either.
+        ids::CHAT_STATUS => r.string().ok().and_then(|s| {
+            let (map, text) = s.strip_prefix(RIFT_BANNER)?.split_once('|')?;
+            Some(Event::RiftSent { map: map.to_string(), rift: (!text.trim().is_empty()).then(|| Rift::parse(text)) })
+        }),
         // method_1145: rank (class_119.const_228 = 4 bits), then seven counters
         ids::RECV_LEVEL_COMPLETE => Some(Event::LevelCompleted { rank: r.bits(4)? }),
         ids::WORN_GEAR => Some(decode_worn_gear(r)?),
@@ -785,6 +826,38 @@ mod tests {
         let e = decode(&StreamEvent::Packet { conn: 1, from_server: false, ts: 0.0, id: ids::UPDATE_SINGLE_GEAR, payload }).unwrap();
         let Event::GearEquipped { slots, .. } = e else { panic!("{e:?}") };
         assert_eq!(slots, [None, None, None, None, None, Some(453)]);
+    }
+
+    fn status(text: &str) -> Option<Event> {
+        let mut w = W::default();
+        w.string(text);
+        decode(&StreamEvent::Packet { conn: 1, from_server: true, ts: 0.0, id: ids::CHAT_STATUS, payload: w.bytes() })
+    }
+
+    #[test]
+    fn rift_banner() {
+        // recorded 2026-12-23
+        for (text, affixes, rewards) in [
+            ("[[RiftBanner]]OMM_Mission2Hard|Rift: HP +30%, DMG +20%, Starved, Bountiful - Rewards +30%", ["Starved", "Bountiful"], 0.3),
+            ("[[RiftBanner]]OMM_Mission2Hard|Rift: HP +30%, DMG +20%, Tithed, Unforgiving - Rewards +40%", ["Tithed", "Unforgiving"], 0.4),
+        ] {
+            let Some(Event::RiftSent { map, rift: Some(rift) }) = status(text) else { panic!("{text}") };
+            assert_eq!(map, "OMM_Mission2Hard");
+            assert_eq!(rift.affixes, affixes);
+            assert!((rift.rewards.unwrap() - rewards).abs() < 1e-9);
+        }
+        // a text that changed: the affixes still count, the bonus is unknown rather than wrong
+        let Some(Event::RiftSent { rift: Some(rift), .. }) = status("[[RiftBanner]]M|Rift: Bountiful") else { panic!() };
+        assert_eq!(rift, Rift { affixes: vec!["Bountiful".into()], rewards: None });
+        assert!(matches!(status("[[RiftBanner]]M|"), Some(Event::RiftSent { rift: None, .. })));
+    }
+
+    #[test]
+    fn other_status_text_is_no_rift() {
+        // recorded in runs without a Rift
+        for text in ["[[RiftMode]]on|locked", "[[RiftRules]]OMM_Mission2Hard|", "Rift mode off."] {
+            assert!(status(text).is_none(), "{text}");
+        }
     }
 
     #[test]

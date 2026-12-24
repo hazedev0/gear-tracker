@@ -373,6 +373,8 @@ struct CharacterSummary {
     legendary_total: usize,
     gear_find: f64,
     gear_find_auto: f64,
+    /// the Gear Find that gives a gear event's chances, while one is on; None outside events
+    event_gear_find: Option<f64>,
     /// "manual", "game" (read from the last kill) or "estimate" (worn gear)
     gear_find_source: String,
     /// from worn charms, Gold Find runes and pets
@@ -417,6 +419,7 @@ struct Discipline {
 #[tauri::command]
 fn overview(state: State<AppState>) -> Overview {
     let inner = state.0.lock().unwrap();
+    let event = Tracker::gear_event_at(&inner.store, now_secs());
     let characters = inner
         .store
         .characters
@@ -430,6 +433,7 @@ fn overview(state: State<AppState>) -> Overview {
             legendary_total: legendaries(&inner.data, c).count(),
             gear_find: inner.store.gear_find(c),
             gear_find_auto: c.gear_find_auto,
+            event_gear_find: event.then(|| inner.store.settings.odds_gear_find(inner.store.gear_find(c), true)),
             gear_find_source: inner.store.gear_find_source(c).to_string(),
             gold_find: c.gold_find_auto,
             pets: pet_list(&inner.data, c),
@@ -438,7 +442,7 @@ fn overview(state: State<AppState>) -> Overview {
         })
         .collect();
     let dungeon = match (&inner.tracker.map, &inner.tracker.map_info) {
-        (Some(map), Some(info)) => inner.tracker.dungeon_view(&inner.data, &inner.store, map, info, inner.store.settings.dungeon_show),
+        (Some(map), Some(info)) => inner.tracker.dungeon_view(&inner.data, &inner.store, map, info, inner.store.settings.dungeon_show, event),
         _ => None,
     };
     Overview {
@@ -453,7 +457,7 @@ fn overview(state: State<AppState>) -> Overview {
         recent: inner.recent.clone(),
         gear_changes: inner.store.gear_changes.clone(),
         advice: inner.tracker.set_advice(&inner.data, &inner.store),
-        gear_event_now: Tracker::gear_event_at(&inner.store, now_secs()),
+        gear_event_now: event,
         disciplines: DISCIPLINES.iter().map(|&(class, key, name)| Discipline { class, key, name }).collect(),
     }
 }
@@ -470,14 +474,14 @@ fn pick_character<'a>(inner: &'a Inner, name: Option<&str>) -> Option<&'a dbt_co
 fn gear_list(state: State<AppState>, class: String, character: Option<String>) -> Vec<views::GearRow> {
     let inner = state.0.lock().unwrap();
     let c = pick_character(&inner, character.as_deref()).filter(|c| c.class == class);
-    views::gear_list(&inner.data, &inner.store, &class, c)
+    views::gear_list(&inner.data, &inner.store, &class, c, Tracker::gear_event_at(&inner.store, now_secs()))
 }
 
 #[tauri::command]
 fn plan(state: State<AppState>, character: Option<String>) -> Option<views::Plan> {
     let inner = state.0.lock().unwrap();
     let c = pick_character(&inner, character.as_deref())?;
-    Some(views::plan(&inner.data, &inner.store, c))
+    Some(views::plan(&inner.data, &inner.store, c, Tracker::gear_event_at(&inner.store, now_secs())))
 }
 
 #[tauri::command]

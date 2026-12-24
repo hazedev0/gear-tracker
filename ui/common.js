@@ -97,6 +97,46 @@ function chanceOf(p, perRun) {
   return perRun ? p.chance_run : p.chance;
 }
 
+/** A drop chance. Green during a gear event (see .gear-event in style.css). */
+function oddsHtml(p) {
+  return `<span class="odds">${pct(p)}</span>`;
+}
+
+/** Marks the window while the chances shown are a gear event's. */
+function markEvent(c) {
+  document.body.classList.toggle("gear-event", eventRaises(c));
+}
+
+const eventRaises = (c) => !!c && c.event_gear_find != null && c.event_gear_find > c.gear_find;
+
+/** During a gear event: says why the chances are higher than usual. */
+function eventNoteHtml(c) {
+  if (!eventRaises(c)) return "";
+  return `<div class="event-note" title="${EVENT_HELP}"><b>${eventText(c)}</b></div>`;
+}
+
+const EVENT_HELP = "A gear event doubles the drop chance of Lieutenants and Mini Bosses, on top of your Gear Find. For a Boss it doubles the Rare and Legendary chances, and Magic makes room: once those two reach 100% together, the Boss never drops Magic. Chances per run can go up by less than double, because a run gives 2 drops at most before the boss.";
+
+/** What the event does to the chances. The developer switch can count it as Gear Find ×2 instead. */
+function eventText(c) {
+  const doubled = Math.abs(c.event_gear_find - (1 + 2 * c.gear_find)) < 1e-6;
+  return doubled ? "Gear event: drop chances are doubled until it ends." : "Gear event: your Gear Find counts double until it ends.";
+}
+
+const RIFT_HELP = "Tracker uses lowest estimate.";
+
+/** The run's Dungeon Rift, short: its affixes and reward bonus. */
+function riftText(r) {
+  const bonus = r.rewards == null ? "reward bonus unknown" : `rewards +${Math.round(r.rewards * 100)}%`;
+  return `Rift: ${r.affixes.map(esc).join(", ")}${r.affixes.length ? " · " : ""}${bonus}`;
+}
+
+/** In a Dungeon Rift: which one. */
+function riftNoteHtml(v) {
+  if (!v.rift) return "";
+  return `<div class="rift-note" title="${RIFT_HELP}"><b>${riftText(v.rift)}</b></div>`;
+}
+
 function oddsToggleHtml(perRun) {
   const b = (on, run, text, title) => `<button class="seg ${on ? "on" : ""}" data-odds="${run}" title="${title}">${text}</button>`;
   return `<span class="segs">${b(!perRun, 0, "per kill", "Chance each time one of them dies")}${b(perRun, 1, "per run", "Chance from all of them in one full run")}</span>`;

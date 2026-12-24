@@ -40,7 +40,7 @@ fn session2() {
 
     // Lieutenants with the same drops are shown together, with all their kills.
     let info = data.map_info("CH_Mission1Hard").unwrap();
-    let view = dbt_core::tracker::build_dungeon_view(&data, &store, c, "CH_Mission1Hard", &info, Show::Missing).unwrap();
+    let view = dbt_core::tracker::build_dungeon_view(&data, &store, c, "CH_Mission1Hard", &info, Show::Missing, false, None).unwrap();
     for m in &view.monsters {
         println!("{} ({}) x{}: {:?}", m.name, m.rank, m.kills, m.pieces.iter().map(|p| &p.name).collect::<Vec<_>>());
     }
@@ -50,7 +50,8 @@ fn session2() {
     assert_eq!(dogs.count, 19);
     let p = &dogs.pieces[0];
     println!("dogs x{}: {} {:.3}% per kill, {:.2}% per run", dogs.count, p.name, p.chance * 100.0, p.chance_run * 100.0);
-    assert!((p.chance_run - (1.0 - (1.0 - p.chance).powi(19))).abs() < 1e-12);
+    // Fewer than 19 rolls' worth: the run stops at 2 drops, of any rarity.
+    assert!(p.chance_run > p.chance && p.chance_run < 1.0 - (1.0 - p.chance).powi(19));
     assert_eq!(view.monsters.iter().find(|m| m.rank == "Boss").unwrap().count, 1);
     let gear: Vec<_> = view.monsters.iter().map(|m| m.pieces.iter().map(|p| p.gear).collect::<Vec<_>>()).collect();
     for (i, a) in gear.iter().enumerate() {
@@ -102,7 +103,7 @@ fn session1() {
 
     // Dungeon lists lead with the best rarity.
     let info = data.map_info("SRN_Mission3Hard").unwrap();
-    let view = dbt_core::tracker::build_dungeon_view(&data, &store, c, "SRN_Mission3Hard", &info, Show::Missing).unwrap();
+    let view = dbt_core::tracker::build_dungeon_view(&data, &store, c, "SRN_Mission3Hard", &info, Show::Missing, false, None).unwrap();
     for m in &view.monsters {
         let tiers: Vec<u8> = m.pieces.iter().map(|p| p.gear.tier).collect();
         assert!(tiers.windows(2).all(|w| w[0] >= w[1]), "{}: {tiers:?}", m.name);

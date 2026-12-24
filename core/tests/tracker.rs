@@ -52,7 +52,7 @@ fn session() {
     let key = data.world.dungeons.iter().find(|d| d.n == "Nephit's Quest").unwrap().key.clone();
     let hard = format!("{key}Hard");
     let info = data.map_info(&hard).unwrap();
-    let view = t.dungeon_view(&data, &store, &hard, &info, Show::Wanted).expect("a view of the dungeon");
+    let view = t.dungeon_view(&data, &store, &hard, &info, Show::Wanted, false).expect("a view of the dungeon");
     let piece = view.monsters.iter().flat_map(|m| &m.pieces).find(|p| p.gear == shadesplit).expect("Shadesplit listed");
     assert_eq!(piece.wanted_by, vec!["Holy Smash".to_string()]);
 
@@ -129,7 +129,7 @@ fn boss_rush_counts_only_what_died() {
     let boss_pieces: f64 = c.stats.items.values().map(|s| s.expected).sum();
     assert!(boss_pieces <= 1.0 + 1e-9, "at most one drop expected from one boss kill: {boss_pieces}");
     // The list still shows how many the dungeon has, for the per-run odds.
-    let view = dbt_core::tracker::build_dungeon_view(&data, &store, c, &map, &svar, Show::Wanted).unwrap();
+    let view = dbt_core::tracker::build_dungeon_view(&data, &store, c, &map, &svar, Show::Wanted, false, None).unwrap();
     assert_eq!(view.monsters.iter().find(|m| m.rank == "Boss").unwrap().kills, 1);
 }
 /// Dread Meylour's Embers: the Rock Hulks still around after the boss cast what the boss casts
@@ -208,7 +208,7 @@ fn collection_mode() {
 }
 
 /// Gear events: the weekly hours (wrapping past Sunday too), and kills during one kept apart
-/// from the normal stats, with the Boss drop tallied against each guess.
+/// from the normal stats, with the Boss drop tallied against each way to count an event.
 #[test]
 fn gear_event() {
     use dbt_core::store::{EventMode, Settings, WeekTime};
@@ -247,7 +247,7 @@ fn gear_event() {
     for s in c.stats.event_items.iter().filter(|(g, _)| g.tier > 0).map(|(_, s)| s) {
         assert!(s.expected <= s.expected_double_gear_find + 1e-12 && s.expected_double_gear_find <= s.expected_double_chance + 1e-12);
     }
-    // The luck figures take event kills in, as the settings assume the event works.
+    // The luck figures take event kills in, as the settings say an event counts.
     use dbt_core::store::EventAssumption;
     let gf = c.item_stats(drop, EventAssumption::GearFind);
     let ch = c.item_stats(drop, EventAssumption::Chance);
@@ -263,6 +263,177 @@ fn gear_event() {
     let better = |p: &[f64; 3]| p[1] + p[2];
     assert!(better(&b.normal) < better(&b.double_gear_find) && better(&b.double_gear_find) < better(&b.double_chance));
     println!("Dread boss at +350%: normal {:?} gf x2 {:?} chance x2 {:?}", b.normal, b.double_gear_find, b.double_chance);
+}
+
+/// A Dungeon Rift raises the chances of its own run only: shown and counted, Boss kills in a tally
+/// of their own.
+#[test]
+fn rift() {
+    use dbt_core::protocol::Rift;
+    use dbt_core::store::{EventAssumption, EventMode};
+    let data = load();
+    let map = "SRN_Mission3Hard".to_string();
+    let info = data.map_info(&map).unwrap();
+    let boss_power = &data.ents["YoungDragonGreenHard"].p[0];
+    let power_id = *data.powers.iter().find(|(_, n)| *n == boss_power).unwrap().0;
+    let enter = |map: &str| Event::MapEntered { ent_id: 1, map: map.into(), host: String::new(), port: 0 };
+    let banner = |map: &str| Event::RiftSent {
+        map: map.into(),
+        rift: Some(Rift { affixes: vec!["Starved".into(), "Bountiful".into()], rewards: Some(0.3) }),
+    };
+    let setup = |banner: Option<Event>, mode: EventMode| {
+        let (mut store, mut t) = (Store::default(), Tracker::new());
+        store.settings.gear_event = mode;
+        let loaded = Event::CharacterLoaded { ent_id: 1, name: "Haze".into(), class: Some("Paladin".into()), level: 37, worn: vec![None; 6], inventory: Some(vec![]), charmed: vec![], pets: None };
+        for e in [enter(&map), loaded].into_iter().chain(banner) {
+            t.handle(&data, &mut store, &ev(1.0, e));
+        }
+        (store, t)
+    };
+    // the best chance of a Legendary (all from the Boss here)
+    let best = |t: &Tracker, store: &Store| {
+        let v = t.dungeon_view(&data, store, &map, &info, Show::All, false).unwrap();
+        v.monsters.iter().flat_map(|m| &m.pieces).filter(|p| p.rarity == 'L').map(|p| p.chance).fold(0.0, f64::max)
+    };
+    let kill = |t: &mut Tracker, store: &mut Store| {
+        for e in [Event::PowerCast { ent_id: 900, power_id }, Event::MonsterKilled { player_id: 1, monster_id: 900, gear_roll: true, gear_mult: 2.0, pet_xp: 0, gold: 0 }] {
+            t.handle(&data, store, &ev(2.0, e));
+        }
+    };
+    let expected = |s: &Store| {
+        let c = &s.characters["Haze"];
+        c.item_refs().into_iter().filter(|g| g.tier == 2).map(|g| c.item_stats(g, EventAssumption::Chance).expected).sum::<f64>()
+    };
+
+    let (mut plain_store, mut plain) = setup(None, EventMode::Off);
+    let (mut store, mut t) = setup(Some(banner(&map)), EventMode::Off);
+    // Kills report +100% Gear Find; the Rift counts as +50% (30% + 25%, capped).
+    let factor = 2.5 / 2.0;
+    let at_100 = |s: &mut Store| s.characters.get_mut("Haze").unwrap().gear_find_observed = Some(1.0);
+    at_100(&mut plain_store);
+    at_100(&mut store);
+    let (a, b) = (best(&plain, &plain_store), best(&t, &store));
+    assert!(a > 0.0 && (b - a * factor).abs() < 1e-9, "{a} -> {b}");
+    kill(&mut plain, &mut plain_store);
+    kill(&mut t, &mut store);
+    assert!((expected(&store) - expected(&plain_store) * factor).abs() < 1e-9);
+    let s = &store.characters["Haze"].stats;
+    assert_eq!((s.boss_rift.kills, s.boss_normal.kills), (1, 0), "kept out of the normal tally");
+    assert!(s.items.is_empty() && s.event_items.is_empty(), "kept out of the normal figures");
+
+    // Saved with its Rift, so another formula (here: a Rift without rewards) can be put in later.
+    let mut saved: Store = serde_json::from_str(&serde_json::to_string(&store).unwrap()).unwrap();
+    let past = &mut saved.characters.get_mut("Haze").unwrap().stats;
+    past.recount_rifts();
+    assert_eq!(past.rift_items.len(), s.rift_items.len());
+    assert!((expected(&saved) - expected(&store)).abs() < 1e-9, "the same after a restart");
+    let past = &mut saved.characters.get_mut("Haze").unwrap().stats;
+    past.rift_kills[0].rift = Rift { affixes: vec![], rewards: None };
+    past.recount_rifts();
+    assert!((expected(&saved) - expected(&plain_store)).abs() < 1e-9);
+
+    // A kill with the same chances raises the count; a drop is saved with its Rift.
+    let mut again = store.characters["Haze"].stats.clone();
+    again.add_rift_kill(dbt_core::store::RiftKill { ts: 9.0, ..again.rift_kills[0].clone() });
+    assert_eq!((again.rift_kills.len(), again.rift_kills[0].count), (1, 2));
+    let summed = again.rift_items.clone();
+    again.recount_rifts();
+    assert!(summed.iter().all(|(g, i)| (i.expected - again.rift_items[g].expected).abs() < 1e-9 && i.kills == again.rift_items[g].kills));
+    assert!((s.boss_rift.rift_added[2] - s.boss_rift.normal[2] * factor).abs() < 1e-9);
+    assert!((s.boss_rift.rift_multiplied[2] - s.boss_rift.normal[2] * 1.3 * 1.25).abs() < 1e-9);
+    assert!((store.gear_find(&store.characters["Haze"]) - 1.0).abs() < 1e-6, "the Gear Find shown isn't touched");
+
+    // With a gear event on too, the kill is in neither Boss tally.
+    let (mut both_store, mut both) = setup(Some(banner(&map)), EventMode::On);
+    kill(&mut both, &mut both_store);
+    let s = &both_store.characters["Haze"].stats;
+    assert_eq!((s.boss_rift.kills, s.boss_event.kills, s.boss_normal.kills), (0, 0, 0));
+    assert!(s.event_items.is_empty() && s.rift_kills[0].event);
+    let piece = *s.rift_items.iter().find(|(_, i)| i.expected > 0.0 && i.expected < i.expected_double_chance).unwrap().0;
+    let gained = Event::GearDropped { loot_id: 7, gear: piece };
+    both.handle(&data, &mut both_store, &ev(2.5, gained));
+    let s = &mut both_store.characters.get_mut("Haze").unwrap().stats;
+    assert!(s.drops[0].rift.is_some() && s.drops[0].event && s.event_items.is_empty());
+    s.recount_rifts();
+    assert_eq!(s.rift_items[&piece].dropped, 1);
+
+    // Gone on the next map, and a banner for another map isn't ours.
+    t.handle(&data, &mut store, &ev(3.0, enter(&map)));
+    t.handle(&data, &mut store, &ev(3.1, banner("SRN_Mission5Hard")));
+    assert!(t.dungeon_view(&data, &store, &map, &info, Show::All, false).unwrap().rift.is_none());
+}
+
+/// The server can send a drop just before the kill report: it counts the same as after it.
+#[test]
+fn a_drop_just_before_its_kill_counts_the_same() {
+    use dbt_core::store::EventMode;
+    let data = load();
+    let map = "SRN_Mission3Hard".to_string();
+    let boss_power = &data.ents["YoungDragonGreenHard"].p[0];
+    let power_id = *data.powers.iter().find(|(_, n)| *n == boss_power).unwrap().0;
+    let piece = {
+        let info = data.map_info(&map).unwrap();
+        let of = |gi: &usize| (data.equipment.gear[*gi].c == "Paladin").then(|| data.equipment.gear[*gi].gear_ref()).filter(|g| g.tier == 2);
+        data.droppers(info.dungeon, info.dread).iter().filter(|d| d.rank == "Boss").flat_map(|d| &d.gear).find_map(of).unwrap()
+    };
+    // `gap`: from the kill to the drop
+    let play = |gap: f64| {
+        let (mut store, mut t) = (Store::default(), Tracker::new());
+        store.settings.gear_event = EventMode::Off;
+        let killed = Event::MonsterKilled { player_id: 1, monster_id: 900, gear_roll: true, gear_mult: 2.0, pet_xp: 0, gold: 0 };
+        let mut events = vec![
+            ev(1.0, Event::MapEntered { ent_id: 1, map: map.clone(), host: String::new(), port: 0 }),
+            ev(1.0, Event::CharacterLoaded { ent_id: 1, name: "Haze".into(), class: Some("Paladin".into()), level: 37, worn: vec![None; 6], inventory: Some(vec![]), charmed: vec![], pets: None }),
+            ev(2.0, Event::PowerCast { ent_id: 900, power_id }),
+            ev(10.0, killed),
+            ev(10.0 + gap, Event::GearDropped { loot_id: 1, gear: piece }),
+        ];
+        events.sort_by(|a, b| a.ts.total_cmp(&b.ts));
+        for e in &events {
+            t.handle(&data, &mut store, e);
+        }
+        store.characters.remove("Haze").unwrap()
+    };
+    let (after, before) = (play(0.05), play(-0.05));
+    let expected = |c: &dbt_core::store::Character| c.stats.items[&piece].expected;
+    assert!(expected(&after) > 0.0 && (expected(&after) - expected(&before)).abs() < 1e-12);
+    for c in [&after, &before] {
+        assert_eq!((c.stats.boss_normal.kills, c.stats.boss_normal.got, c.stats.items[&piece].dropped), (1, [0, 0, 1], 1));
+        assert!(c.owned.contains(&piece));
+    }
+    // long before the kill it's something else
+    assert_eq!(play(-3.0).stats.boss_normal.got, [0; 3]);
+}
+
+/// Once a run has given its 2 drops, the Lieutenants after them are no bad luck; a Boss still counts.
+#[test]
+fn a_used_up_run_expects_nothing_more_before_the_boss() {
+    let data = load();
+    let map = "CH_Mission1Hard".to_string();
+    let info = data.map_info(&map).unwrap();
+    let power = |ent: &str| *data.powers.iter().find(|(_, n)| **n == data.ents[ent].p[0]).unwrap().0;
+    let lt = data.ents.iter().find(|(k, e)| k.ends_with("Hard") && e.n == "Dog Rogue" && !e.p.is_empty()).unwrap().0.clone();
+    let gear = &data.droppers(info.dungeon, true).iter().find(|d| d.monster == "Dog Rogue").unwrap().gear;
+    let mine: Vec<GearRef> = gear.iter().map(|&i| &data.equipment.gear[i]).filter(|g| g.c == "Paladin").map(|g| g.gear_ref()).collect();
+    let expected = |drops: usize| {
+        let mut store = Store::default();
+        store.settings.gear_event = dbt_core::store::EventMode::Off;
+        let mut t = Tracker::new();
+        let mut events = vec![
+            Event::MapEntered { ent_id: 1, map: map.clone(), host: String::new(), port: 0 },
+            Event::CharacterLoaded { ent_id: 1, name: "Haze".into(), class: Some("Paladin".into()), level: 37, worn: vec![None; 6], inventory: Some(vec![]), charmed: vec![], pets: None },
+        ];
+        events.extend((0..drops).map(|i| Event::GearDropped { loot_id: i as u32, gear: mine[i] }));
+        events.push(Event::PowerCast { ent_id: 900, power_id: power(&lt) });
+        events.push(Event::MonsterKilled { player_id: 1, monster_id: 900, gear_roll: true, gear_mult: 4.5, pet_xp: 110, gold: 0 });
+        // a second apart: the drops are older kills', not this one's
+        for (i, e) in events.into_iter().enumerate() {
+            t.handle(&data, &mut store, &ev(i as f64, e));
+        }
+        store.characters["Haze"].stats.items.values().map(|s| s.expected).sum::<f64>()
+    };
+    assert!(expected(1) > 0.0);
+    assert_eq!(expected(2), 0.0);
 }
 
 /// 18 Gleaming Shards (+8% Gear and Gold Find each) and pets: Gear and Gold Find are known

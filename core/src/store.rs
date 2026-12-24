@@ -7,8 +7,9 @@ use anyhow::{Context, Result};
 use serde::{Deserialize, Serialize};
 
 use crate::changes::{GearChange, PieceFacts};
-use crate::data::{GameData, Gear};
-use crate::protocol::{GearRef, OwnedPet, Pet, WornGear};
+use crate::data::{GameData, Gear, TierWeight};
+use crate::odds;
+use crate::protocol::{GearRef, OwnedPet, Pet, Rift, WornGear};
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 #[serde(default)]
@@ -88,17 +89,111 @@ pub struct Stats {
     pub items: BTreeMap<GearRef, ItemStats>,
     pub drops: Vec<DropLog>,
     /// Kills and drops during gear events, per piece: kept out of `items` (and the luck figures)
-    /// because the event changes the odds in a way the game doesn't show. `expected` is at the
-    /// normal odds, so got / expected says how much the event gave.
+    /// because the event changes the odds. `expected` is at the normal odds, so got / expected
+    /// says how much the event gave.
     pub event_items: BTreeMap<GearRef, ItemStats>,
-    /// Boss drops by rarity, outside and during gear events, against what each guess about
-    /// the event predicts (a Boss always drops one piece, so its rarity is the clean signal).
+    /// Boss drops by rarity, outside and during gear events, against what each way to
+    /// count an event predicts (a Boss always rolls a rarity, so its drops are the clean signal).
     pub boss_normal: BossTally,
     pub boss_event: BossTally,
+    /// Boss drops in Dungeon Rifts, outside gear events: tests what a Rift is taken to add.
+    pub boss_rift: BossTally,
+    /// Kills in Dungeon Rifts, with all it takes to work out their chances again: they are in
+    /// neither `items` nor `event_items`.
+    pub rift_kills: Vec<RiftKill>,
+    /// What `rift_kills` and the Rift drops in `drops` add up to, with today's formula. Not
+    /// saved: worked out again at every start, so a change to the formula covers past kills too.
+    #[serde(skip)]
+    pub rift_items: BTreeMap<GearRef, ItemStats>,
+}
+
+/// Kills in a Dungeon Rift that had the same chances (the first one adds an entry, the others
+/// raise `count`).
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct RiftKill {
+    /// when the first of them was, Unix seconds
+    pub ts: f64,
+    pub count: u32,
+    pub map: String,
+    /// as the kill statistics name it
+    pub monster: String,
+    pub rift: Rift,
+    /// during a gear event
+    pub event: bool,
+    /// the player's own Gear Find, without the event and the Rift
+    pub gear_find: f64,
+    /// how many monsters it could have been: each counts for its share of the kill
+    pub candidates: usize,
+    /// those of them that still had something to drop
+    pub droppers: Vec<RiftDropper>,
+}
+
+#[derive(Debug, Clone, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct RiftDropper {
+    pub rank: String,
+    /// its Magic, Rare and Legendary odds at the time, without any Gear Find
+    pub odds: [f64; 3],
+    /// the pieces it could still drop
+    pub gear: Vec<GearRef>,
+}
+
+impl RiftKill {
+    /// Adds the kills and their expected drops to `items`: `expected` without the event, and the
+    /// two ways to count one (all the same outside events).
+    fn add_to(&self, items: &mut BTreeMap<GearRef, ItemStats>) {
+        let rift = odds::rift_gear_find(&self.rift);
+        let gf = self.gear_find;
+        let finds = if self.event { [gf, 2.0 * gf, 1.0 + 2.0 * gf] } else { [gf; 3] };
+        let n = self.count as f64 / self.candidates.max(1) as f64;
+        let mut seen: BTreeMap<GearRef, usize> = BTreeMap::new();
+        for d in &self.droppers {
+            let tiers: Vec<TierWeight> = (0..3).map(|t| TierWeight { tier: t as u8, weight: d.odds[t] }).collect();
+            let rolls = finds.map(|f| odds::gear_drop_odds(&tiers, &d.rank, f + rift));
+            for g in d.gear.iter().filter(|g| g.tier <= 2) {
+                let t = g.tier as usize;
+                let left = d.gear.iter().filter(|x| x.tier == g.tier).count() as f64;
+                let s = items.entry(*g).or_default();
+                s.expected += n * rolls[0][t] / left;
+                s.expected_double_gear_find += n * rolls[1][t] / left;
+                s.expected_double_chance += n * rolls[2][t] / left;
+                *seen.entry(*g).or_default() += 1;
+            }
+        }
+        // a kill for a piece only when every monster it could have been drops it
+        for (g, _) in seen.into_iter().filter(|x| x.1 == self.candidates) {
+            items.entry(g).or_default().kills += self.count;
+        }
+    }
+}
+
+impl Stats {
+    /// Saves a kill made in a Rift.
+    pub fn add_rift_kill(&mut self, kill: RiftKill) {
+        kill.add_to(&mut self.rift_items);
+        let same = self.rift_kills.iter_mut().rev().find(|k| RiftKill { ts: kill.ts, count: kill.count, ..(*k).clone() } == kill);
+        match same {
+            Some(k) => k.count += kill.count,
+            None => self.rift_kills.push(kill),
+        }
+    }
+
+    /// Works out `rift_items` again from what is saved.
+    pub fn recount_rifts(&mut self) {
+        self.rift_items.clear();
+        for k in &self.rift_kills {
+            k.add_to(&mut self.rift_items);
+        }
+        for d in self.drops.iter().filter(|d| d.rift.is_some()) {
+            self.rift_items.entry(d.gear).or_default().dropped += 1;
+        }
+    }
 }
 
 /// Boss drops by rarity (Magic, Rare, Legendary) and the rarity odds summed over the kills
-/// under three guesses: normal odds, Gear Find doubled, and the drop odds doubled.
+/// counted three ways: normal odds, Gear Find doubled, and the drop odds doubled. Rarities the
+/// boss had no pieces left of add nothing.
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 #[serde(default)]
 pub struct BossTally {
@@ -107,6 +202,11 @@ pub struct BossTally {
     pub normal: [f64; 3],
     pub double_gear_find: [f64; 3],
     pub double_chance: [f64; 3],
+    /// with the Rift's bonus added to Gear Find, as the chances shown count it (see
+    /// `odds::rift_gear_find`), and multiplied (`odds::rift_multiplier`); as `normal` outside Rifts
+    pub rift_added: [f64; 3],
+    #[serde(alias = "with_rift")]
+    pub rift_multiplied: [f64; 3],
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -125,19 +225,19 @@ pub struct ItemStats {
     /// Sum of the per-kill chances: the number of drops to expect.
     pub expected: f64,
     pub dropped: u32,
-    /// In `event_items` only: the sum of the chances if the event doubles Gear Find, and if it
+    /// In `event_items` and `rift_items` only: the sum of the chances if the event doubles Gear Find, and if it
     /// doubles the drop odds (`expected` there is at the normal odds). With the drop log,
-    /// enough to redo the luck sums whatever the event turns out to do.
+    /// enough to redo the luck sums.
     pub expected_double_gear_find: f64,
     pub expected_double_chance: f64,
 }
 
 impl Character {
-    /// A piece's kills, expected drops and drops, event kills included, with the event counted
-    /// as `assume` says (the event's own odds aren't known).
+    /// A piece's kills, expected drops and drops, event and Rift kills included, with the event counted
+    /// as `assume` says.
     pub fn item_stats(&self, gear: GearRef, assume: EventAssumption) -> ItemStats {
         let mut s = self.stats.items.get(&gear).cloned().unwrap_or_default();
-        if let Some(e) = self.stats.event_items.get(&gear) {
+        for e in [&self.stats.event_items, &self.stats.rift_items].into_iter().filter_map(|m| m.get(&gear)) {
             s.kills += e.kills;
             s.dropped += e.dropped;
             s.expected += match assume {
@@ -148,20 +248,22 @@ impl Character {
         s
     }
 
-    /// Every piece with kills or drops, normal or during events.
+    /// Every piece with kills or drops: normal, during events or in Rifts.
     pub fn item_refs(&self) -> BTreeSet<GearRef> {
-        self.stats.items.keys().chain(self.stats.event_items.keys()).copied().collect()
+        self.stats.items.keys().chain(self.stats.event_items.keys()).chain(self.stats.rift_items.keys()).copied().collect()
     }
 }
 
-/// What a gear event is taken to double, for the luck figures.
+/// What a gear event doubles, for the drop chances and luck figures. The wiki says the drop odds,
+/// on top of Gear Find; the other one is kept for the developer switch, to compare with the drops.
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum EventAssumption {
-    /// Gear Find doubled (+350% plays as +700%): the smaller of the two
-    #[default]
+    /// Gear Find doubled (+350% plays as +700%)
     GearFind,
-    /// the drop odds doubled (the whole multiplier, 1 + Gear Find)
+    /// the drop odds doubled (the whole multiplier, 1 + Gear Find): for a Boss, its Rare and
+    /// Legendary odds
+    #[default]
     Chance,
 }
 
@@ -173,6 +275,9 @@ pub struct DropLog {
     /// dropped during a gear event
     #[serde(default)]
     pub event: bool,
+    /// the Dungeon Rift it dropped in
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub rift: Option<Rift>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -309,10 +414,12 @@ pub struct Settings {
     pub gear_event: EventMode,
     pub gear_event_start: WeekTime,
     pub gear_event_end: WeekTime,
-    /// How the luck figures count kills during gear events (only with `developer` on).
-    pub event_assumption: EventAssumption,
+    /// How gear events count in the drop chances and luck figures (only with `developer` on).
+    /// Saved as `event_assumption` while Gear Find x2 was the default. That name is no longer
+    /// read, so older saves get the new default once, and what's picked after that stays.
+    pub event_effect: EventAssumption,
     /// Developer switch, set by hand in store.json: shows the gear event study on the
-    /// Luck & stats tab and the event guess switch. Off for players.
+    /// Luck & stats tab and the switch for what an event doubles. Off for players.
     pub developer: bool,
 }
 
@@ -332,9 +439,20 @@ impl Settings {
         self
     }
 
-    /// The gear event guess the luck figures use: players always get the Gear Find ×2 one.
+    /// What a gear event doubles, in the drop chances and luck figures: for players always the
+    /// drop odds.
     pub fn luck_assumption(&self) -> EventAssumption {
-        if self.developer { self.event_assumption } else { EventAssumption::GearFind }
+        if self.developer { self.event_effect } else { EventAssumption::Chance }
+    }
+
+    /// The Gear Find to work chances out with: during a gear event, what `gear_find` counts as
+    /// (doubled odds are 2 x (1 + Gear Find), so as much as 1 + 2 x Gear Find of it).
+    pub fn odds_gear_find(&self, gear_find: f64, event: bool) -> f64 {
+        match (event, self.luck_assumption()) {
+            (false, _) => gear_find,
+            (true, EventAssumption::GearFind) => 2.0 * gear_find,
+            (true, EventAssumption::Chance) => 1.0 + 2.0 * gear_find,
+        }
     }
 }
 
@@ -429,7 +547,7 @@ impl Default for Settings {
             // Portugal in winter)
             gear_event_start: WeekTime { day: 5, minute: 0 },
             gear_event_end: WeekTime { day: 0, minute: 0 },
-            event_assumption: EventAssumption::GearFind,
+            event_effect: EventAssumption::Chance,
             developer: false,
         }
     }
@@ -444,7 +562,9 @@ impl Store {
     pub fn load(path: &Path) -> Result<Self> {
         match std::fs::read_to_string(path) {
             Ok(text) => {
-                serde_json::from_str(&text).with_context(|| format!("parsing {}", path.display()))
+                let mut store: Self = serde_json::from_str(&text).with_context(|| format!("parsing {}", path.display()))?;
+                store.characters.values_mut().for_each(|c| c.stats.recount_rifts());
+                Ok(store)
             }
             Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(Self::default()),
             Err(e) => Err(e).with_context(|| format!("reading {}", path.display())),
@@ -647,6 +767,22 @@ mod tests {
         assert_eq!(s.builds[0].items, vec![GearRef { id: 4, tier: 2 }]);
         assert_eq!(s.builds[0].discipline, None, "builds from before disciplines have none");
         assert!(s.settings.disciplines_off.is_empty());
+    }
+
+    /// Saves from when events counted as Gear Find x2 get the drop odds x2 once; a developer can
+    /// still switch back, and that stays.
+    #[test]
+    fn older_saves_get_the_new_event_default_once() {
+        for developer in [false, true] {
+            let old = format!(r#"{{ "settings": {{ "event_assumption": "gear_find", "developer": {developer} }} }}"#);
+            let mut s: Store = serde_json::from_str(&old).unwrap();
+            assert_eq!(s.settings.developer, developer);
+            assert_eq!(s.settings.luck_assumption(), EventAssumption::Chance);
+            s.settings.event_effect = EventAssumption::GearFind;
+            let s: Store = serde_json::from_str(&serde_json::to_string(&s).unwrap()).unwrap();
+            assert_eq!(s.settings.event_effect, EventAssumption::GearFind, "picked after the change: kept");
+            assert_eq!(s.settings.luck_assumption(), if developer { EventAssumption::GearFind } else { EventAssumption::Chance });
+        }
     }
 
     /// A discipline switched off hides its builds; builds with no discipline always count.

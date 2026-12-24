@@ -49,7 +49,8 @@ def tag(body, name):
 
 
 def all_ent_types():
-    """Every EntType: name -> {"n": display name, "rank": EntRank, "p": powers}, parents resolved."""
+    """Every EntType: name -> {"n": display name, "rank": EntRank, "p": powers, "loot": whether it
+    can drop anything}, parents resolved."""
     src = ENT_TYPES.read_text(encoding="utf-8")
     raw = {}
     for m in re.finditer(r'<EntType EntName="([^"]+)"([^>]*)>(.*?)</EntType>', src, re.S):
@@ -59,6 +60,7 @@ def all_ent_types():
             "parent": parent.group(1) if parent else None,
             "n": tag(body, "DisplayName"),
             "rank": tag(body, "EntRank"),
+            "RewardClass": tag(body, "RewardClass"),
             "MeleePower": tag(body, "MeleePower"),
             "RangedPower": tag(body, "RangedPower"),
             "Powers": tag(body, "Powers"),
@@ -76,7 +78,8 @@ def all_ent_types():
         powers = set()
         for field in ("MeleePower", "RangedPower", "Powers"):
             powers |= {p.strip() for p in (resolve(name, field) or "").split(",") if p.strip()}
-        out[name] = {"n": resolve(name, "n") or name, "rank": resolve(name, "rank"), "p": sorted(powers)}
+        out[name] = {"n": resolve(name, "n") or name, "rank": resolve(name, "rank"), "p": sorted(powers),
+                     "loot": resolve(name, "RewardClass") != "NoLoot"}
     for name, powers in script_powers(set(raw)).items():
         for t in (name, name + "Hard"):
             if t in out:
@@ -106,7 +109,7 @@ def script_powers(known_types, scripts=LEVEL_SCRIPTS):
 
 
 def build_ents():
-    return {k: v for k, v in all_ent_types().items() if v["rank"] in GEAR_RANKS}
+    return {k: {f: v[f] for f in ("n", "rank", "p")} for k, v in all_ent_types().items() if v["rank"] in GEAR_RANKS}
 
 
 def build_levels():

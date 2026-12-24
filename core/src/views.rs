@@ -25,8 +25,13 @@ pub struct SourceMonster {
     pub rank: String,
     /// how many the dungeon has (0 = unknown)
     pub count: u32,
-    /// estimated chance per kill at `gear_find`; 0 when the class can't get it there
+    /// it can drop the piece for the class (true for an owned piece too)
+    pub drops: bool,
+    /// estimated chance per kill at `gear_find`; 0 when it can't drop, or not any more (owned)
     pub chance: f64,
+    /// the tracker's own name for it: display names can repeat in a dungeon
+    #[serde(skip)]
+    pub key: String,
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -79,11 +84,11 @@ fn gear_row(data: &GameData, store: &Store, i: usize, class: &str, character: Op
             Some(c) => store.wanted_by(data, c, gref),
             None => store.builds.iter().filter(|b| b.items.contains(&gref)).map(|b| b.name.clone()).collect(),
         },
-        sources: sources_of(data, i, class, gear_find),
+        sources: sources_of(data, i, class, character, gear_find),
     }
 }
 
-fn sources_of(data: &GameData, gear: usize, class: &str, gear_find: f64) -> Vec<Source> {
+fn sources_of(data: &GameData, gear: usize, class: &str, character: Option<&Character>, gear_find: f64) -> Vec<Source> {
     let zone_name: BTreeMap<&str, &str> = data.world.zones.iter().map(|z| (z.key.as_str(), z.name.as_str())).collect();
     data.sources(gear)
         .into_iter()
@@ -98,10 +103,12 @@ fn sources_of(data: &GameData, gear: usize, class: &str, gear_find: f64) -> Vec<
                 monsters: monsters
                     .into_iter()
                     .map(|m| SourceMonster {
-                        chance: odds::piece_chance(data, di, dread, &m, class, gear, gear_find),
+                        drops: odds::rarity_roll(data, di, dread, &m, class, gear, 0.0) > 0.0,
+                        chance: odds::piece_chance(data, di, dread, &m, class, gear, gear_find, character),
                         rank: data.monster_rank(&m).unwrap_or("Lieutenant").to_string(),
                         count: data.monster_count(di, &m),
                         name: data.monster_name(di, &m),
+                        key: m,
                     })
                     .collect(),
             }
@@ -110,8 +117,9 @@ fn sources_of(data: &GameData, gear: usize, class: &str, gear_find: f64) -> Vec<
 }
 
 /// Every piece for a class, with where it drops, whether it's owned and which builds want it.
-pub fn gear_list(data: &GameData, store: &Store, class: &str, character: Option<&Character>) -> Vec<GearRow> {
-    let gear_find = character.map(|c| store.gear_find(c)).unwrap_or(0.0);
+/// `event`: with the chances of a gear event.
+pub fn gear_list(data: &GameData, store: &Store, class: &str, character: Option<&Character>, event: bool) -> Vec<GearRow> {
+    let gear_find = store.settings.odds_gear_find(character.map(|c| store.gear_find(c)).unwrap_or(0.0), event);
     data.equipment
         .gear
         .iter()
@@ -153,6 +161,8 @@ pub struct Plan {
     pub character: String,
     pub class: String,
     pub gear_find: f64,
+    /// the chances are those of a gear event
+    pub event: bool,
     pub dungeons: Vec<PlanDungeon>,
     /// wanted pieces with no known drop source (troves, vendors, crafting...)
     pub elsewhere: Vec<GearRow>,
@@ -164,9 +174,11 @@ pub struct Plan {
     pub builds_on: usize,
 }
 
-/// Where to farm the pieces this character's builds still need.
-pub fn plan(data: &GameData, store: &Store, c: &Character) -> Plan {
+/// Where to farm the pieces this character's builds still need. `event`: with the chances of a
+/// gear event.
+pub fn plan(data: &GameData, store: &Store, c: &Character, event: bool) -> Plan {
     let gear_find = store.gear_find(c);
+    let odds_gear_find = store.settings.odds_gear_find(gear_find, event);
     // Each named piece and each wish counts once towards "owned of wanted".
     let mut named: Vec<GearRef> = store.builds_for(c).flat_map(|b| b.items.iter().copied()).collect();
     named.sort();
@@ -182,24 +194,30 @@ pub fn plan(data: &GameData, store: &Store, c: &Character) -> Plan {
     let builds_on = store.builds_for(c).count();
     let wanted = store.wanted_pieces(data, c);
 
+    let missing: std::collections::HashSet<usize> = wanted.iter().filter(|g| !c.has(**g)).filter_map(|g| data.gear_index(*g)).collect();
+    let mut runs: BTreeMap<String, odds::RunChances> = BTreeMap::new();
     let mut by_map: BTreeMap<String, PlanDungeon> = BTreeMap::new();
     let mut elsewhere = Vec::new();
     for gref in wanted.into_iter().filter(|g| !c.has(*g)) {
         let Some(gi) = data.gear_index(gref) else { continue };
         let g = &data.equipment.gear[gi];
-        let sources: Vec<Source> = sources_of(data, gi, &c.class, gear_find)
+        let sources: Vec<Source> = sources_of(data, gi, &c.class, Some(c), odds_gear_find)
             .into_iter()
-            .filter(|s| s.monsters.iter().any(|m| m.chance > 0.0))
+            .filter(|s| s.monsters.iter().any(|m| m.drops))
             .collect();
         if sources.is_empty() {
-            let mut row = gear_row(data, store, gi, &c.class, Some(c), gear_find);
+            let mut row = gear_row(data, store, gi, &c.class, Some(c), odds_gear_find);
             row.wanted_by = store.wanted_by(data, c, gref);
             elsewhere.push(row);
             continue;
         }
         for s in sources {
-            let monsters: Vec<SourceMonster> = s.monsters.into_iter().filter(|m| m.chance > 0.0).collect();
-            let miss: f64 = monsters.iter().map(|m| 1.0 - odds::chance_in(m.chance, m.count.max(1))).product();
+            let monsters: Vec<SourceMonster> = s.monsters.into_iter().filter(|m| m.drops).collect();
+            let run = runs.entry(s.map.clone()).or_insert_with(|| {
+                let info = data.map_info(&s.map).expect("a source is a dungeon");
+                odds::run_chances(data, info.dungeon, info.dread, &c.class, odds_gear_find, Some(c), |i| missing.contains(&i))
+            });
+            let chance_per_run = monsters.iter().filter_map(|m| run.pieces.get(&(m.key.clone(), gi))).sum();
             let entry = by_map.entry(s.map.clone()).or_insert_with(|| PlanDungeon {
                 clears: c.stats.dungeons.get(&s.map).map(|d| d.clears).unwrap_or(0),
                 map: s.map.clone(),
@@ -208,7 +226,7 @@ pub fn plan(data: &GameData, store: &Store, c: &Character) -> Plan {
                 dread: s.dread,
                 level: s.level,
                 pieces: Vec::new(),
-                chance_any_per_run: 0.0,
+                chance_any_per_run: run.any_wanted,
                 expected_runs: None,
             });
             entry.pieces.push(PlanPiece {
@@ -218,23 +236,22 @@ pub fn plan(data: &GameData, store: &Store, c: &Character) -> Plan {
                 slot: g.s.clone(),
                 wanted_by: store.wanted_by(data, c, gref),
                 monsters,
-                chance_per_run: 1.0 - miss,
+                chance_per_run,
             });
         }
     }
     let mut dungeons: Vec<PlanDungeon> = by_map
         .into_values()
         .map(|mut d| {
-            let miss: f64 = d.pieces.iter().map(|p| 1.0 - p.chance_per_run).product();
-            d.chance_any_per_run = 1.0 - miss;
             d.expected_runs = odds::expected_kills(d.chance_any_per_run);
             // Best rarity first, then the likeliest.
             d.pieces.sort_by(|a, b| b.gear.tier.cmp(&a.gear.tier).then(b.chance_per_run.total_cmp(&a.chance_per_run)));
             d
         })
         .collect();
-    dungeons.sort_by(|a, b| b.pieces.len().cmp(&a.pieces.len()).then(b.chance_any_per_run.total_cmp(&a.chance_any_per_run)));
-    Plan { character: c.name.clone(), class: c.class.clone(), gear_find, dungeons, elsewhere, owned_wanted, total_wanted, builds, builds_on }
+    // Best chance per run first, then the most pieces, then by name.
+    dungeons.sort_by(|a, b| b.chance_any_per_run.total_cmp(&a.chance_any_per_run).then(b.pieces.len().cmp(&a.pieces.len())).then_with(|| a.dungeon.cmp(&b.dungeon)));
+    Plan { character: c.name.clone(), class: c.class.clone(), gear_find, event, dungeons, elsewhere, owned_wanted, total_wanted, builds, builds_on }
 }
 
 #[derive(Debug, Clone, Serialize)]
@@ -331,7 +348,7 @@ pub fn stats(data: &GameData, store: &Store, c: &Character) -> StatsView {
             }
         })
         .collect();
-    // Event kills and drops are in, counted as the settings assume the event works.
+    // Event kills and drops are in, at the event's chances.
     let mut items: Vec<StatsItem> = c
         .item_refs()
         .into_iter()

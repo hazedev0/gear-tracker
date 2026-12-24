@@ -13,6 +13,7 @@
   --r-R: #3da5ff;
   --r-L: #f8dd45;
   --r-Y: #e07bff;
+  --rift: #b58cff;
   --radius: 8px;
   color-scheme: dark;
 }
@@ -33,6 +34,7 @@
     --r-R: #1a76c9;
     --r-L: #a8870b;
     --r-Y: #9b3fc0;
+    --rift: #7446c9;
     color-scheme: light;
   }
 }
@@ -76,6 +78,12 @@ button:hover { border-color: var(--accent); }
 button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); font-weight: 600; }
 button.link { background: none; border: none; color: var(--accent); padding: 0 4px; }
 button.danger:hover { border-color: var(--bad); color: var(--bad); }
+dialog.ask { min-width: 300px; max-width: 420px; padding: 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); color: var(--text); box-shadow: 0 12px 40px #0008; }
+dialog.ask::backdrop { background: #0007; }
+dialog.ask p { margin: 0 0 16px; overflow-wrap: anywhere; }
+dialog.ask .row { display: flex; justify-content: flex-end; gap: 8px; }
+dialog.ask .danger { background: var(--bad); border-color: var(--bad); color: #fff; font-weight: 600; }
+dialog.ask .danger:hover { color: #fff; filter: brightness(1.1); }
 input[type="checkbox"] { padding: 0; }
 
 .panel {
@@ -232,6 +240,7 @@ html.overlay-root {
   --r-R: #3da5ff;
   --r-L: #f8dd45;
   --r-Y: #e07bff;
+  --rift: #b58cff;
 }
 .ov {
   margin: 6px;
@@ -296,6 +305,13 @@ select option.sep { color: var(--muted); font-size: 11px; }
 .help { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; border-radius: 50%; border: 1px solid var(--line); font-size: 11px; color: var(--muted); cursor: help; }
 .event { font-size: 11px; color: var(--muted); }
 .event.live { color: var(--good); font-weight: 600; }
+/* While a gear event raises the chances: a note saying so, and the chances in green. */
+.event-note { padding: 6px 10px; margin-bottom: 8px; border: 1px solid var(--good); border-radius: var(--radius); background: var(--panel-2); }
+.event-note b { color: var(--good); }
+.gear-event .odds, .event-chip { color: var(--good); }
+/* In a Dungeon Rift: which one, and what it does to the chances. */
+.rift-note { padding: 6px 10px; margin-bottom: 8px; border: 1px solid var(--rift); border-radius: var(--radius); background: var(--panel-2); }
+.rift-note b, .rift-chip { color: var(--rift); }
 button.collect { padding: 1px 8px; font-size: 11px; background: transparent; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; vertical-align: middle; }
 button.collect.on { background: var(--r-L); border-color: var(--r-L); color: #1a1a1a; font-weight: 600; }
 .is-owned { opacity: .6; }

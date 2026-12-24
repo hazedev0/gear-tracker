@@ -3,6 +3,7 @@
 const S = {
   tab: "now",
   ov: null, // overview
+  drawnEvent: undefined, // whether a gear event was on when the tab was last drawn
   char: null, // selected character name
   buildId: null,
   buildsClass: undefined, // class the Builds list was last drawn for
@@ -57,7 +58,7 @@ function dungeonViewHtml(v) {
       <table><thead><tr><th>Piece</th><th>Slot</th><th class="num">${S.ov.settings.odds_per_run ? "Per run" : "Per kill"}</th><th>Builds</th><th>Expected vs got</th></tr></thead><tbody>
       ${m.pieces.map((p) => `<tr class="${p.owned ? "is-owned" : ""}">
         <td>${gearName(p.name, p.rarity)}${p.owned ? ' <span class="badge owned">owned</span>' : ""}</td><td class="muted">${esc(p.slot)}</td>
-        <td class="num" title="${oneIn(chanceOf(p, S.ov.settings.odds_per_run))}">${pct(chanceOf(p, S.ov.settings.odds_per_run))}</td>
+        <td class="num" title="${oneIn(chanceOf(p, S.ov.settings.odds_per_run))}">${oddsHtml(chanceOf(p, S.ov.settings.odds_per_run))}</td>
         <td>${p.wanted_by.map((b) => `<span class="badge want">${esc(b)}</span>`).join(" ")}</td>
         <td class="small">${luckText(p.dropped, p.expected, p.luck)}</td></tr>`).join("")}
       </tbody></table>
@@ -124,7 +125,7 @@ function renderNow() {
     <div class="card"><div class="muted small">Gold Find ${helpHtml("From worn charms, runes, pets and potions.")}</div><div class="big">${gf(c.gold_find)}</div></div>
     <div class="card"><div class="muted small">Where</div><div class="big">${esc(o.dungeon ? o.dungeon.name : o.map_name || "—")}</div><div class="muted">${o.dungeon ? (o.dungeon.dread ? "Dread dungeon" : "Dungeon") : "not in a dungeon"}</div></div>
   </div>`;
-  if (o.dungeon && playing) html += `<h2>In this dungeon</h2>` + adviceHtml(o.advice) + dungeonViewHtml(o.dungeon);
+  if (o.dungeon && playing) html += `<h2>In this dungeon</h2>` + riftNoteHtml(o.dungeon) + eventNoteHtml(c) + adviceHtml(o.advice) + dungeonViewHtml(o.dungeon);
   if (o.recent.length) html += `<h2 style="margin-top:16px">Recent</h2>` + o.recent.slice().reverse().map(noticeHtml).join("");
   $("#tab-now").innerHTML = html;
   $("#retry")?.addEventListener("click", () => invoke("restart_capture"));
@@ -142,8 +143,8 @@ async function gearRows(cls) {
 
 function bestSource(row) {
   let best = null;
-  for (const s of row.sources) for (const m of s.monsters) if (m.chance > 0 && (!best || m.chance > best.m.chance)) best = { s, m };
-  if (best) return `<b>${esc(best.s.dungeon)}</b>${best.s.dread ? " (Dread)" : ""} · ${esc(best.m.name)} · ${pct(best.m.chance)}/kill`;
+  for (const s of row.sources) for (const m of s.monsters) if (m.drops && (!best || m.chance > best.m.chance)) best = { s, m };
+  if (best) return `<b>${esc(best.s.dungeon)}</b>${best.s.dread ? " (Dread)" : ""} · ${esc(best.m.name)}${best.m.chance > 0 ? ` · ${oddsHtml(best.m.chance)}/kill` : ""}`;
   if (row.sources.length) return esc(row.sources.map((s) => s.dungeon + (s.dread ? " (Dread)" : "")).join(", "));
   return "not from monsters (trove, vendor, crafting…)";
 }
@@ -260,7 +261,7 @@ async function renderBuilds() {
     </div>`;
   }
 
-  $("#tab-builds").innerHTML = gearChangesHtml() + `<div class="grid2">
+  $("#tab-builds").innerHTML = gearChangesHtml() + (build && c && c.class === build.class ? eventNoteHtml(c) : "") + `<div class="grid2">
     <div class="panel stack">
       <h3>Builds</h3>
       <div class="buildlist">${list || '<div class="muted small">None yet.</div>'}</div>
@@ -321,8 +322,8 @@ async function renderBuilds() {
   $("#bName").addEventListener("change", save);
   $("#bChar").addEventListener("change", save);
   $("#bDisc").addEventListener("change", save);
-  $("#bDelete").addEventListener("click", () => {
-    if (confirm(`Delete the build "${build.name}"?`)) invoke("delete_build", { id: build.id });
+  $("#bDelete").addEventListener("click", async () => {
+    if (await ask(`Delete the build "${build.name}"?`, "Delete")) invoke("delete_build", { id: build.id });
   });
   document.querySelectorAll("[data-remove]").forEach((b) => b.addEventListener("click", () =>
     invoke("set_build_item", { id: build.id, gear: b.dataset.remove, wanted: false })));
@@ -433,7 +434,21 @@ function matches(r, skip) {
   return (!q || r.name.toLowerCase().includes(q)) &&
     (!mob || r.sources.some((s) => s.monsters.some((m) => m.name.toLowerCase().includes(mob)))) &&
     (!f.hideOwned || !r.owned) &&
-    (!f.onlyDrops || r.sources.some((s) => s.monsters.some((m) => m.chance > 0)));
+    (!f.onlyDrops || r.sources.some((s) => s.monsters.some((m) => m.drops)));
+}
+
+/** Asks before something that can't be undone, in the app's own style. Esc is Cancel. */
+function ask(question, yes) {
+  const d = document.createElement("dialog");
+  d.className = "ask";
+  d.innerHTML = `<form method="dialog"><p>${esc(question)}</p>
+    <div class="row"><button value="" autofocus>Cancel</button><button class="danger" value="yes">${esc(yes)}</button></div></form>`;
+  document.body.append(d);
+  d.showModal();
+  return new Promise((done) => d.addEventListener("close", () => {
+    d.remove();
+    done(d.returnValue === "yes");
+  }));
 }
 
 // ------------------------------------------------------------------ wishes
@@ -456,7 +471,7 @@ function wishesHtml(build, rows) {
   return `<div class="stack" style="gap:6px"><h3 style="margin:6px 0 0">Any piece like…</h3>` + build.wishes.map((w, i) => {
     const hits = rows.filter((r) => wishMatches(w, r));
     const got = hits.find((r) => r.owned);
-    const drops = hits.filter((r) => r.sources.some((s) => s.monsters.some((m) => m.chance > 0)));
+    const drops = hits.filter((r) => r.sources.some((s) => s.monsters.some((m) => m.drops)));
     const status = got
       ? `<span class="badge owned">got ${esc(got.name)}</span>`
       : `<span class="muted small">${hits.length} piece${hits.length === 1 ? "" : "s"} match, ${drops.length} from monsters${drops.length ? ": " + drops.slice(0, 3).map((r) => gearName(r.name, r.rarity)).join(", ") + (drops.length > 3 ? "…" : "") : ""}</span>`;
@@ -507,11 +522,12 @@ async function renderPlanner() {
   const zones = [...new Set(p.dungeons.map((d) => d.zone))].sort();
   if (S.plan.zone && !zones.includes(S.plan.zone)) S.plan.zone = "";
   $("#tab-planner").innerHTML = `<div class="toolbar"><h2 style="margin:0">Where to farm</h2><span class="badge">${p.owned_wanted} of ${p.total_wanted} wanted pieces owned</span>
-    <span class="badge">Gear Find ${gf(p.gear_find)}</span><span class="help" title="Chances per run count every one of those monsters the dungeon has.">?</span></div>
+    <span class="badge">Gear Find ${gf(p.gear_find)}</span><span class="help" title="Chances per run are for a full clear: every monster that drops gear killed, at most 2 drops before the boss (of any rarity).">?</span></div>
     <div class="toolbar planfilters">
       <select id="pZone"><option value="">All regions</option>${zones.map((z) => `<option ${S.plan.zone === z ? "selected" : ""}>${esc(z)}</option>`).join("")}</select>
       <input id="pQuery" type="search" maxlength="60" placeholder="Search dungeon, piece or monster…" value="${esc(S.plan.q)}" style="min-width:260px" />
     </div>
+    ${eventNoteHtml(selectedChar())}
     <div id="planList"></div>`;
   $("#pZone").addEventListener("change", () => { S.plan.zone = $("#pZone").value; drawPlan(); });
   $("#pQuery").addEventListener("input", () => { S.plan.q = $("#pQuery").value; drawPlan(); });
@@ -536,13 +552,13 @@ function drawPlan() {
   html += dungeons.map((d) => `<div class="panel dungeon">
     <header><h3>${esc(d.dungeon)}</h3>${d.dread ? '<span class="badge dread">Dread</span>' : ""}<span class="badge">Lv ${d.level}</span>
       <span class="muted small">${esc(d.zone)}</span><span class="grow"></span>
-      <span class="badge">${pct(d.chance_any_per_run)} per run for any · ${runs(d.expected_runs)}</span>
+      <span class="badge">${oddsHtml(d.chance_any_per_run)} per run for any · ${runs(d.expected_runs)}</span>
       <span class="muted small">${d.clears} clears</span></header>
     <table><thead><tr><th>Piece</th><th>Builds</th><th>Dropped by</th><th class="num">Per run</th></tr></thead><tbody>
     ${d.pieces.map((x) => `<tr><td>${gearName(x.name, x.rarity)} <span class="muted small">${esc(x.slot)}</span></td>
       <td>${x.wanted_by.map((b) => `<span class="badge want">${esc(b)}</span>`).join(" ")}</td>
-      <td class="sources">${x.monsters.map((m) => `<b>${esc(m.name)}</b>${m.count > 1 ? ` ×${m.count}` : ""} ${pct(m.chance)}/kill`).join(" · ")}</td>
-      <td class="num">${pct(x.chance_per_run)}</td></tr>`).join("")}
+      <td class="sources">${x.monsters.map((m) => `<b>${esc(m.name)}</b>${m.count > 1 ? ` ×${m.count}` : ""} ${oddsHtml(m.chance)}/kill`).join(" · ")}</td>
+      <td class="num">${oddsHtml(x.chance_per_run)}</td></tr>`).join("")}
     </tbody></table></div>`).join("");
   if (elsewhere.length) {
     html += `<div class="panel"><h3>Not dropped by monsters</h3><p class="muted small">Treasure Troves, vendors, crafting or events.</p>
@@ -576,7 +592,7 @@ async function renderStats() {
       <span class="muted small">Count these rarities:</span>
       ${["L", "R", "M"].map((r) => `<label class="small"><input type="checkbox" data-rarity="${r}" ${picked.has(r) ? "checked" : ""}/> <span class="r-${r}">${RARITY[r]}</span></label>`).join("")}
       ${S.ov.settings.developer ? `<span class="grow"></span>
-      <span class="muted small">Gear events count as</span> ${assumeToggleHtml(S.ov.settings.event_assumption)}
+      <span class="muted small">Gear events count as</span> ${assumeToggleHtml(S.ov.settings.event_effect)}
       <span class="help" title="${esc(ASSUME_HELP)}">?</span>` : ""}
     </div>
     <div class="cards" style="margin-bottom:16px">
@@ -597,7 +613,7 @@ async function renderStats() {
       </tbody></table>` : `<div class="muted">No ${picked.size === 3 ? "" : "such "}drops yet.</div>`}</div>`;
   $("#tab-stats [data-open-normal]")?.addEventListener("click", () => { S.statsNormalOpen = !S.statsNormalOpen; renderStats(); });
   document.querySelectorAll("[data-assume]").forEach((b) => b.addEventListener("click", () => {
-    if (S.ov.settings.event_assumption !== b.dataset.assume) invoke("set_settings", { settings: { ...S.ov.settings, event_assumption: b.dataset.assume } });
+    if (S.ov.settings.event_effect !== b.dataset.assume) invoke("set_settings", { settings: { ...S.ov.settings, event_effect: b.dataset.assume } });
   }));
   document.querySelectorAll("[data-rarity]").forEach((cb) => cb.addEventListener("change", () => {
     const next = [...document.querySelectorAll("[data-rarity]:checked")].map((x) => x.dataset.rarity).join("");
@@ -628,40 +644,44 @@ function statsDungeonsHtml(dungeons) {
     </tbody></table></div>`;
 }
 
-const ASSUME_HELP = "Luck includes kills during gear events. The game doesn't say what an event doubles, so this counts it as doubling your Gear Find (+350% plays as +700%), the smaller of the two guesses; switch to \"drop odds ×2\" to see luck if it doubles the drop odds instead. Event kills and drops are saved apart with both guesses, so the figures can be redone once we know. Drop chances shown elsewhere are the normal ones.";
+const ASSUME_HELP = "Luck includes kills during gear events. As the wiki says, an event doubles the drop odds on top of your Gear Find (for a Boss, its Rare and Legendary odds). For comparison, switch to \"Gear Find ×2\" to count an event as doubling your Gear Find instead (+350% plays as +700%). Event kills and drops are saved apart both ways, so nothing is lost by switching. While an event is on, the drop chances shown elsewhere use the same choice.";
 
-/** Which guess about gear events the luck figures use. */
+/** What a gear event counts as doubling, in the drop chances and luck figures. */
 function assumeToggleHtml(a) {
   const b = (v, text, title) => `<button class="seg ${a === v ? "on" : ""}" data-assume="${v}" title="${title}">${text}</button>`;
   return `<span class="segs">${b("gear_find", "Gear Find ×2", "The event doubles your Gear Find")}${b("chance", "drop odds ×2", "The event doubles the drop odds")}</span>`;
 }
 
-/** Gear event kills (saved apart, counted into luck by the chosen guess) and the Boss rarity test. */
+/** Gear event kills (saved apart, counted into luck as the switch says) and the Boss rarity test. */
 function eventStatsHtml(s, picked) {
   const ev = s.event.filter((e) => picked.has(e.rarity));
   const got = ev.reduce((a, e) => a + e.dropped, 0), exp = ev.reduce((a, e) => a + e.expected, 0);
   const bn = s.boss_normal, be = s.boss_event;
   if (!be.kills && !exp && !got) {
-    return `<div class="panel" style="margin-bottom:14px"><h3>Gear events</h3><div class="muted small">Nothing recorded during a gear event yet. Kills and drops then are saved apart (with what each guess about the event predicts) and shown here.</div></div>`;
+    return `<div class="panel" style="margin-bottom:14px"><h3>Gear events</h3><div class="muted small">Nothing recorded during a gear event yet. Kills and drops then are saved apart (with the drops to expect either way an event can count) and shown here.</div></div>`;
   }
   const ratio = exp > 0 ? `×${(got / exp).toFixed(2)} the normal odds` : "—";
   const fx = (x) => x.toFixed(x >= 10 ? 0 : 2);
   const expGf = ev.reduce((a, e) => a + e.expected_double_gear_find, 0), expCh = ev.reduce((a, e) => a + e.expected_double_chance, 0);
-  // Rare or better, and Legendary, from Boss drops: got vs each guess's prediction.
+  // Rare or better, and Legendary, from Boss drops: got vs normal odds and both ways to count an event.
   const row = (label, t) => {
     if (!t.kills) return `<tr><td>${label}</td><td class="num">0</td><td colspan="4" class="muted small">no Boss kills yet</td></tr>`;
     const n = t.got[0] + t.got[1] + t.got[2];
     const share = (k) => (k / Math.max(n, 1) * 100).toFixed(0) + "%";
-    const pred = (p) => `${(((p[1] + p[2]) / t.kills) * 100).toFixed(0)}% · ${((p[2] / t.kills) * 100).toFixed(1)}%`;
+    // Shares of the drops to expect: a rarity with nothing left to drop is out of the sums.
+    const pred = (p) => {
+      const all = p[0] + p[1] + p[2] || 1;
+      return `${(((p[1] + p[2]) / all) * 100).toFixed(0)}% · ${((p[2] / all) * 100).toFixed(1)}%`;
+    };
     return `<tr><td>${label}</td><td class="num">${n}</td><td>${share(t.got[1] + t.got[2])} · ${(t.got[2] / Math.max(n, 1) * 100).toFixed(1)}%</td>
       <td class="small">${pred(t.normal)}</td><td class="small">${pred(t.double_gear_find)}</td><td class="small">${pred(t.double_chance)}</td></tr>`;
   };
   return `<div class="panel" style="margin-bottom:14px"><h3>Gear events</h3>
-    <div class="small" style="margin-bottom:8px">Drops during events: <b>${got}</b>. Expected: ${fx(exp)} at normal odds (${ratio}), ${fx(expGf)} if Gear Find ×2, ${fx(expCh)} if drop odds ×2. The luck figures above count them as "${S.ov.settings.event_assumption === "chance" ? "drop odds ×2" : "Gear Find ×2"}".</div>
+    <div class="small" style="margin-bottom:8px">Drops during events: <b>${got}</b>. Expected: ${fx(exp)} at normal odds (${ratio}), ${fx(expGf)} if Gear Find ×2, ${fx(expCh)} if drop odds ×2. The luck figures above count them as "${S.ov.settings.event_effect === "chance" ? "drop odds ×2" : "Gear Find ×2"}".</div>
     <table><thead><tr><th>Boss drops</th><th class="num">Drops</th><th>Got: Rare or better · Legendary</th><th>Normal odds</th><th>If Gear Find ×2</th><th>If drop odds ×2</th></tr></thead><tbody>
       ${row("Outside events", bn)}${row("During gear events", be)}
     </tbody></table>
-    <div class="hint">A Boss always drops one piece, so its rarity shows what an event does. Outside events, "Got" should match "Normal odds"; during events, whichever column it matches is what the event doubles. It takes about 50 to 100 event Boss drops to tell the two apart.</div></div>`;
+    <div class="hint">A Boss always rolls a rarity (and drops a piece if it has one of that rarity you lack), so its drops can check what the wiki says about events. Outside events, "Got" should match "Normal odds"; during events, "If drop odds ×2". It takes about 50 to 100 event Boss drops to tell that from "If Gear Find ×2".</div></div>`;
 }
 
 async function renderSettings() {
@@ -785,6 +805,7 @@ function renderStatus() {
   if (!S.char || !names.includes(S.char)) S.char = S.ov.character || names[0] || null;
   pick.innerHTML = names.length ? S.ov.characters.map((c) => `<option value="${esc(c.name)}" ${c.name === S.char ? "selected" : ""}>${esc(c.name)} (${esc(c.class)} ${c.level})</option>`).join("") : "<option>none yet</option>";
   const c = selectedChar();
+  markEvent(c);
   $("#gfNow").textContent = c ? `Gear Find ${gf(c.gear_find)}` : "";
   $("#collectNow").innerHTML = wantTogglesHtml(S.ov, c ? c.class : null);
 }
@@ -797,7 +818,9 @@ async function refresh() {
   // Don't redraw a form while someone is typing in it.
   const typing = document.activeElement && document.activeElement.matches("input[type=text], input[type=search], input:not([type]), input[type=number], select");
   if (typing && document.activeElement.closest("#tab-settings, .filters, .planfilters, .keepform")) return;
+  const event = S.ov.gear_event_now;
   await tabs[S.tab]();
+  S.drawnEvent = event;
 }
 
 // At most a few refreshes a second, also while events keep coming.
@@ -821,4 +844,10 @@ $("#ovToggle").addEventListener("click", () => invoke("show_overlay", {}));
 
 listen("changed", refreshSoon);
 listen("status", refreshSoon);
+// The gear event hours start and end on their own. Checked against what the tab was last drawn
+// with, so a redraw skipped while someone was typing is tried again.
+setInterval(async () => {
+  const o = await invoke("overview");
+  if (S.ov && o.gear_event_now !== S.drawnEvent) refreshSoon();
+}, 60000);
 refresh();
